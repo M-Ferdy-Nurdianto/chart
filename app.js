@@ -872,6 +872,22 @@
     scrollToActiveLyric(true);
   }
 
+  function hideLyricsUI() {
+    audioBar.classList.add('no-lyrics');
+    document.body.classList.add('no-lyrics-active');
+    audioLyricsBtn.classList.add('hidden');
+    audioLyricLine.classList.add('hidden');
+    audioLyricLine.textContent = '';
+    closeLyricsPanel();
+  }
+
+  function showLyricsUI() {
+    audioBar.classList.remove('no-lyrics');
+    document.body.classList.remove('no-lyrics-active');
+    audioLyricsBtn.classList.remove('hidden');
+    audioLyricLine.classList.remove('hidden');
+  }
+
   async function loadChartLyrics(chart) {
     state.lyrics = [];
     state.activeLyricIdx = -1;
@@ -879,17 +895,12 @@
     state.lyricsAutoScroll = true;
     lyricsSyncBtn.classList.add('hidden');
 
-    if (!chart.hasLyrics) {
-      audioBar.classList.add('no-lyrics');
-      document.body.classList.add('no-lyrics-active');
-      audioLyricsBtn.classList.add('hidden');
-      closeLyricsPanel();
+    if (chart.hasLyrics === false) {
+      hideLyricsUI();
       return;
     }
 
-    audioBar.classList.remove('no-lyrics');
-    document.body.classList.remove('no-lyrics-active');
-    audioLyricsBtn.classList.remove('hidden');
+    showLyricsUI();
     audioLyricLine.textContent = '♪';
 
     var songId = chart.id;
@@ -907,13 +918,11 @@
 
     if (state.playingId !== songId) return;
     if (!Array.isArray(lines) || lines.length === 0) {
-      audioBar.classList.add('no-lyrics');
-      document.body.classList.add('no-lyrics-active');
-      audioLyricsBtn.classList.add('hidden');
-      closeLyricsPanel();
+      hideLyricsUI();
       return;
     }
 
+    showLyricsUI();
     state.lyrics = lines;
     lyricsPanelTitle.textContent = chart.name;
     lyricsPanelArtist.textContent = chart.artist;

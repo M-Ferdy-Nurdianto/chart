@@ -1281,8 +1281,9 @@ body.has-audio .batch-bar {
   opacity: 0;
 }
 
-.now-playing.no-lyrics .audio-lyric-line {
-  display: none;
+.now-playing.no-lyrics .audio-lyric-line,
+.now-playing.no-lyrics .audio-lyrics-btn {
+  display: none !important;
 }
 
 .audio-timeline {
@@ -1307,6 +1308,8 @@ body.has-audio .batch-bar {
   font-family: inherit;
   font-size: 0.82rem;
   font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
   cursor: pointer;
   transition: background-color 0.15s ease, color 0.15s ease;
 }
