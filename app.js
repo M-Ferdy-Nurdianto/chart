@@ -578,8 +578,17 @@
     grid.classList.toggle('list-view', isList);
   }
 
+  var mobileGridMq = window.matchMedia('(max-width: 600px)');
+
   function isMobileGridMode() {
-    return window.innerWidth <= 600 && state.viewMode === 'grid';
+    return mobileGridMq.matches && state.viewMode === 'grid';
+  }
+
+  function getPageStride() {
+    var firstPage = grid.querySelector('.page');
+    if (!firstPage) return grid.clientWidth || 1;
+    var gap = parseFloat(window.getComputedStyle(grid).columnGap || window.getComputedStyle(grid).gap || '0') || 0;
+    return firstPage.offsetWidth + gap;
   }
 
   function computeMobilePageSize() {
@@ -677,6 +686,7 @@
     resultCount.textContent = list.length + ' dari ' + charts.length + ' chart';
 
     if (list.length === 0) {
+      grid.classList.remove('paged');
       grid.innerHTML = '';
       emptyState.classList.remove('hidden');
       if (gridPager) gridPager.classList.add('hidden');
@@ -697,20 +707,26 @@
       var pagesHtml = '';
       for (var p = 0; p < totalPages; p++) {
         var slice = list.slice(p * pageSize, (p + 1) * pageSize);
-        pagesHtml += '<div class="grid-page" data-page="' + p + '">';
+        pagesHtml += '<div class="page" data-page="' + p + '">';
         for (var j = 0; j < slice.length; j++) {
           pagesHtml += cardHtml(slice[j], false);
         }
         pagesHtml += '</div>';
       }
       grid.innerHTML = pagesHtml;
+      if (grid.querySelector('.page')) {
+        grid.classList.add('paged');
+      } else {
+        grid.classList.remove('paged');
+      }
       syncGridPager(totalPages);
       if (grid.clientWidth > 0) {
-        grid.scrollTo({ left: state.gridPage * grid.clientWidth, behavior: 'auto' });
+        grid.scrollTo({ left: state.gridPage * getPageStride(), behavior: 'auto' });
       }
       return;
     }
 
+    grid.classList.remove('paged');
     if (gridPager) gridPager.classList.add('hidden');
     var html = '';
     for (var i = 0; i < list.length; i++) {
@@ -1174,7 +1190,7 @@
       var totalPages = Math.max(1, Math.ceil(state.filtered.length / state.mobilePageSize));
       var clamped = Math.max(0, Math.min(target, totalPages - 1));
       state.gridPage = clamped;
-      grid.scrollTo({ left: clamped * grid.clientWidth, behavior: 'smooth' });
+      grid.scrollTo({ left: clamped * getPageStride(), behavior: 'smooth' });
       syncGridPager(totalPages);
     };
     gridPrevBtn.addEventListener('click', function () { goToGridPage(state.gridPage - 1); });
@@ -1186,7 +1202,8 @@
       scrollTick = true;
       requestAnimationFrame(function () {
         scrollTick = false;
-        var page = Math.round(grid.scrollLeft / grid.clientWidth);
+        var stride = getPageStride();
+        var page = Math.round(grid.scrollLeft / stride);
         var totalPages = Math.max(1, Math.ceil(state.filtered.length / state.mobilePageSize));
         if (page !== state.gridPage) {
           state.gridPage = Math.max(0, Math.min(page, totalPages - 1));
@@ -1196,13 +1213,18 @@
     }, { passive: true });
   }
 
-  window.addEventListener('resize', function () {
+  var handleViewportChange = function () {
     positionLyricsPanel();
     var nowMobile = isMobileGridMode();
     if (nowMobile !== state.wasMobileGrid || (nowMobile && computeMobilePageSize() !== state.mobilePageSize)) {
       renderGrid();
     }
-  });
+  };
+  window.addEventListener('resize', handleViewportChange);
+  window.addEventListener('orientationchange', handleViewportChange);
+  if (mobileGridMq.addEventListener) {
+    mobileGridMq.addEventListener('change', handleViewportChange);
+  }
 
   grid.addEventListener('click', handleCardContainerClick);
   if (featuredGrid) featuredGrid.addEventListener('click', handleCardContainerClick);
