@@ -86,6 +86,8 @@
     lyricsCache: new Map(),
     activeLyricIdx: -1,
     lastLyricText: '',
+    lyricFadeTimer: null,
+    pendingSeekSec: null,
     lyricsOpen: false,
     lyricsAutoScroll: true,
     isProgrammaticScroll: false,
@@ -765,14 +767,20 @@
   function setLyricLineText(text) {
     if (!audioLyricLine || text === state.lastLyricText) return;
     state.lastLyricText = text;
+    if (state.lyricFadeTimer) {
+      clearTimeout(state.lyricFadeTimer);
+      state.lyricFadeTimer = null;
+    }
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       audioLyricLine.textContent = text;
+      audioLyricLine.classList.remove('fading');
       return;
     }
     audioLyricLine.classList.add('fading');
-    setTimeout(function () {
-      audioLyricLine.textContent = text;
+    state.lyricFadeTimer = setTimeout(function () {
+      audioLyricLine.textContent = state.lastLyricText;
       audioLyricLine.classList.remove('fading');
+      state.lyricFadeTimer = null;
     }, 120);
   }
 
@@ -956,6 +964,7 @@
     }
 
     state.playingId = chart.id;
+    state.pendingSeekSec = null;
     audioEl.src = fileUrl(chart.folder, 'song.ogg');
     audioCover.src = fileUrl(chart.folder, 'album.jpg');
     audioCover.alt = 'Cover ' + chart.name;
@@ -985,11 +994,28 @@
     syncPlayButtons();
   });
 
+  function formatAudioTime(sec) {
+    var totalSec = Math.max(0, Math.floor(sec || 0));
+    var m = Math.floor(totalSec / 60);
+    var s = totalSec % 60;
+    return m + ':' + (s < 10 ? '0' : '') + s;
+  }
+
+  audioEl.addEventListener('loadedmetadata', function () {
+    if (state.pendingSeekSec !== null) {
+      var target = state.pendingSeekSec;
+      state.pendingSeekSec = null;
+      audioEl.currentTime = target;
+      audioTime.textContent = formatAudioTime(target);
+      updateLyricsAtTime(target);
+    }
+  });
+
   audioEl.addEventListener('timeupdate', function () {
     if (audioEl.duration) {
       audioSeek.value = Math.floor((audioEl.currentTime / audioEl.duration) * 100);
     }
-    audioTime.textContent = formatDuration(audioEl.currentTime * 1000);
+    audioTime.textContent = formatAudioTime(audioEl.currentTime);
     updateLyricsAtTime(audioEl.currentTime);
   });
 
@@ -1016,10 +1042,15 @@
     var idx = Number(lineBtn.dataset.idx);
     var item = state.lyrics[idx];
     if (!item) return;
-    audioEl.currentTime = item.start;
+    if (audioEl.readyState >= 1) {
+      audioEl.currentTime = item.start;
+    } else {
+      state.pendingSeekSec = item.start;
+    }
     if (audioEl.paused) audioEl.play().catch(function () {});
     state.lyricsAutoScroll = true;
     lyricsSyncBtn.classList.add('hidden');
+    audioTime.textContent = formatAudioTime(item.start);
     updateLyricsAtTime(item.start);
   });
 
