@@ -22,6 +22,7 @@ Website statis ringan tanpa database untuk browsing, preview audio, dan download
 1. Unduh chart yang diinginkan lewat tombol **Download**.
 2. Ekstrak folder chart hasil unduhan ke direktori `Songs/` di [Clone Hero](https://clonehero.net) atau YARG.
 3. Jalankan **Scan Songs** di pengaturan game.
+4. Tutorial video: [Download & Instal Clone Hero (PC)](https://youtu.be/wtyr52pI21g) · [Clone Hero Versi Mobile](https://youtu.be/Nst3snZwYac).
 
 ## Deploy di Vercel
 1. Push repository ini ke GitHub (`https://github.com/M-Ferdy-Nurdianto/chart`).

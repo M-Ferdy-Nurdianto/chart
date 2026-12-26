@@ -537,6 +537,72 @@ input[type="range"] {
   border: 1px solid var(--line);
 }
 
+.tutorial-grid {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.tutorial-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.tutorial-badge {
+  flex-shrink: 0;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--purple);
+  color: #ffffff;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.tutorial-badge-mobile {
+  background: var(--green);
+  color: var(--on-green);
+}
+
+.tutorial-copy {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.tutorial-copy strong {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.tutorial-copy span {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.tutorial-cta {
+  flex-shrink: 0;
+  padding: 6px 12px;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--line);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.tutorial-card:hover .tutorial-cta {
+  border-color: var(--green);
+  color: var(--green);
+}
+
 /* 4. Filter Bar Sticky */
 .toolbar {
   position: sticky;
@@ -1340,6 +1406,14 @@ body.has-audio .batch-bar {
 }
 
 @media (max-width: 720px) {
+  .tutorial-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .tutorial-card {
+    padding: 12px;
+    gap: 10px;
+  }
   .container {
     padding: 0 12px;
   }
