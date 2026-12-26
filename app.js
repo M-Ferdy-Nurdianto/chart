@@ -465,6 +465,21 @@
       }).join('');
   }
 
+  function igIconSvg(size) {
+    var s = size || 13;
+    return '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>';
+  }
+
+  function charterCreditHtml(charter, prefix) {
+    var raw = (charter || '@ikifer').trim();
+    var pre = prefix ? '<span class="charter-prefix">' + escapeHtml(prefix) + ' </span>' : '';
+    if (raw.toLowerCase().indexOf('ikifer') !== -1) {
+      return '<a class="charter-ig-link" href="https://instagram.com/ikifer" target="_blank" rel="noopener noreferrer" title="Creator &amp; Charter IG @ikifer">' +
+        igIconSvg(12) + pre + '<strong>' + escapeHtml(raw) + '</strong></a>';
+    }
+    return '<span class="charter-text">' + pre + escapeHtml(raw) + '</span>';
+  }
+
   // --- 2. Chart Pilihan (diatur dari admin via featured_order) ---
   function renderFeatured() {
     if (!featuredGrid || !highlightSection) return;
@@ -491,7 +506,10 @@
       '<article class="card featured-main" data-id="' + lead.id + '">' +
         coverImgHtml(lead, '', true, 420) +
         '<div class="featured-main-body">' +
-          '<span class="featured-badge">Pilihan #' + escapeHtml(lead.featured_order) + (lead.year ? ' · ' + escapeHtml(lead.year) : '') + '</span>' +
+          '<div class="featured-badges-row">' +
+            '<span class="featured-badge">Pilihan #' + escapeHtml(lead.featured_order) + (lead.year ? ' · ' + escapeHtml(lead.year) : '') + '</span>' +
+            charterCreditHtml(lead.charter, 'Charter') +
+          '</div>' +
           '<div>' +
             '<h3 class="featured-main-title"><button class="card-title-btn" type="button" title="' + escapeHtml(lead.name) + '">' + escapeHtml(lead.name) + '</button></h3>' +
             '<button class="card-artist-btn" type="button" data-artist-key="' + escapeHtml(leadArtistKey) + '">' + escapeHtml(lead.artist) + '</button>' +
@@ -633,7 +651,7 @@
             '<h3 class="card-title"><button class="card-title-btn" type="button" title="' + escapeHtml(c.name) + '">' + escapeHtml(c.name) + '</button></h3>' +
             '<button class="card-artist-btn" type="button" data-artist-key="' + escapeHtml(primaryArtistKey) + '" title="Filter artis ' + escapeHtml(c.artist) + '">' + escapeHtml(c.artist) + '</button>' +
           '</div>' +
-          '<div class="row-meta">' + escapeHtml(c.genre || '—') + (c.year ? ' · ' + escapeHtml(c.year) : '') + '</div>' +
+          '<div class="row-meta">' + escapeHtml(c.genre || '—') + (c.year ? ' · ' + escapeHtml(c.year) : '') + ' · ' + charterCreditHtml(c.charter) + '</div>' +
           '<div class="row-diffs">' + diffBadgesHtml(c.diffs, true) + '</div>' +
           '<div class="row-num row-duration">' + formatDuration(c.lengthMs) + '</div>' +
           '<div class="row-num row-size">' + formatBytes(c.totalBytes) + '</div>' +
@@ -669,6 +687,7 @@
             '<span class="tag">' + formatBytes(c.totalBytes) + '</span>' +
           '</div>' +
           '<div class="diff-row">' + diffBadgesHtml(c.diffs, false) + '</div>' +
+          '<div class="card-charter-row">' + charterCreditHtml(c.charter, 'Charter') + '</div>' +
           '<div class="card-actions">' +
             '<button class="btn-download card-download-btn" type="button">Download</button>' +
             '<button class="play-btn' + (playing ? ' playing' : '') + '" type="button" aria-label="Preview audio ' + escapeHtml(c.name) + '" title="Preview audio">' +
@@ -1088,7 +1107,7 @@
       '<div><span class="modal-meta-label">Album</span>' + escapeHtml(chart.album || '—') + '</div>' +
       '<div><span class="modal-meta-label">Tahun</span>' + escapeHtml(chart.year || '—') + '</div>' +
       '<div><span class="modal-meta-label">Genre</span>' + escapeHtml(chart.genre || '—') + '</div>' +
-      '<div><span class="modal-meta-label">Charter</span>' + escapeHtml(chart.charter || '@ikifer') + '</div>' +
+      '<div><span class="modal-meta-label">Charter / Creator</span>' + charterCreditHtml(chart.charter) + '</div>' +
       '<div><span class="modal-meta-label">Durasi</span>' + formatDuration(chart.lengthMs) + '</div>' +
       '<div><span class="modal-meta-label">Ukuran</span>' + formatBytes(chart.totalBytes) + '</div>';
 
@@ -1390,7 +1409,7 @@
     });
   });
   if (names.length > 0) {
-    var strip = names.map(escapeHtml).join(' ★ ') + ' ★ ';
+    var strip = 'CHART BY IG @ikifer ★ ' + names.map(escapeHtml).join(' ★ ') + ' ★ ';
     var heroBandEl = document.querySelector('.hero-band');
     if (heroBandEl) {
       heroBandEl.insertAdjacentHTML('afterend',

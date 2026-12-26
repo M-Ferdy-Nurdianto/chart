@@ -2217,59 +2217,8 @@ body.has-audio .batch-bar {
 }
 
 #cara-pakai .step-card,
-#cara-pakai .tutorial-card { background: var(--bg); }
-
-/* === REDESIGN HIJAU-UNGU SWAP === */
-/* --green sekarang berisi ungu, --purple berisi hijau */
-:root { --green:#7c3aed; --green-hover:#6d28d9; --on-green:#ffffff;
-  --purple:#22c55e; --purple-hover:#16a34a; --ink:#07130b; --accent:#a78bfa; }
-[data-theme="light"] { --accent:#6d28d9; }
-
-/* teks di atas hijau harus gelap */
-.hero, .hero h1, .hero-desc, .hero-stats-line, .hero-stats-line strong,
-.flow-info, .flow-info span, .btn-hero-outline, .featured-badge, .tutorial-badge,
-.chip.active, .view-btn.active, .play-btn.playing, .lyrics-panel-head,
-.lyrics-panel-artist, .lyrics-close-btn, .lyrics-sync-btn,
-.audio-lyrics-btn:hover, .audio-lyrics-btn[aria-expanded="true"] { color:var(--ink); }
-.tutorial-badge-mobile { color:#fff; }
-.btn-hero-outline, .lyrics-close-btn { border-color:var(--ink); }
-.btn-hero-outline:hover { background:var(--ink); color:#fff; }
-.step-num, .inline-link, .modal-file-link { color:var(--accent); }
-
-/* hero */
-.hero h1 { font-size:clamp(2.6rem,8vw,6rem); letter-spacing:-.045em; line-height:1.08; }
-.hero h1 mark { background:var(--green); color:#fff; padding:.02em .15em; line-height:1; display:inline-block; }
-.hero-stats-line strong { display:inline-block; font:700 2rem "Space Grotesk",sans-serif; }
-.flow { --size:clamp(180px,30vw,320px); }
-
-/* pita artis */
-.marquee { overflow:hidden; background:var(--green); color:#fff; white-space:nowrap; padding:12px 0; }
-.marquee div { display:inline-block; font:700 1.6rem "Space Grotesk",sans-serif;
-  animation:run 60s linear infinite; }
-@keyframes run { to { transform:translateX(-50%); } }
-
-/* card dan judul section */
-.charts-grid .card:hover { box-shadow:8px 8px 0 var(--green); transform:translate(-4px,-4px); }
-body { counter-reset:sec; }
-.section-title { counter-increment:sec; border:0; padding:0; font-size:clamp(1.8rem,4vw,2.8rem); }
-.section-title::before { content:"0" counter(sec) " "; color:var(--accent); }
-
-/* player: piringan + equalizer */
-.audio-cover { border-radius:50%; }
-.now-playing.playing .audio-cover { animation:spin 6s linear infinite; }
-.now-playing.playing .audio-meta::after { content:""; display:block; width:4px; height:10px;
-  background:#fff; box-shadow:7px 0 #fff,14px 0 #fff; transform-origin:bottom;
-  animation:eq .6s ease-in-out infinite alternate; }
-@keyframes spin { to { transform:rotate(360deg); } }
-@keyframes eq { from { transform:scaleY(.3); } }
-.lyrics-line { font-size:1.15rem; }
-.lyrics-line.active { font-size:1.35rem; }
-
-.reveal { opacity:0; transform:translateY(24px); transition:opacity .5s, transform .5s; }
-.reveal.in { opacity:1; transform:none; }
-@media (max-width:600px) { .charts-grid .card:hover { box-shadow:none; transform:none; } }
-@media (prefers-reduced-motion:reduce) {
-  .marquee div, .audio-cover, .audio-meta::after { animation:none !important; }
+#cara-pakai .tutorial-card {
+  background: var(--bg);
 }
 
 /* === REDESIGN HIJAU-UNGU SWAP === */
@@ -2335,13 +2284,15 @@ body { counter-reset:sec; }
 .hero h1 {
   font-size: clamp(2.6rem, 8vw, 6rem);
   letter-spacing: -.045em;
-  line-height: .95;
+  line-height: 1.08;
 }
 
 .hero h1 mark {
   background: var(--green);
   color: #fff;
-  padding: 0 .15em;
+  padding: .02em .15em;
+  line-height: 1;
+  display: inline-block;
 }
 
 .hero-stats-line strong {
@@ -2463,94 +2414,175 @@ body {
   }
 }
 
-/* Checkbox dan durasi menumpang di atas cover */
-.charts-grid .chart-card {
-  position: relative;
+/* === CREDIT CREATOR / CHARTER IG @ikifer === */
+.hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
 }
-
-.charts-grid .chart-card .card-top-bar {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 1;
-  padding: 8px;
-  border: 0;
-  background: none;
+.hero-badges .hero-kicker {
+  margin-bottom: 0;
 }
-
-.chart-card .card-select-text {
-  display: none;
-}
-
-.chart-card .card-select-label,
-.chart-card .card-duration {
-  background: var(--surface);
-  color: var(--text);
-  padding: 4px 7px;
-  border-radius: 6px;
-}
-
-/* Info jadi teks polos, ukuran file disembunyikan */
-.charts-grid .card-tags .tag {
-  border: 0;
-  background: none;
-  padding: 0;
-}
-
-.charts-grid .card-tags .tag+.tag::before {
-  content: "· ";
-}
-
-.charts-grid .card-tags .tag:last-child {
-  display: none;
-}
-
-.charts-grid .chart-card .card-info-btn {
-  display: none;
-}
-
-/* Card yang sedang diputar */
-.card:has(.play-btn.playing) {
-  border-color: var(--green);
-}
-
-/* Difficulty bentuk titik */
-.meter {
+.creator-pill {
   display: inline-flex;
   align-items: center;
-  gap: 3px;
-  margin-right: 8px;
+  gap: 7px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: #120f1a;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  box-shadow: 4px 4px 0 var(--green);
+  text-decoration: none;
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: transform 0.14s ease, background-color 0.14s ease;
 }
-
-.meter b {
-  font-size: .72rem;
-  color: var(--muted);
-  min-width: 12px;
+.creator-pill svg {
+  color: var(--purple);
+  flex-shrink: 0;
 }
-
-.meter i {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--line);
+.creator-pill strong {
+  color: var(--purple);
+  font-weight: 700;
 }
-
-.meter i.on {
+.creator-pill:hover {
   background: var(--green);
+  border-color: #120f1a;
+  box-shadow: 4px 4px 0 #120f1a;
+  transform: translate(-2px, -2px);
+}
+.creator-pill:hover svg,
+.creator-pill:hover strong {
+  color: #ffffff;
 }
 
-/* Ritme antar section */
-#cara-pakai {
-  background: var(--surface);
+.featured-badges-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.charter-ig-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--green);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.75rem;
+  font-weight: 600;
+  transition: transform 0.12s ease, background-color 0.12s ease;
+}
+.charter-ig-link:hover {
+  background: var(--green-hover);
+  transform: translateY(-1px);
+}
+.charter-prefix {
+  opacity: 0.88;
+  font-weight: 500;
+}
+.card-charter-row {
+  display: flex;
+  align-items: center;
+  margin-top: -2px;
+}
+.card-charter-row .charter-ig-link {
+  font-size: 0.72rem;
+  padding: 2px 8px;
+}
+.modal-meta .charter-ig-link {
+  margin-top: 2px;
+  font-size: 0.8rem;
+  padding: 4px 10px;
 }
 
-#cara-pakai .step-card,
-#cara-pakai .tutorial-card {
-  background: var(--bg);
+.catalog-creator-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: var(--radius-md);
+  background: var(--green);
+  color: #ffffff;
+  border: 2px solid var(--purple);
+  box-shadow: 4px 4px 0 var(--purple);
+  text-decoration: none;
+  font-size: 0.84rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+.catalog-creator-badge:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--purple);
 }
 
-.section-title {
-  border-left: 6px solid var(--purple);
-  padding-left: 10px;
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  text-align: left;
+}
+.footer-note {
+  flex: 1 1 320px;
+  line-height: 1.5;
+}
+.footer-credit-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border-radius: var(--radius-md);
+  background: var(--green);
+  color: #ffffff;
+  border: 2px solid var(--purple);
+  box-shadow: 5px 5px 0 var(--purple);
+  text-decoration: none;
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+.footer-credit-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0 var(--purple);
+}
+.footer-credit-copy {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+.footer-credit-label {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  opacity: 0.88;
+}
+.footer-credit-handle {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+}
+.footer-credit-arrow {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-left: 2px;
+}
+
+@media (max-width: 600px) {
+  .charts-grid.paged .card-charter-row {
+    display: none;
+  }
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+  .footer-note {
+    flex: 0 0 auto;
+  }
 }
