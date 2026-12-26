@@ -606,7 +606,7 @@
   var mobileGridMq = window.matchMedia('(max-width: 600px)');
 
   function isMobileGridMode() {
-    return mobileGridMq.matches && state.viewMode === 'grid';
+    return state.viewMode === 'grid'; // sekarang berlaku juga di desktop
   }
 
   function getPageStride() {
@@ -617,7 +617,13 @@
   }
 
   function computeMobilePageSize() {
-    return 9;
+    var cols = 3, rows = 3;
+    if (!mobileGridMq.matches) {
+      cols = Math.max(3, Math.floor((grid.parentElement.clientWidth - 48 + 16) / 236));
+      rows = 2;
+    }
+    grid.style.setProperty('--cols', cols);
+    return cols * rows;
   }
 
   function syncGridPager(totalPages) {
@@ -1253,6 +1259,15 @@
       });
     }, { passive: true });
   }
+
+  document.addEventListener('keydown', function (e) {
+    if (state.viewMode !== 'grid' || detailModal.open) return;
+    if (e.target.closest('input, select, .flow')) return;
+    var box = grid.getBoundingClientRect();
+    if (box.bottom < 0 || box.top > innerHeight) return;
+    if (e.key === 'ArrowLeft') gridPrevBtn.click();
+    if (e.key === 'ArrowRight') gridNextBtn.click();
+  });
 
   var handleViewportChange = function () {
     positionLyricsPanel();

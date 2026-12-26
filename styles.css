@@ -2423,9 +2423,11 @@ body {
   gap: 10px;
   margin-bottom: 10px;
 }
+
 .hero-badges .hero-kicker {
   margin-bottom: 0;
 }
+
 .creator-pill {
   display: inline-flex;
   align-items: center;
@@ -2441,20 +2443,24 @@ body {
   font-weight: 600;
   transition: transform 0.14s ease, background-color 0.14s ease;
 }
+
 .creator-pill svg {
   color: var(--purple);
   flex-shrink: 0;
 }
+
 .creator-pill strong {
   color: var(--purple);
   font-weight: 700;
 }
+
 .creator-pill:hover {
   background: var(--green);
   border-color: #120f1a;
   box-shadow: 4px 4px 0 #120f1a;
   transform: translate(-2px, -2px);
 }
+
 .creator-pill:hover svg,
 .creator-pill:hover strong {
   color: #ffffff;
@@ -2466,6 +2472,7 @@ body {
   align-items: center;
   gap: 8px;
 }
+
 .charter-ig-link {
   display: inline-flex;
   align-items: center;
@@ -2479,23 +2486,28 @@ body {
   font-weight: 600;
   transition: transform 0.12s ease, background-color 0.12s ease;
 }
+
 .charter-ig-link:hover {
   background: var(--green-hover);
   transform: translateY(-1px);
 }
+
 .charter-prefix {
   opacity: 0.88;
   font-weight: 500;
 }
+
 .card-charter-row {
   display: flex;
   align-items: center;
   margin-top: -2px;
 }
+
 .card-charter-row .charter-ig-link {
   font-size: 0.72rem;
   padding: 2px 8px;
 }
+
 .modal-meta .charter-ig-link {
   margin-top: 2px;
   font-size: 0.8rem;
@@ -2518,6 +2530,7 @@ body {
   white-space: nowrap;
   transition: transform 0.14s ease, box-shadow 0.14s ease;
 }
+
 .catalog-creator-badge:hover {
   transform: translate(-2px, -2px);
   box-shadow: 6px 6px 0 var(--purple);
@@ -2531,10 +2544,12 @@ body {
   gap: 16px;
   text-align: left;
 }
+
 .footer-note {
   flex: 1 1 320px;
   line-height: 1.5;
 }
+
 .footer-credit-card {
   display: inline-flex;
   align-items: center;
@@ -2548,26 +2563,31 @@ body {
   text-decoration: none;
   transition: transform 0.14s ease, box-shadow 0.14s ease;
 }
+
 .footer-credit-card:hover {
   transform: translate(-2px, -2px);
   box-shadow: 7px 7px 0 var(--purple);
 }
+
 .footer-credit-copy {
   display: flex;
   flex-direction: column;
   line-height: 1.15;
 }
+
 .footer-credit-label {
   font-size: 0.68rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   opacity: 0.88;
 }
+
 .footer-credit-handle {
   font-family: "Space Grotesk", sans-serif;
   font-size: 1rem;
   font-weight: 700;
 }
+
 .footer-credit-arrow {
   font-size: 1rem;
   font-weight: 700;
@@ -2578,11 +2598,150 @@ body {
   .charts-grid.paged .card-charter-row {
     display: none;
   }
+
   .footer-inner {
     flex-direction: column;
     text-align: center;
   }
+
   .footer-note {
     flex: 0 0 auto;
+  }
+}
+
+@media (min-width: 601px) {
+  .charts-grid.paged {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 8px;
+    scrollbar-width: none;
+    padding: 10px 8px;
+    margin: 0 -8px;
+  }
+  .charts-grid.paged::-webkit-scrollbar {
+    display: none;
+  }
+  .charts-grid.paged > .page {
+    flex: 0 0 100%;
+    min-width: 0;
+    display: grid;
+    grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+    gap: 16px;
+    align-content: start;
+    scroll-snap-align: start;
+  }
+  .grid-pager {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin-top: 16px;
+  }
+  .grid-pager-btn {
+    width: 48px;
+    height: 40px;
+    border: 2px solid var(--line);
+    border-radius: 8px;
+    background: var(--surface);
+    color: var(--text);
+    font-size: 1.3rem;
+    cursor: pointer;
+  }
+  .grid-pager-btn:hover:not(:disabled) {
+    border-color: var(--purple);
+    color: var(--accent);
+  }
+  .grid-pager-btn:disabled {
+    opacity: .4;
+    cursor: default;
+  }
+  .grid-page-text {
+    font-weight: 700;
+    min-width: 60px;
+    text-align: center;
+  }
+}
+
+/* Vinyl disc player peeking out behind square cover */
+.vinyl-wrap {
+  position: relative;
+  width: 76px;
+  height: 52px;
+}
+.vinyl-wrap .audio-cover {
+  position: relative;
+  z-index: 1;
+  width: 52px;
+  height: 52px;
+  border-radius: 4px;
+  animation: none !important;
+}
+.vinyl {
+  position: absolute;
+  top: 2px;
+  left: 28px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #07130b;
+  box-shadow: inset 0 0 0 4px #07130b, inset 0 0 0 5px #4a4263,
+    inset 0 0 0 8px #07130b, inset 0 0 0 9px #4a4263;
+}
+.vinyl::after {
+  content: "";
+  position: absolute;
+  inset: 15px;
+  border-radius: 50%;
+  background: #22c55e;
+}
+.vinyl::before {
+  content: "";
+  position: absolute;
+  top: 23px;
+  right: 3px;
+  z-index: 1;
+  width: 9px;
+  height: 2px;
+  background: #fff;
+}
+.now-playing.playing .vinyl {
+  animation: spin 2.5s linear infinite;
+}
+.audio-inner {
+  grid-template-columns: 76px minmax(120px, 210px) minmax(0, 1fr) auto;
+}
+
+@media (max-width: 720px) {
+  .vinyl-wrap {
+    grid-column: 1;
+    grid-row: 1;
+    width: 58px;
+    height: 40px;
+  }
+  .vinyl-wrap .audio-cover {
+    width: 40px;
+    height: 40px;
+  }
+  .vinyl {
+    left: 22px;
+    width: 36px;
+    height: 36px;
+  }
+  .vinyl::after {
+    inset: 11px;
+  }
+  .vinyl::before {
+    top: 17px;
+    width: 7px;
+  }
+  .audio-inner {
+    grid-template-columns: 58px minmax(0, 1fr) auto;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .now-playing.playing .vinyl {
+    animation: none;
   }
 }

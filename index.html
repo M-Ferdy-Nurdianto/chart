@@ -29,7 +29,7 @@
       }
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="styles.css?v=12" />
 </head>
 
 <body>
@@ -356,7 +356,10 @@
   <!-- 5. Preview Audio: Bar Hijau Solid Menempel di Bawah -->
   <div id="audioBar" class="now-playing hidden" role="region" aria-label="Pemutar preview audio">
     <div class="container audio-inner">
-      <img id="audioCover" class="cover audio-cover" src="" alt="" width="44" height="44" />
+      <div class="vinyl-wrap">
+        <span class="vinyl" aria-hidden="true"></span>
+        <img id="audioCover" class="cover audio-cover" src="" alt="" width="52" height="52" />
+      </div>
       <div class="audio-meta">
         <div id="audioTitle" class="audio-title"></div>
         <div id="audioArtist" class="audio-artist"></div>
@@ -448,8 +451,8 @@
     </div>
   </footer>
 
-  <script src="charts-data.js?v=10"></script>
-  <script src="app.js?v=10"></script>
+  <script src="charts-data.js?v=12"></script>
+  <script src="app.js?v=12"></script>
 </body>
 
 </html>
