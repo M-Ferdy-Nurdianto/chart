@@ -1,0 +1,29 @@
+# Exclude videos (user request: video tidak usah diikutkan)
+*.mp4
+*.webm
+*.mkv
+*.avi
+*.mov
+
+# Exclude charting tool stem cache / project files (not needed to play charts)
+@ikifer*.bin
+@ikifer.json
+
+# Local-only admin panel, SQLite tools & agent skills (jangan di-push ke GitHub)
+start.bat
+server.py
+admin.html
+charts.db
+.agents/
+skills-lock.json
+__pycache__/
+*.pyc
+*.db-wal
+*.db-shm
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+node_modules/

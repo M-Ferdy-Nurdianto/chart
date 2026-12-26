@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#120f1a" />
+  <title>ChartVault — Library Chart Clone Hero &amp; YARG</title>
+  <meta name="description" content="Download chart Clone Hero dan YARG siap main tanpa file video. Preview audio, filter artis dan instrumen, serta unduh langsung dalam format ZIP." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%237c3aed'/><circle cx='32' cy='32' r='18' fill='none' stroke='%2322c55e' stroke-width='6'/><circle cx='32' cy='32' r='5' fill='%23ffffff'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('chartvault-theme');
+        var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+        var theme = saved || (prefersLight ? 'light' : 'dark');
+        document.documentElement.setAttribute('data-theme', theme);
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', theme === 'light' ? '#f5f3fa' : '#120f1a');
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#katalog" class="skip-link">Lewati ke katalog chart</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="24" height="24" rx="6" fill="var(--purple)" />
+          <circle cx="14" cy="14" r="6" stroke="var(--green)" stroke-width="2.5" />
+          <circle cx="14" cy="14" r="2" fill="#ffffff" />
+        </svg>
+        <div class="brand-copy">
+          <span class="brand-title" translate="no">ChartVault</span>
+          <span class="brand-sub" id="catalogSummary">Arsip Chart Siap Main</span>
+        </div>
+      </a>
+
+      <nav class="header-nav" aria-label="Navigasi utama">
+        <a href="#highlight" class="nav-link">Pilihan</a>
+        <a href="#cara-pakai" class="nav-link">Cara Pakai</a>
+        <a href="#katalog" class="nav-link">Katalog</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Ubah tema gelap atau terang">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <span id="themeLabel" class="theme-label">Terang</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. Hero Blok Ungu Solid Selebar Layar -->
+    <section class="hero-band">
+      <div class="container hero">
+        <div class="hero-copy">
+          <span class="hero-kicker">Clone Hero &amp; YARG Library</span>
+          <h1>Chart Siap Main Tanpa Video Berat</h1>
+          <p class="hero-desc">
+            Unduh paket chart lengkap berisi audio <code>song.ogg</code>, notasi <code>notes.mid</code>/<code>.chart</code>, metadata <code>song.ini</code>, dan cover asli—siap ekstrak ke folder <code>Songs</code>.
+          </p>
+          <div class="hero-actions">
+            <a href="#katalog" class="btn-download hero-cta">Jelajahi Chart</a>
+            <a href="#cara-pakai" class="btn-hero-outline">Cara Pakai</a>
+            <a href="https://clonehero.net" target="_blank" rel="noopener noreferrer" class="btn-hero-outline">Download Clone Hero</a>
+          </div>
+          <p class="hero-stats-line" id="heroStatsLine" aria-label="Statistik katalog">
+            <strong id="statCharts">—</strong> Chart · <strong id="statArtists">—</strong> Artis · <strong id="statSize">—</strong> Total
+          </p>
+        </div>
+
+        <div class="flow" id="flow" tabindex="0" aria-label="Carousel album"></div>
+        <p class="flow-info" aria-live="off"><strong id="fTitle"></strong> <span id="fArtist"></span></p>
+      </div>
+    </section>
+
+    <!-- 2. Chart Pilihan: 1 Card Besar + 3 Card Kecil -->
+    <section id="highlight" class="section-block">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Chart Pilihan</h2>
+            <p class="section-sub">Rilisan terbaru dan chart multi-instrumen unggulan.</p>
+          </div>
+        </div>
+        <div id="featuredGrid" class="featured"></div>
+      </div>
+    </section>
+
+    <!-- 3. Cara Pakai: 3 Blok dengan Nomor Besar Hijau -->
+    <section id="cara-pakai" class="section-block">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Cara Pakai</h2>
+            <p class="section-sub">Tiga langkah singkat dari unduh sampai main di Clone Hero atau YARG.</p>
+          </div>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-num">01</span>
+            <h3 class="step-title">Pilih Lagu</h3>
+            <p class="step-desc">Cari judul atau filter berdasarkan artis, genre, dan instrumen. Dengarkan preview audio langsung di halaman.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">02</span>
+            <h3 class="step-title">Download ZIP</h3>
+            <p class="step-desc">Klik tombol Download pada lagu pilihan, atau centang beberapa lagu untuk mengunduh satu arsip ZIP gabungan.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">03</span>
+            <h3 class="step-title">Ekstrak ke Songs</h3>
+            <p class="step-desc">Belum punya gamenya? Unduh di <a href="https://clonehero.net" target="_blank" rel="noopener noreferrer" class="inline-link">clonehero.net</a>. Ekstrak folder lagu ke direktori <code>Songs/</code>, lalu jalankan <em>Scan Songs</em>.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. Katalog: Filter Bar Sticky + Toggle Grid/List -->
+    <section id="katalog" class="catalog-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Katalog Chart</h2>
+            <p class="section-sub">Klik nama artis pada lagu untuk menyaring seluruh lagu dari artis tersebut.</p>
+          </div>
+        </div>
+
+        <div class="toolbar" role="region" aria-label="Pencarian, filter, dan tampilan katalog">
+          <div class="search-row">
+            <div class="search-box">
+              <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+              </svg>
+              <label for="searchInput" class="sr-only">Cari chart</label>
+              <input id="searchInput" name="q" type="search" placeholder="Cari judul, artis, album, atau genre…" autocomplete="off" />
+            </div>
+
+            <div class="select-group">
+              <select id="artistFilter" name="artist" aria-label="Filter berdasarkan artis">
+                <option value="all">Semua Artis</option>
+              </select>
+
+              <select id="genreFilter" name="genre" aria-label="Filter berdasarkan genre">
+                <option value="all">Semua Genre</option>
+              </select>
+
+              <select id="sortSelect" name="sort" aria-label="Urutkan chart">
+                <option value="folder">Urut: Artis</option>
+                <option value="name">Urut: Judul Lagu</option>
+                <option value="year-desc">Urut: Tahun Terbaru</option>
+                <option value="length-desc">Urut: Durasi Terpanjang</option>
+                <option value="size-asc">Urut: Ukuran Terkecil</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <div class="pill-group" role="group" aria-label="Filter berdasarkan instrumen">
+              <button class="chip active" type="button" data-inst="all">Semua</button>
+              <button class="chip" type="button" data-inst="guitar">Guitar</button>
+              <button class="chip" type="button" data-inst="bass">Bass</button>
+              <button class="chip" type="button" data-inst="drums">Drums</button>
+              <button class="chip" type="button" data-inst="vocals">Vocals</button>
+            </div>
+
+            <div class="selection-controls">
+              <span id="resultCount" class="result-count" aria-live="polite">57 chart</span>
+              <button id="selectShownBtn" class="ghost-btn" type="button">Select shown</button>
+              <button id="clearSelectionBtn" class="ghost-btn hidden" type="button">Clear</button>
+
+              <div class="view-toggle" role="group" aria-label="Pilih tampilan katalog">
+                <button id="viewGridBtn" class="view-btn active" type="button" aria-label="Tampilan Grid" aria-pressed="true" title="Tampilan Grid">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="7" height="7" rx="1" />
+                    <rect x="14" y="3" width="7" height="7" rx="1" />
+                    <rect x="3" y="14" width="7" height="7" rx="1" />
+                    <rect x="14" y="14" width="7" height="7" rx="1" />
+                  </svg>
+                </button>
+                <button id="viewListBtn" class="view-btn" type="button" aria-label="Tampilan List" aria-pressed="false" title="Tampilan List">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="8" y1="6" x2="21" y2="6" />
+                    <line x1="8" y1="12" x2="21" y2="12" />
+                    <line x1="8" y1="18" x2="21" y2="18" />
+                    <circle cx="4" cy="6" r="1" fill="currentColor" />
+                    <circle cx="4" cy="12" r="1" fill="currentColor" />
+                    <circle cx="4" cy="18" r="1" fill="currentColor" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="chartsGrid" class="charts-grid" aria-live="polite"></div>
+
+        <div id="emptyState" class="empty-state hidden">
+          <p>Tidak ada chart yang cocok dengan filter saat ini.</p>
+          <button id="resetFiltersBtn" class="btn-secondary" type="button">Reset Filter</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="batchBar" class="batch-bar hidden" role="region" aria-label="Unduh banyak chart sekaligus">
+    <div class="batch-inner">
+      <span id="batchText">0 dipilih</span>
+      <div class="batch-actions">
+        <button id="batchCancelBtn" class="ghost-btn" type="button">Clear</button>
+        <button id="batchDownloadBtn" class="btn-download" type="button">Download</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. Preview Audio: Bar Hijau Solid Menempel di Bawah -->
+  <div id="audioBar" class="now-playing hidden" role="region" aria-label="Pemutar preview audio">
+    <div class="container audio-inner">
+      <img id="audioCover" class="cover audio-cover" src="" alt="" width="44" height="44" />
+      <div class="audio-meta">
+        <div id="audioTitle" class="audio-title"></div>
+        <div id="audioArtist" class="audio-artist"></div>
+      </div>
+      <button id="audioPlayBtn" class="audio-btn" type="button" aria-label="Putar atau jeda preview">
+        <svg id="audioPlayIcon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+        <svg id="audioPauseIcon" class="hidden" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+      </button>
+      <input id="audioSeek" class="audio-seek" type="range" min="0" max="100" value="0" aria-label="Geser posisi audio preview" />
+      <span id="audioTime" class="audio-time">0:00</span>
+      <button id="audioCloseBtn" class="audio-btn" type="button" aria-label="Tutup pemutar preview">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <dialog id="detailModal" class="detail-modal" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <img id="modalCover" class="cover modal-cover" src="" alt="" width="72" height="72" />
+          <div class="min-w-0">
+            <h2 id="modalTitle" class="modal-title">Judul</h2>
+            <p id="modalArtist" class="modal-artist">Artis</p>
+          </div>
+        </div>
+        <button id="modalCloseBtn" class="icon-btn" type="button" aria-label="Tutup detail chart">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div id="modalMeta" class="modal-meta"></div>
+      <div id="modalDiffs" class="modal-diffs"></div>
+
+      <div class="modal-files-section">
+        <h3 class="modal-section-title">Daftar File Chart (Tanpa Video)</h3>
+        <ul id="modalFilesList" class="modal-files-list"></ul>
+      </div>
+
+      <div class="modal-footer">
+        <button id="modalPreviewBtn" class="btn-secondary" type="button">Preview Audio</button>
+        <button id="modalDownloadBtn" class="btn-download" type="button">Download</button>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>ChartVault • Ekstrak file ZIP ke folder <code>Songs</code> di <a href="https://clonehero.net" target="_blank" rel="noopener noreferrer" class="inline-link">Clone Hero</a> atau YARG untuk langsung bermain.</span>
+    </div>
+  </footer>
+
+  <script src="charts-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
