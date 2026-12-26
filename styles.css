@@ -2620,10 +2620,12 @@ body {
     padding: 10px 8px;
     margin: 0 -8px;
   }
+
   .charts-grid.paged::-webkit-scrollbar {
     display: none;
   }
-  .charts-grid.paged > .page {
+
+  .charts-grid.paged>.page {
     flex: 0 0 100%;
     min-width: 0;
     display: grid;
@@ -2632,6 +2634,7 @@ body {
     align-content: start;
     scroll-snap-align: start;
   }
+
   .grid-pager {
     display: flex;
     justify-content: center;
@@ -2639,6 +2642,7 @@ body {
     gap: 16px;
     margin-top: 16px;
   }
+
   .grid-pager-btn {
     width: 48px;
     height: 40px;
@@ -2649,14 +2653,17 @@ body {
     font-size: 1.3rem;
     cursor: pointer;
   }
+
   .grid-pager-btn:hover:not(:disabled) {
     border-color: var(--purple);
     color: var(--accent);
   }
+
   .grid-pager-btn:disabled {
     opacity: .4;
     cursor: default;
   }
+
   .grid-page-text {
     font-weight: 700;
     min-width: 60px;
@@ -2744,4 +2751,9 @@ body {
   .now-playing.playing .vinyl {
     animation: none;
   }
+}
+
+@media (pointer: fine) {
+  .charts-grid.paged { cursor: grab; }
+  .charts-grid.paged.dragging { cursor: grabbing; scroll-snap-type: none; user-select: none; }
 }

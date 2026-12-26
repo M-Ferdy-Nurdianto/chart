@@ -1269,6 +1269,38 @@
     if (e.key === 'ArrowRight') gridNextBtn.click();
   });
 
+  var drag = null;
+  var dragTimer = null;
+  grid.addEventListener('pointerdown', function (e) {
+    if (e.pointerType !== 'mouse' || e.button !== 0 || !grid.classList.contains('paged')) return;
+    if (e.target.closest('button, input, label, a')) return;
+    clearTimeout(dragTimer);
+    drag = { x: e.clientX, left: grid.scrollLeft, page: state.gridPage, moved: false };
+  });
+  window.addEventListener('pointermove', function (e) {
+    if (!drag) return;
+    var dx = e.clientX - drag.x;
+    if (!drag.moved && Math.abs(dx) < 6) return;
+    drag.moved = true;
+    grid.classList.add('dragging');
+    grid.scrollLeft = drag.left - dx;
+  });
+  function endDrag(e) {
+    if (!drag) return;
+    if (drag.moved) {
+      var dx = e.clientX - drag.x;
+      if (typeof goToGridPage === 'function') {
+        goToGridPage(drag.page + (Math.abs(dx) > 80 ? (dx < 0 ? 1 : -1) : 0));
+      }
+      clearTimeout(dragTimer);
+      dragTimer = setTimeout(function () { grid.classList.remove('dragging'); }, 450);
+    }
+    drag = null;
+  }
+  window.addEventListener('pointerup', endDrag);
+  window.addEventListener('pointercancel', endDrag);
+  grid.addEventListener('dragstart', function (e) { e.preventDefault(); });
+
   var handleViewportChange = function () {
     positionLyricsPanel();
     var nowMobile = isMobileGridMode();
