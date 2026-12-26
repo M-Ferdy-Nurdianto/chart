@@ -1,15 +1,20 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#120f1a" />
   <title>ChartVault — Library Chart Clone Hero &amp; YARG</title>
-  <meta name="description" content="Download chart Clone Hero dan YARG siap main tanpa file video. Preview audio, filter artis dan instrumen, serta unduh langsung dalam format ZIP." />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%237c3aed'/><circle cx='32' cy='32' r='18' fill='none' stroke='%2322c55e' stroke-width='6'/><circle cx='32' cy='32' r='5' fill='%23ffffff'/></svg>" />
+  <meta name="description"
+    content="Download chart Clone Hero dan YARG siap main tanpa file video. Preview audio, filter artis dan instrumen, serta unduh langsung dalam format ZIP." />
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%237c3aed'/><circle cx='32' cy='32' r='18' fill='none' stroke='%2322c55e' stroke-width='6'/><circle cx='32' cy='32' r='5' fill='%23ffffff'/></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet" />
   <script>
     (function () {
       try {
@@ -24,8 +29,9 @@
       }
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=7" />
+  <link rel="stylesheet" href="styles.css?v=9" />
 </head>
+
 <body>
   <a href="#katalog" class="skip-link">Lewati ke katalog chart</a>
 
@@ -51,11 +57,14 @@
 
       <div class="header-actions">
         <button id="themeToggle" class="icon-btn" type="button" aria-label="Ubah tema gelap atau terang">
-          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4" />
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
           </svg>
-          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
           </svg>
           <span id="themeLabel" class="theme-label">Terang</span>
@@ -70,17 +79,21 @@
       <div class="container hero">
         <div class="hero-copy">
           <span class="hero-kicker">Clone Hero &amp; YARG Library</span>
-          <h1>Chart Siap Main Tanpa Video Berat</h1>
+          <h1>Chart Siap Main Tanpa <mark>Video</mark> Berat</h1>
           <p class="hero-desc">
-            Unduh paket chart lengkap berisi audio <code>song.ogg</code>, notasi <code>notes.mid</code>/<code>.chart</code>, metadata <code>song.ini</code>, dan cover asli—siap ekstrak ke folder <code>Songs</code>.
+            Unduh paket chart lengkap berisi audio <code>song.ogg</code>, notasi
+            <code>notes.mid</code>/<code>.chart</code>, metadata <code>song.ini</code>, dan cover asli—siap ekstrak ke
+            folder <code>Songs</code>.
           </p>
           <div class="hero-actions">
             <a href="#katalog" class="btn-download hero-cta">Jelajahi Chart</a>
             <a href="#cara-pakai" class="btn-hero-outline">Cara Pakai</a>
-            <a href="https://clonehero.net" target="_blank" rel="noopener noreferrer" class="btn-hero-outline">Download Clone Hero</a>
+            <a href="https://clonehero.net" target="_blank" rel="noopener noreferrer" class="btn-hero-outline">Download
+              Clone Hero</a>
           </div>
           <p class="hero-stats-line" id="heroStatsLine" aria-label="Statistik katalog">
-            <strong id="statCharts">—</strong> Chart · <strong id="statArtists">—</strong> Artis · <strong id="statSize">—</strong> Total
+            <strong id="statCharts">—</strong> Chart · <strong id="statArtists">—</strong> Artis · <strong
+              id="statSize">—</strong> Total
           </p>
         </div>
 
@@ -116,47 +129,63 @@
           <li class="step-card">
             <span class="step-num">01</span>
             <h3 class="step-title">Pilih Lagu</h3>
-            <p class="step-desc">Cari judul atau filter berdasarkan artis, genre, dan instrumen. Dengarkan preview audio langsung di halaman.</p>
+            <p class="step-desc">Cari judul atau filter berdasarkan artis, genre, dan instrumen. Dengarkan preview audio
+              langsung di halaman.</p>
           </li>
           <li class="step-card">
             <span class="step-num">02</span>
             <h3 class="step-title">Download ZIP</h3>
-            <p class="step-desc">Klik tombol Download pada lagu pilihan, atau centang beberapa lagu untuk mengunduh satu arsip ZIP gabungan.</p>
+            <p class="step-desc">Klik tombol Download pada lagu pilihan, atau centang beberapa lagu untuk mengunduh satu
+              arsip ZIP gabungan.</p>
           </li>
           <li class="step-card">
             <span class="step-num">03</span>
             <h3 class="step-title">Ekstrak ke Songs</h3>
-            <p class="step-desc">Belum punya gamenya? Unduh di <a href="https://clonehero.net" target="_blank" rel="noopener noreferrer" class="inline-link">clonehero.net</a>. Ekstrak folder lagu ke direktori <code>Songs/</code>, lalu jalankan <em>Scan Songs</em>.</p>
+            <p class="step-desc">Belum punya gamenya? Unduh di <a href="https://clonehero.net" target="_blank"
+                rel="noopener noreferrer" class="inline-link">clonehero.net</a>. Ekstrak folder lagu ke direktori
+              <code>Songs/</code>, lalu jalankan <em>Scan Songs</em>.</p>
           </li>
         </ol>
 
         <div class="tutorial-grid">
           <article class="card tutorial-card" data-yt="wtyr52pI21g">
             <div class="tutorial-media">
-              <button class="tutorial-thumb-btn" type="button" aria-label="Putar tutorial download dan instal Clone Hero di PC">
-                <img src="https://i.ytimg.com/vi/wtyr52pI21g/hqdefault.jpg" alt="Thumbnail Tutorial Download dan Instal Clone Hero PC" width="480" height="360" loading="lazy" decoding="async" />
+              <button class="tutorial-thumb-btn" type="button"
+                aria-label="Putar tutorial download dan instal Clone Hero di PC">
+                <img src="https://i.ytimg.com/vi/wtyr52pI21g/hqdefault.jpg"
+                  alt="Thumbnail Tutorial Download dan Instal Clone Hero PC" width="480" height="360" loading="lazy"
+                  decoding="async" />
                 <span class="tutorial-play-pill" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <polygon points="6 4 20 12 6 20 6 4" />
+                  </svg>
                 </span>
               </button>
             </div>
             <div class="tutorial-body">
               <span class="tutorial-badge">Versi PC · Windows</span>
               <h3 class="tutorial-title">Tutorial Download &amp; Instal Clone Hero</h3>
-              <p class="tutorial-desc">Panduan lengkap pasang Clone Hero di PC sampai siap scan lagu dari ChartVault.</p>
+              <p class="tutorial-desc">Panduan lengkap pasang Clone Hero di PC sampai siap scan lagu dari ChartVault.
+              </p>
               <div class="tutorial-actions">
                 <button class="btn-download tutorial-watch-btn" type="button">Putar Video</button>
-                <a class="btn-secondary tutorial-ext-link" href="https://youtu.be/wtyr52pI21g" target="_blank" rel="noopener noreferrer">Buka YouTube</a>
+                <a class="btn-secondary tutorial-ext-link" href="https://youtu.be/wtyr52pI21g" target="_blank"
+                  rel="noopener noreferrer">Buka YouTube</a>
               </div>
             </div>
           </article>
 
           <article class="card tutorial-card" data-yt="Nst3snZwYac">
             <div class="tutorial-media">
-              <button class="tutorial-thumb-btn" type="button" aria-label="Putar tutorial Clone Hero versi mobile Android">
-                <img src="https://i.ytimg.com/vi/Nst3snZwYac/hqdefault.jpg" alt="Thumbnail Tutorial Clone Hero Versi Mobile Android" width="480" height="360" loading="lazy" decoding="async" />
+              <button class="tutorial-thumb-btn" type="button"
+                aria-label="Putar tutorial Clone Hero versi mobile Android">
+                <img src="https://i.ytimg.com/vi/Nst3snZwYac/hqdefault.jpg"
+                  alt="Thumbnail Tutorial Clone Hero Versi Mobile Android" width="480" height="360" loading="lazy"
+                  decoding="async" />
                 <span class="tutorial-play-pill" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <polygon points="6 4 20 12 6 20 6 4" />
+                  </svg>
                 </span>
               </button>
             </div>
@@ -166,7 +195,8 @@
               <p class="tutorial-desc">Cara instal dan memasukkan folder lagu ke Clone Hero versi Android.</p>
               <div class="tutorial-actions">
                 <button class="btn-download tutorial-watch-btn" type="button">Putar Video</button>
-                <a class="btn-secondary tutorial-ext-link" href="https://youtu.be/Nst3snZwYac" target="_blank" rel="noopener noreferrer">Buka YouTube</a>
+                <a class="btn-secondary tutorial-ext-link" href="https://youtu.be/Nst3snZwYac" target="_blank"
+                  rel="noopener noreferrer">Buka YouTube</a>
               </div>
             </div>
           </article>
@@ -187,12 +217,14 @@
         <div class="toolbar" role="region" aria-label="Pencarian, filter, dan tampilan katalog">
           <div class="search-row">
             <div class="search-box">
-              <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <circle cx="11" cy="11" r="8" />
                 <path d="m21 21-4.3-4.3" />
               </svg>
               <label for="searchInput" class="sr-only">Cari chart</label>
-              <input id="searchInput" name="q" type="search" placeholder="Cari judul, artis, album, atau genre…" autocomplete="off" />
+              <input id="searchInput" name="q" type="search" placeholder="Cari judul, artis, album, atau genre…"
+                autocomplete="off" />
             </div>
 
             <div class="select-group">
@@ -229,16 +261,20 @@
               <button id="clearSelectionBtn" class="ghost-btn hidden" type="button">Clear</button>
 
               <div class="view-toggle" role="group" aria-label="Pilih tampilan katalog">
-                <button id="viewGridBtn" class="view-btn active" type="button" aria-label="Tampilan Grid" aria-pressed="true" title="Tampilan Grid">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <button id="viewGridBtn" class="view-btn active" type="button" aria-label="Tampilan Grid"
+                  aria-pressed="true" title="Tampilan Grid">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <rect x="3" y="3" width="7" height="7" rx="1" />
                     <rect x="14" y="3" width="7" height="7" rx="1" />
                     <rect x="3" y="14" width="7" height="7" rx="1" />
                     <rect x="14" y="14" width="7" height="7" rx="1" />
                   </svg>
                 </button>
-                <button id="viewListBtn" class="view-btn" type="button" aria-label="Tampilan List" aria-pressed="false" title="Tampilan List">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <button id="viewListBtn" class="view-btn" type="button" aria-label="Tampilan List" aria-pressed="false"
+                  title="Tampilan List">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <line x1="8" y1="6" x2="21" y2="6" />
                     <line x1="8" y1="12" x2="21" y2="12" />
                     <line x1="8" y1="18" x2="21" y2="18" />
@@ -286,7 +322,10 @@
         <span id="lyricsPanelArtist" class="lyrics-panel-artist"></span>
       </div>
       <button id="lyricsCloseBtn" class="icon-btn lyrics-close-btn" type="button" aria-label="Tutup panel lirik">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12" />
+        </svg>
       </button>
     </div>
     <div id="lyricsBody" class="lyrics-body"></div>
@@ -305,17 +344,28 @@
         <div id="audioLyricLine" class="audio-lyric-line" aria-live="off">♪</div>
         <div class="audio-timeline">
           <button id="audioPlayBtn" class="audio-btn" type="button" aria-label="Putar atau jeda preview">
-            <svg id="audioPlayIcon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
-            <svg id="audioPauseIcon" class="hidden" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+            <svg id="audioPlayIcon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <polygon points="6 4 20 12 6 20 6 4" />
+            </svg>
+            <svg id="audioPauseIcon" class="hidden" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"
+              aria-hidden="true">
+              <rect x="6" y="4" width="4" height="16" />
+              <rect x="14" y="4" width="4" height="16" />
+            </svg>
           </button>
-          <input id="audioSeek" class="audio-seek" type="range" min="0" max="100" value="0" aria-label="Geser posisi audio preview" />
+          <input id="audioSeek" class="audio-seek" type="range" min="0" max="100" value="0"
+            aria-label="Geser posisi audio preview" />
           <span id="audioTime" class="audio-time">0:00</span>
         </div>
       </div>
       <div class="audio-right">
-        <button id="audioLyricsBtn" class="audio-lyrics-btn hidden" type="button" aria-expanded="false" aria-controls="lyricsPanel">Lirik</button>
+        <button id="audioLyricsBtn" class="audio-lyrics-btn hidden" type="button" aria-expanded="false"
+          aria-controls="lyricsPanel">Lirik</button>
         <button id="audioCloseBtn" class="audio-btn" type="button" aria-label="Tutup pemutar preview">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
         </button>
       </div>
     </div>
@@ -332,7 +382,10 @@
           </div>
         </div>
         <button id="modalCloseBtn" class="icon-btn" type="button" aria-label="Tutup detail chart">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
         </button>
       </div>
 
@@ -353,11 +406,14 @@
 
   <footer class="site-footer">
     <div class="container">
-      <span>ChartVault • Ekstrak file ZIP ke folder <code>Songs</code> di <a href="https://clonehero.net" target="_blank" rel="noopener noreferrer" class="inline-link">Clone Hero</a> atau YARG untuk langsung bermain.</span>
+      <span>ChartVault • Ekstrak file ZIP ke folder <code>Songs</code> di <a href="https://clonehero.net"
+          target="_blank" rel="noopener noreferrer" class="inline-link">Clone Hero</a> atau YARG untuk langsung
+        bermain.</span>
     </div>
   </footer>
 
-  <script src="charts-data.js?v=7"></script>
-  <script src="app.js?v=7"></script>
+  <script src="charts-data.js?v=9"></script>
+  <script src="app.js?v=9"></script>
 </body>
+
 </html>

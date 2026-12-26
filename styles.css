@@ -55,7 +55,9 @@ body {
   -webkit-tap-highlight-color: transparent;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   font-family: "Space Grotesk", "Noto Sans JP", system-ui, sans-serif;
   text-wrap: balance;
 }
@@ -271,8 +273,8 @@ input[type="range"] {
 .hero-desc code {
   padding: 1px 6px;
   border-radius: 4px;
-  background: rgba(18, 15, 26, 0.35);
-  color: #ffffff;
+  background: rgba(7, 19, 11, 0.14);
+  color: var(--ink);
   font-size: 0.88em;
 }
 
@@ -1632,6 +1634,7 @@ body.has-audio .batch-bar {
   .charts-grid.list-view .chart-row {
     grid-template-columns: 22px 58px 34px minmax(140px, 1.4fr) minmax(150px, 1.2fr) 68px auto;
   }
+
   .row-meta,
   .row-duration {
     display: none;
@@ -1642,9 +1645,11 @@ body.has-audio .batch-bar {
   .featured-main {
     grid-template-columns: 1fr;
   }
+
   .steps-grid {
     grid-template-columns: 1fr;
   }
+
   .header-nav {
     display: none;
   }
@@ -1662,92 +1667,116 @@ body.has-audio .batch-bar {
     grid-template-columns: 1fr;
     gap: 12px;
   }
+
   .tutorial-body {
     padding: 12px;
   }
+
   .tutorial-title {
     font-size: 0.98rem;
   }
+
   .tutorial-actions {
     flex-direction: row;
   }
+
   .container {
     padding: 0 12px;
   }
+
   .site-header {
     position: relative;
   }
+
   .theme-label {
     display: none;
   }
+
   .hero {
     padding: 32px 12px;
     gap: 20px;
   }
+
   .hero h1 {
     font-size: clamp(1.8rem, 7.5vw, 2.5rem);
   }
+
   .hero-desc {
     font-size: 0.9rem;
   }
+
   .hero-actions {
     gap: 8px;
   }
+
   .hero .btn-download,
   .btn-hero-outline {
     height: 40px;
     padding: 0 14px;
     font-size: 0.84rem;
   }
+
   .hero-stats-line {
     font-size: 0.86rem;
     margin-top: 16px;
   }
+
   .flow {
     --size: clamp(140px, 38vw, 200px);
     height: calc(var(--size) + 36px);
   }
+
   .section-block {
     padding: 28px 0;
   }
+
   .catalog-section {
     padding: 28px 0 112px;
   }
+
   .featured {
     grid-template-columns: 1fr;
   }
+
   .featured-main {
     padding: 12px;
     gap: 14px;
   }
+
   .featured-small {
     grid-template-columns: 64px minmax(0, 1fr);
     gap: 10px;
     padding: 10px;
   }
+
   .featured-small-actions {
     flex-wrap: wrap;
   }
+
   .toolbar {
     position: static;
     padding: 10px;
     gap: 8px;
   }
+
   .select-group {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     width: 100%;
     gap: 6px;
   }
+
   .select-group select {
     max-width: none;
     width: 100%;
     height: 34px;
     font-size: 0.8rem;
   }
+
   .select-group select:last-child {
     grid-column: 1 / -1;
   }
+
   .pill-group {
     flex-wrap: nowrap;
     overflow-x: auto;
@@ -1755,15 +1784,18 @@ body.has-audio .batch-bar {
     padding-bottom: 2px;
     scrollbar-width: none;
   }
+
   .pill-group::-webkit-scrollbar {
     display: none;
   }
+
   .chip {
     flex-shrink: 0;
     height: 30px;
     padding: 0 9px;
     font-size: 0.74rem;
   }
+
   .selection-controls {
     width: 100%;
     justify-content: space-between;
@@ -1774,51 +1806,65 @@ body.has-audio .batch-bar {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 8px;
   }
+
   .charts-grid .card {
     border-radius: 8px;
     contain-intrinsic-size: 110px 230px;
   }
+
   .charts-grid .card:hover {
     transform: none;
   }
+
   .charts-grid .card .card-top-bar {
     padding: 4px 6px;
   }
+
   .charts-grid .card .card-select-text {
     display: none;
   }
+
   .charts-grid .card .card-select {
     width: 15px;
     height: 15px;
   }
+
   .charts-grid .card .card-duration {
     font-size: 0.68rem;
   }
+
   .charts-grid .card .card-body {
     padding: 6px 7px 8px;
     gap: 4px;
   }
+
   .charts-grid .card .card-title {
     font-size: 0.76rem;
   }
+
   .charts-grid .card .card-artist-btn {
     font-size: 0.68rem;
   }
+
   .charts-grid .card .card-tags {
     display: none;
   }
+
   .charts-grid .card .diff-row {
     gap: 3px;
     padding-top: 0;
   }
+
   .charts-grid .card .diff-badge {
     font-size: 0.62rem;
     padding: 1px 4px;
   }
+
   .charts-grid .card .card-actions {
     gap: 4px;
     margin-top: 4px;
   }
+
   .charts-grid .card .btn-download {
     height: 28px;
     font-size: 0.68rem;
@@ -1826,11 +1872,13 @@ body.has-audio .batch-bar {
     border-radius: 6px;
     min-width: 0;
   }
+
   .charts-grid .card .play-btn {
     width: 28px;
     height: 28px;
     border-radius: 6px;
   }
+
   .charts-grid .card .card-info-btn {
     display: none;
   }
@@ -1841,12 +1889,14 @@ body.has-audio .batch-bar {
     gap: 10px;
     padding: 10px;
   }
+
   .charts-grid.list-view .chart-row .cover-list {
     width: 54px;
     height: 54px;
     grid-column: 1;
     grid-row: 1 / span 2;
   }
+
   .chart-row .row-check,
   .chart-row .play-btn,
   .chart-row .row-meta,
@@ -1856,21 +1906,26 @@ body.has-audio .batch-bar {
   .chart-row .btn-dl-text {
     display: none;
   }
+
   .chart-row .row-main {
     grid-column: 2;
     grid-row: 1;
   }
+
   .chart-row .row-diffs {
     grid-column: 2;
     grid-row: 2;
   }
+
   .chart-row .row-actions {
     grid-column: 3;
     grid-row: 1 / span 2;
   }
+
   .chart-row .btn-dl-icon {
     display: inline-flex;
   }
+
   .chart-row .card-download-btn {
     width: 40px;
     height: 40px;
@@ -1881,40 +1936,48 @@ body.has-audio .batch-bar {
   body.has-audio {
     padding-bottom: 168px;
   }
+
   .now-playing {
     padding: 8px 12px;
   }
+
   .audio-inner {
     display: grid;
     grid-template-columns: 38px minmax(0, 1fr) auto;
     gap: 6px 8px;
     align-items: center;
   }
+
   .audio-cover {
     width: 38px;
     height: 38px;
     grid-column: 1;
     grid-row: 1;
   }
+
   .audio-meta {
     grid-column: 2;
     grid-row: 1;
   }
+
   .audio-right {
     grid-column: 3;
     grid-row: 1;
     gap: 6px;
   }
+
   .audio-lyrics-btn {
     height: 32px;
     padding: 0 10px;
     font-size: 0.76rem;
   }
+
   .audio-center {
     grid-column: 1 / -1;
     grid-row: 2 / span 2;
     display: contents;
   }
+
   .audio-lyric-line {
     grid-column: 1 / -1;
     grid-row: 2;
@@ -1927,25 +1990,31 @@ body.has-audio .batch-bar {
     line-height: 1.3;
     min-height: 0;
   }
+
   .audio-timeline {
     grid-column: 1 / -1;
     grid-row: 3;
     gap: 8px;
   }
+
   .now-playing.no-lyrics .audio-timeline {
     grid-row: 2;
   }
+
   .audio-btn {
     width: 34px;
     height: 34px;
   }
+
   .audio-time {
     min-width: 36px;
     font-size: 0.74rem;
   }
+
   body.has-audio .batch-bar {
     bottom: 156px;
   }
+
   body.has-audio.no-lyrics-active .batch-bar {
     bottom: 112px;
   }
@@ -1974,11 +2043,13 @@ body.has-audio .batch-bar {
   html {
     scroll-behavior: auto;
   }
+
   .card,
   .flow img,
   .audio-lyric-line {
     transition: none;
   }
+
   .card:hover {
     transform: none;
   }
@@ -1997,10 +2068,12 @@ body.has-audio .batch-bar {
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
   }
+
   .charts-grid.paged::-webkit-scrollbar {
     display: none;
   }
-  .charts-grid.paged > .page {
+
+  .charts-grid.paged>.page {
     flex: 0 0 100% !important;
     min-width: 0;
     display: grid !important;
@@ -2010,13 +2083,16 @@ body.has-audio .batch-bar {
     scroll-snap-align: start;
     scroll-snap-stop: always;
   }
+
   .charts-grid.paged .card {
     width: auto;
     min-width: 0;
   }
+
   .charts-grid.paged .diff-row {
     display: none;
   }
+
   .grid-pager {
     display: flex;
     align-items: center;
@@ -2024,6 +2100,7 @@ body.has-audio .batch-bar {
     gap: 16px;
     margin-top: 14px;
   }
+
   .grid-pager-btn {
     width: 40px;
     height: 36px;
@@ -2037,14 +2114,17 @@ body.has-audio .batch-bar {
     place-items: center;
     cursor: pointer;
   }
+
   .grid-pager-btn:hover:not(:disabled) {
     border-color: var(--green);
     color: var(--green);
   }
+
   .grid-pager-btn:disabled {
     opacity: 0.4;
     cursor: default;
   }
+
   .grid-page-text {
     min-width: 58px;
     text-align: center;
@@ -2055,35 +2135,422 @@ body.has-audio .batch-bar {
 }
 
 /* Checkbox dan durasi menumpang di atas cover */
-.charts-grid .chart-card { position: relative; }
-.charts-grid .chart-card .card-top-bar {
-  position: absolute; top: 0; left: 0; right: 0; z-index: 1;
-  padding: 8px; border: 0; background: none;
+.charts-grid .chart-card {
+  position: relative;
 }
-.chart-card .card-select-text { display: none; }
+
+.charts-grid .chart-card .card-top-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1;
+  padding: 8px;
+  border: 0;
+  background: none;
+}
+
+.chart-card .card-select-text {
+  display: none;
+}
+
 .chart-card .card-select-label,
 .chart-card .card-duration {
-  background: var(--surface); color: var(--text);
-  padding: 4px 7px; border-radius: 6px;
+  background: var(--surface);
+  color: var(--text);
+  padding: 4px 7px;
+  border-radius: 6px;
 }
 
 /* Info jadi teks polos, ukuran file disembunyikan */
-.charts-grid .card-tags .tag { border: 0; background: none; padding: 0; }
-.charts-grid .card-tags .tag + .tag::before { content: "· "; }
-.charts-grid .card-tags .tag:last-child { display: none; }
-.charts-grid .chart-card .card-info-btn { display: none; }
+.charts-grid .card-tags .tag {
+  border: 0;
+  background: none;
+  padding: 0;
+}
+
+.charts-grid .card-tags .tag+.tag::before {
+  content: "· ";
+}
+
+.charts-grid .card-tags .tag:last-child {
+  display: none;
+}
+
+.charts-grid .chart-card .card-info-btn {
+  display: none;
+}
 
 /* Card yang sedang diputar */
-.card:has(.play-btn.playing) { border-color: var(--green); }
+.card:has(.play-btn.playing) {
+  border-color: var(--green);
+}
 
 /* Difficulty bentuk titik */
-.meter { display: inline-flex; align-items: center; gap: 3px; margin-right: 8px; }
-.meter b { font-size: .72rem; color: var(--muted); min-width: 12px; }
-.meter i { width: 6px; height: 6px; border-radius: 50%; background: var(--line); }
-.meter i.on { background: var(--green); }
+.meter {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  margin-right: 8px;
+}
+
+.meter b {
+  font-size: .72rem;
+  color: var(--muted);
+  min-width: 12px;
+}
+
+.meter i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--line);
+}
+
+.meter i.on {
+  background: var(--green);
+}
 
 /* Ritme antar section */
-#cara-pakai { background: var(--surface); }
+#cara-pakai {
+  background: var(--surface);
+}
+
 #cara-pakai .step-card,
 #cara-pakai .tutorial-card { background: var(--bg); }
-.section-title { border-left: 6px solid var(--purple); padding-left: 10px; }
+
+/* === REDESIGN HIJAU-UNGU SWAP === */
+/* --green sekarang berisi ungu, --purple berisi hijau */
+:root { --green:#7c3aed; --green-hover:#6d28d9; --on-green:#ffffff;
+  --purple:#22c55e; --purple-hover:#16a34a; --ink:#07130b; --accent:#a78bfa; }
+[data-theme="light"] { --accent:#6d28d9; }
+
+/* teks di atas hijau harus gelap */
+.hero, .hero h1, .hero-desc, .hero-stats-line, .hero-stats-line strong,
+.flow-info, .flow-info span, .btn-hero-outline, .featured-badge, .tutorial-badge,
+.chip.active, .view-btn.active, .play-btn.playing, .lyrics-panel-head,
+.lyrics-panel-artist, .lyrics-close-btn, .lyrics-sync-btn,
+.audio-lyrics-btn:hover, .audio-lyrics-btn[aria-expanded="true"] { color:var(--ink); }
+.tutorial-badge-mobile { color:#fff; }
+.btn-hero-outline, .lyrics-close-btn { border-color:var(--ink); }
+.btn-hero-outline:hover { background:var(--ink); color:#fff; }
+.step-num, .inline-link, .modal-file-link { color:var(--accent); }
+
+/* hero */
+.hero h1 { font-size:clamp(2.6rem,8vw,6rem); letter-spacing:-.045em; line-height:1.08; }
+.hero h1 mark { background:var(--green); color:#fff; padding:.02em .15em; line-height:1; display:inline-block; }
+.hero-stats-line strong { display:inline-block; font:700 2rem "Space Grotesk",sans-serif; }
+.flow { --size:clamp(180px,30vw,320px); }
+
+/* pita artis */
+.marquee { overflow:hidden; background:var(--green); color:#fff; white-space:nowrap; padding:12px 0; }
+.marquee div { display:inline-block; font:700 1.6rem "Space Grotesk",sans-serif;
+  animation:run 60s linear infinite; }
+@keyframes run { to { transform:translateX(-50%); } }
+
+/* card dan judul section */
+.charts-grid .card:hover { box-shadow:8px 8px 0 var(--green); transform:translate(-4px,-4px); }
+body { counter-reset:sec; }
+.section-title { counter-increment:sec; border:0; padding:0; font-size:clamp(1.8rem,4vw,2.8rem); }
+.section-title::before { content:"0" counter(sec) " "; color:var(--accent); }
+
+/* player: piringan + equalizer */
+.audio-cover { border-radius:50%; }
+.now-playing.playing .audio-cover { animation:spin 6s linear infinite; }
+.now-playing.playing .audio-meta::after { content:""; display:block; width:4px; height:10px;
+  background:#fff; box-shadow:7px 0 #fff,14px 0 #fff; transform-origin:bottom;
+  animation:eq .6s ease-in-out infinite alternate; }
+@keyframes spin { to { transform:rotate(360deg); } }
+@keyframes eq { from { transform:scaleY(.3); } }
+.lyrics-line { font-size:1.15rem; }
+.lyrics-line.active { font-size:1.35rem; }
+
+.reveal { opacity:0; transform:translateY(24px); transition:opacity .5s, transform .5s; }
+.reveal.in { opacity:1; transform:none; }
+@media (max-width:600px) { .charts-grid .card:hover { box-shadow:none; transform:none; } }
+@media (prefers-reduced-motion:reduce) {
+  .marquee div, .audio-cover, .audio-meta::after { animation:none !important; }
+}
+
+/* === REDESIGN HIJAU-UNGU SWAP === */
+/* --green sekarang berisi ungu, --purple berisi hijau */
+:root {
+  --green: #7c3aed;
+  --green-hover: #6d28d9;
+  --on-green: #ffffff;
+  --purple: #22c55e;
+  --purple-hover: #16a34a;
+  --ink: #07130b;
+  --accent: #a78bfa;
+}
+
+[data-theme="light"] {
+  --accent: #6d28d9;
+}
+
+/* teks di atas hijau harus gelap */
+.hero,
+.hero h1,
+.hero-desc,
+.hero-stats-line,
+.hero-stats-line strong,
+.flow-info,
+.flow-info span,
+.btn-hero-outline,
+.featured-badge,
+.tutorial-badge,
+.chip.active,
+.view-btn.active,
+.play-btn.playing,
+.lyrics-panel-head,
+.lyrics-panel-artist,
+.lyrics-close-btn,
+.lyrics-sync-btn,
+.audio-lyrics-btn:hover,
+.audio-lyrics-btn[aria-expanded="true"] {
+  color: var(--ink);
+}
+
+.tutorial-badge-mobile {
+  color: #fff;
+}
+
+.btn-hero-outline,
+.lyrics-close-btn {
+  border-color: var(--ink);
+}
+
+.btn-hero-outline:hover {
+  background: var(--ink);
+  color: #fff;
+}
+
+.step-num,
+.inline-link,
+.modal-file-link {
+  color: var(--accent);
+}
+
+/* hero */
+.hero h1 {
+  font-size: clamp(2.6rem, 8vw, 6rem);
+  letter-spacing: -.045em;
+  line-height: .95;
+}
+
+.hero h1 mark {
+  background: var(--green);
+  color: #fff;
+  padding: 0 .15em;
+}
+
+.hero-stats-line strong {
+  display: inline-block;
+  font: 700 2rem "Space Grotesk", sans-serif;
+}
+
+.flow {
+  --size: clamp(180px, 30vw, 320px);
+}
+
+/* pita artis */
+.marquee {
+  overflow: hidden;
+  background: var(--green);
+  color: #fff;
+  white-space: nowrap;
+  padding: 12px 0;
+}
+
+.marquee div {
+  display: inline-block;
+  font: 700 1.6rem "Space Grotesk", sans-serif;
+  animation: run 60s linear infinite;
+}
+
+@keyframes run {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* card dan judul section */
+.charts-grid .card:hover {
+  box-shadow: 8px 8px 0 var(--green);
+  transform: translate(-4px, -4px);
+}
+
+body {
+  counter-reset: sec;
+}
+
+.section-title {
+  counter-increment: sec;
+  border: 0;
+  padding: 0;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+}
+
+.section-title::before {
+  content: "0" counter(sec) " ";
+  color: var(--accent);
+}
+
+/* player: piringan + equalizer */
+.audio-cover {
+  border-radius: 50%;
+}
+
+.now-playing.playing .audio-cover {
+  animation: spin 6s linear infinite;
+}
+
+.now-playing.playing .audio-meta::after {
+  content: "";
+  display: block;
+  width: 4px;
+  height: 10px;
+  background: #fff;
+  box-shadow: 7px 0 #fff, 14px 0 #fff;
+  transform-origin: bottom;
+  animation: eq .6s ease-in-out infinite alternate;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes eq {
+  from {
+    transform: scaleY(.3);
+  }
+}
+
+.lyrics-line {
+  font-size: 1.15rem;
+}
+
+.lyrics-line.active {
+  font-size: 1.35rem;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity .5s, transform .5s;
+}
+
+.reveal.in {
+  opacity: 1;
+  transform: none;
+}
+
+@media (max-width:600px) {
+  .charts-grid .card:hover {
+    box-shadow: none;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion:reduce) {
+
+  .marquee div,
+  .audio-cover,
+  .audio-meta::after {
+    animation: none !important;
+  }
+}
+
+/* Checkbox dan durasi menumpang di atas cover */
+.charts-grid .chart-card {
+  position: relative;
+}
+
+.charts-grid .chart-card .card-top-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1;
+  padding: 8px;
+  border: 0;
+  background: none;
+}
+
+.chart-card .card-select-text {
+  display: none;
+}
+
+.chart-card .card-select-label,
+.chart-card .card-duration {
+  background: var(--surface);
+  color: var(--text);
+  padding: 4px 7px;
+  border-radius: 6px;
+}
+
+/* Info jadi teks polos, ukuran file disembunyikan */
+.charts-grid .card-tags .tag {
+  border: 0;
+  background: none;
+  padding: 0;
+}
+
+.charts-grid .card-tags .tag+.tag::before {
+  content: "· ";
+}
+
+.charts-grid .card-tags .tag:last-child {
+  display: none;
+}
+
+.charts-grid .chart-card .card-info-btn {
+  display: none;
+}
+
+/* Card yang sedang diputar */
+.card:has(.play-btn.playing) {
+  border-color: var(--green);
+}
+
+/* Difficulty bentuk titik */
+.meter {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  margin-right: 8px;
+}
+
+.meter b {
+  font-size: .72rem;
+  color: var(--muted);
+  min-width: 12px;
+}
+
+.meter i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--line);
+}
+
+.meter i.on {
+  background: var(--green);
+}
+
+/* Ritme antar section */
+#cara-pakai {
+  background: var(--surface);
+}
+
+#cara-pakai .step-card,
+#cara-pakai .tutorial-card {
+  background: var(--bg);
+}
+
+.section-title {
+  border-left: 6px solid var(--purple);
+  padding-left: 10px;
+}

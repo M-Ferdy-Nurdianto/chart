@@ -401,7 +401,10 @@
               el.alt = list[idx].name;
               el.style.opacity = '0';
               el.style.transform = 'translateX(' + (-50 + s * 140) + '%) scale(.6)';
-              el.onclick = function () { pos = idx; renderFlow(); };
+              el.onclick = function () {
+                if (pos === idx) togglePreview(list[idx]);
+                else { pos = idx; renderFlow(); }
+              };
               flow.append(el);
               nodes.set(idx, el);
               void el.offsetWidth;
@@ -785,17 +788,12 @@
   function scrollToActiveLyric(force) {
     if (!lyricsBody || state.activeLyricIdx < 0) return;
     if (!force && !state.lyricsAutoScroll) return;
-    var activeEl = lyricsBody.querySelector('.lyrics-line[data-idx="' + state.activeLyricIdx + '"]');
-    if (!activeEl) return;
-    var targetTop = activeEl.offsetTop - (lyricsBody.clientHeight / 2) + (activeEl.offsetHeight / 2);
-    state.isProgrammaticScroll = true;
-    lyricsBody.scrollTo({
-      top: Math.max(0, targetTop),
-      behavior: force ? 'smooth' : 'auto'
-    });
-    setTimeout(function () {
-      state.isProgrammaticScroll = false;
-    }, 250);
+    var el = lyricsBody.querySelector('.lyrics-line[data-idx="' + state.activeLyricIdx + '"]');
+    if (!el) return;
+    var box = lyricsBody.getBoundingClientRect();
+    var line = el.getBoundingClientRect();
+    var top = lyricsBody.scrollTop + (line.top - box.top) - (box.height - line.height) / 2;
+    lyricsBody.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
   }
 
   function renderLyricsPanelContent() {
@@ -939,6 +937,7 @@
 
   function syncPlayButtons() {
     var isPlaying = !audioEl.paused;
+    audioBar.classList.toggle('playing', isPlaying);
     audioPlayIcon.classList.toggle('hidden', isPlaying);
     audioPauseIcon.classList.toggle('hidden', !isPlaying);
 
@@ -1002,6 +1001,7 @@
   });
 
   audioEl.addEventListener('timeupdate', function () {
+    if (state.pendingSeekSec !== null) return;
     if (audioEl.duration) {
       audioSeek.value = Math.floor((audioEl.currentTime / audioEl.duration) * 100);
     }
@@ -1044,21 +1044,26 @@
     updateLyricsAtTime(item.start);
   });
 
-  var pauseAutoScrollOnUser = function () {
-    if (!state.isProgrammaticScroll && state.lyricsOpen && state.lyricsAutoScroll) {
-      state.lyricsAutoScroll = false;
-      lyricsSyncBtn.classList.remove('hidden');
-    }
-  };
-  lyricsBody.addEventListener('wheel', pauseAutoScrollOnUser, { passive: true });
-  lyricsBody.addEventListener('touchmove', pauseAutoScrollOnUser, { passive: true });
-  lyricsBody.addEventListener('pointerdown', pauseAutoScrollOnUser, { passive: true });
-
-  lyricsSyncBtn.addEventListener('click', function () {
+  var resumeTimer = null;
+  function resumeAutoScroll() {
+    clearTimeout(resumeTimer);
     state.lyricsAutoScroll = true;
     lyricsSyncBtn.classList.add('hidden');
     scrollToActiveLyric(true);
-  });
+  }
+  function pauseAutoScrollOnUser() {
+    if (!state.lyricsOpen) return;
+    state.lyricsAutoScroll = false;
+    lyricsSyncBtn.classList.remove('hidden');
+    clearTimeout(resumeTimer);
+    resumeTimer = setTimeout(resumeAutoScroll, 4000);
+  }
+  lyricsBody.addEventListener('wheel', pauseAutoScrollOnUser, { passive: true });
+  lyricsBody.addEventListener('touchmove', pauseAutoScrollOnUser, { passive: true });
+  lyricsBody.addEventListener('pointerdown', function (e) {
+    if (e.target === lyricsBody) pauseAutoScrollOnUser(); // tarik scrollbar
+  }, { passive: true });
+  lyricsSyncBtn.addEventListener('click', resumeAutoScroll);
 
   audioCloseBtn.addEventListener('click', function () {
     audioEl.pause();
@@ -1377,4 +1382,43 @@
       }
     });
   });
+
+  var names = [];
+  charts.forEach(function (c) {
+    extractArtistKeys(c.artist).forEach(function (n) {
+      if (names.indexOf(n) === -1) names.push(n);
+    });
+  });
+  if (names.length > 0) {
+    var strip = names.map(escapeHtml).join(' ★ ') + ' ★ ';
+    var heroBandEl = document.querySelector('.hero-band');
+    if (heroBandEl) {
+      heroBandEl.insertAdjacentHTML('afterend',
+        '<div class="marquee" aria-hidden="true"><div>' + strip + strip + '</div></div>');
+    }
+  }
+
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    [statCharts, statArtists].forEach(function (el) {
+      if (!el) return;
+      var end = Number(el.textContent), t0 = null;
+      requestAnimationFrame(function step(t) {
+        t0 = t0 || t;
+        var p = Math.min(1, (t - t0) / 900);
+        el.textContent = String(Math.round(end * p));
+        if (p < 1) requestAnimationFrame(step);
+      });
+    });
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        });
+      });
+      document.querySelectorAll('.section-head, .step-card').forEach(function (el) {
+        el.classList.add('reveal');
+        io.observe(el);
+      });
+    }
+  }
 })();
