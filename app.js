@@ -594,11 +594,7 @@
   }
 
   function computeMobilePageSize() {
-    if (!document.body.classList.contains('has-audio')) return 9;
-    var barH = audioBar ? audioBar.offsetHeight : 140;
-    var availableH = window.innerHeight - barH - 56;
-    // 3 rows of 3-col cards (~630-675px) won't fit alongside open player bar on standard phones; use 3x2 (6)
-    return availableH < 680 ? 6 : 9;
+    return 9;
   }
 
   function syncGridPager(totalPages) {
@@ -918,10 +914,10 @@
       try {
         var res = await fetch(fileUrl(chart.folder, 'lyrics.json'));
         lines = res.ok ? await res.json() : [];
+        if (res.ok) state.lyricsCache.set(chart.folder, lines);
       } catch (e) {
         lines = [];
       }
-      state.lyricsCache.set(chart.folder, lines);
     }
 
     if (state.playingId !== songId) return;
@@ -977,14 +973,6 @@
     loadChartLyrics(chart);
     audioEl.play().catch(function () {});
     syncPlayButtons();
-    if (isMobileGridMode()) {
-      var nextSize = computeMobilePageSize();
-      if (nextSize !== state.mobilePageSize) {
-        var anchorIdx = state.gridPage * state.mobilePageSize;
-        state.gridPage = Math.floor(anchorIdx / nextSize);
-        renderGrid();
-      }
-    }
   }
 
   audioPlayBtn.addEventListener('click', function () {
@@ -1062,12 +1050,7 @@
   };
   lyricsBody.addEventListener('wheel', pauseAutoScrollOnUser, { passive: true });
   lyricsBody.addEventListener('touchmove', pauseAutoScrollOnUser, { passive: true });
-  lyricsBody.addEventListener('scroll', function () {
-    if (!state.isProgrammaticScroll && state.lyricsOpen && state.lyricsAutoScroll) {
-      state.lyricsAutoScroll = false;
-      lyricsSyncBtn.classList.remove('hidden');
-    }
-  }, { passive: true });
+  lyricsBody.addEventListener('pointerdown', pauseAutoScrollOnUser, { passive: true });
 
   lyricsSyncBtn.addEventListener('click', function () {
     state.lyricsAutoScroll = true;
@@ -1084,14 +1067,6 @@
     audioBar.classList.add('hidden');
     document.body.classList.remove('has-audio', 'no-lyrics-active');
     syncPlayButtons();
-    if (isMobileGridMode()) {
-      var nextSize = computeMobilePageSize();
-      if (nextSize !== state.mobilePageSize) {
-        var anchorIdx = state.gridPage * state.mobilePageSize;
-        state.gridPage = Math.floor(anchorIdx / nextSize);
-        renderGrid();
-      }
-    }
   });
 
   // --- Detail Modal ---
