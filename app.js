@@ -959,4 +959,29 @@
 
   renderFeatured();
   renderGrid();
+
+  // Inline YouTube Tutorial Video Loader
+  document.querySelectorAll('.tutorial-card').forEach(function (card) {
+    var ytId = card.dataset.yt;
+    if (!ytId) return;
+    var media = card.querySelector('.tutorial-media');
+    var watchBtn = card.querySelector('.tutorial-watch-btn');
+    var loadEmbed = function () {
+      if (!media || media.querySelector('iframe')) return;
+      media.innerHTML =
+        '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(ytId) + '?autoplay=1&rel=0" ' +
+        'title="Video Tutorial Clone Hero" ' +
+        'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" ' +
+        'allowfullscreen></iframe>';
+      if (watchBtn) {
+        watchBtn.textContent = 'Sedang Diputar';
+        watchBtn.disabled = true;
+      }
+    };
+    card.addEventListener('click', function (e) {
+      if (e.target.closest('.tutorial-thumb-btn, .tutorial-watch-btn')) {
+        loadEmbed();
+      }
+    });
+  });
 })();
