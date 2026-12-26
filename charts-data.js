@@ -28,6 +28,10 @@ window.CHARTS_DATA = [
         "size": 57013
       },
       {
+        "name": "lyrics.json",
+        "size": 2689
+      },
+      {
         "name": "song.ogg",
         "size": 5288412
       },
@@ -36,7 +40,8 @@ window.CHARTS_DATA = [
         "size": 199977
       }
     ],
-    "totalBytes": 5545700,
+    "totalBytes": 5548389,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -67,6 +72,10 @@ window.CHARTS_DATA = [
         "size": 64242
       },
       {
+        "name": "lyrics.json",
+        "size": 3491
+      },
+      {
         "name": "song.ogg",
         "size": 4173469
       },
@@ -75,7 +84,8 @@ window.CHARTS_DATA = [
         "size": 141955
       }
     ],
-    "totalBytes": 4379971,
+    "totalBytes": 4383462,
+    "hasLyrics": true,
     "featured_order": 2
   },
   {
@@ -106,6 +116,10 @@ window.CHARTS_DATA = [
         "size": 167316
       },
       {
+        "name": "lyrics.json",
+        "size": 5675
+      },
+      {
         "name": "song.ogg",
         "size": 5998482
       },
@@ -114,7 +128,8 @@ window.CHARTS_DATA = [
         "size": 76630
       }
     ],
-    "totalBytes": 6242714,
+    "totalBytes": 6248389,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -145,6 +160,10 @@ window.CHARTS_DATA = [
         "size": 66235
       },
       {
+        "name": "lyrics.json",
+        "size": 3836
+      },
+      {
         "name": "song.ogg",
         "size": 5121993
       },
@@ -153,7 +172,8 @@ window.CHARTS_DATA = [
         "size": 108199
       }
     ],
-    "totalBytes": 5296641,
+    "totalBytes": 5300477,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -184,6 +204,10 @@ window.CHARTS_DATA = [
         "size": 70555
       },
       {
+        "name": "lyrics.json",
+        "size": 4266
+      },
+      {
         "name": "song.ogg",
         "size": 5493854
       },
@@ -192,7 +216,8 @@ window.CHARTS_DATA = [
         "size": 222108
       }
     ],
-    "totalBytes": 5786752,
+    "totalBytes": 5791018,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -223,6 +248,10 @@ window.CHARTS_DATA = [
         "size": 94537
       },
       {
+        "name": "lyrics.json",
+        "size": 3201
+      },
+      {
         "name": "song.ogg",
         "size": 5444562
       },
@@ -231,7 +260,8 @@ window.CHARTS_DATA = [
         "size": 77483
       }
     ],
-    "totalBytes": 5616817,
+    "totalBytes": 5620018,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -262,6 +292,10 @@ window.CHARTS_DATA = [
         "size": 55127
       },
       {
+        "name": "lyrics.json",
+        "size": 2495
+      },
+      {
         "name": "song.ogg",
         "size": 4008802
       },
@@ -270,7 +304,8 @@ window.CHARTS_DATA = [
         "size": 77483
       }
     ],
-    "totalBytes": 4141618,
+    "totalBytes": 4144113,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -301,6 +336,10 @@ window.CHARTS_DATA = [
         "size": 88408
       },
       {
+        "name": "lyrics.json",
+        "size": 4176
+      },
+      {
         "name": "song.ogg",
         "size": 6501854
       },
@@ -309,7 +348,8 @@ window.CHARTS_DATA = [
         "size": 156932
       }
     ],
-    "totalBytes": 6747437,
+    "totalBytes": 6751613,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -340,6 +380,10 @@ window.CHARTS_DATA = [
         "size": 69741
       },
       {
+        "name": "lyrics.json",
+        "size": 3644
+      },
+      {
         "name": "song.ogg",
         "size": 5441367
       },
@@ -348,7 +392,8 @@ window.CHARTS_DATA = [
         "size": 209161
       }
     ],
-    "totalBytes": 5720526,
+    "totalBytes": 5724170,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -379,6 +424,10 @@ window.CHARTS_DATA = [
         "size": 62096
       },
       {
+        "name": "lyrics.json",
+        "size": 2825
+      },
+      {
         "name": "song.ogg",
         "size": 4713742
       },
@@ -387,7 +436,8 @@ window.CHARTS_DATA = [
         "size": 149772
       }
     ],
-    "totalBytes": 4925863,
+    "totalBytes": 4928688,
+    "hasLyrics": true,
     "featured_order": 3
   },
   {
@@ -418,6 +468,10 @@ window.CHARTS_DATA = [
         "size": 58366
       },
       {
+        "name": "lyrics.json",
+        "size": 4899
+      },
+      {
         "name": "song.ogg",
         "size": 4271911
       },
@@ -426,7 +480,8 @@ window.CHARTS_DATA = [
         "size": 149772
       }
     ],
-    "totalBytes": 4480297,
+    "totalBytes": 4485196,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -457,6 +512,10 @@ window.CHARTS_DATA = [
         "size": 45615
       },
       {
+        "name": "lyrics.json",
+        "size": 2335
+      },
+      {
         "name": "song.ogg",
         "size": 4163659
       },
@@ -465,7 +524,8 @@ window.CHARTS_DATA = [
         "size": 149772
       }
     ],
-    "totalBytes": 4359290,
+    "totalBytes": 4361625,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -496,6 +556,10 @@ window.CHARTS_DATA = [
         "size": 70810
       },
       {
+        "name": "lyrics.json",
+        "size": 3578
+      },
+      {
         "name": "song.ogg",
         "size": 4526771
       },
@@ -504,7 +568,8 @@ window.CHARTS_DATA = [
         "size": 149772
       }
     ],
-    "totalBytes": 4747601,
+    "totalBytes": 4751179,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -535,6 +600,10 @@ window.CHARTS_DATA = [
         "size": 46083
       },
       {
+        "name": "lyrics.json",
+        "size": 2125
+      },
+      {
         "name": "song.ogg",
         "size": 4214890
       },
@@ -543,7 +612,8 @@ window.CHARTS_DATA = [
         "size": 149772
       }
     ],
-    "totalBytes": 4410998,
+    "totalBytes": 4413123,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -574,6 +644,10 @@ window.CHARTS_DATA = [
         "size": 40393
       },
       {
+        "name": "lyrics.json",
+        "size": 2051
+      },
+      {
         "name": "song.ogg",
         "size": 2961894
       },
@@ -582,7 +656,8 @@ window.CHARTS_DATA = [
         "size": 149772
       }
     ],
-    "totalBytes": 3152302,
+    "totalBytes": 3154353,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -613,6 +688,10 @@ window.CHARTS_DATA = [
         "size": 53233
       },
       {
+        "name": "lyrics.json",
+        "size": 3453
+      },
+      {
         "name": "song.ogg",
         "size": 4187787
       },
@@ -621,7 +700,8 @@ window.CHARTS_DATA = [
         "size": 100701
       }
     ],
-    "totalBytes": 4341958,
+    "totalBytes": 4345411,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -652,6 +732,10 @@ window.CHARTS_DATA = [
         "size": 106459
       },
       {
+        "name": "lyrics.json",
+        "size": 3565
+      },
+      {
         "name": "song.ogg",
         "size": 3817108
       },
@@ -660,7 +744,8 @@ window.CHARTS_DATA = [
         "size": 134186
       }
     ],
-    "totalBytes": 4057989,
+    "totalBytes": 4061554,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -691,6 +776,10 @@ window.CHARTS_DATA = [
         "size": 72079
       },
       {
+        "name": "lyrics.json",
+        "size": 5945
+      },
+      {
         "name": "song.ogg",
         "size": 4616865
       },
@@ -699,7 +788,8 @@ window.CHARTS_DATA = [
         "size": 248011
       }
     ],
-    "totalBytes": 4937184,
+    "totalBytes": 4943129,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -730,6 +820,10 @@ window.CHARTS_DATA = [
         "size": 41475
       },
       {
+        "name": "lyrics.json",
+        "size": 3013
+      },
+      {
         "name": "song.ogg",
         "size": 3504232
       },
@@ -738,7 +832,8 @@ window.CHARTS_DATA = [
         "size": 164802
       }
     ],
-    "totalBytes": 3710747,
+    "totalBytes": 3713760,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -769,6 +864,10 @@ window.CHARTS_DATA = [
         "size": 46483
       },
       {
+        "name": "lyrics.json",
+        "size": 6054
+      },
+      {
         "name": "song.ogg",
         "size": 4058038
       },
@@ -777,7 +876,8 @@ window.CHARTS_DATA = [
         "size": 164802
       }
     ],
-    "totalBytes": 4269567,
+    "totalBytes": 4275621,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -808,6 +908,10 @@ window.CHARTS_DATA = [
         "size": 36363
       },
       {
+        "name": "lyrics.json",
+        "size": 5231
+      },
+      {
         "name": "song.ogg",
         "size": 4018303
       },
@@ -816,7 +920,8 @@ window.CHARTS_DATA = [
         "size": 211629
       }
     ],
-    "totalBytes": 4266530,
+    "totalBytes": 4271761,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -847,6 +952,10 @@ window.CHARTS_DATA = [
         "size": 44943
       },
       {
+        "name": "lyrics.json",
+        "size": 3899
+      },
+      {
         "name": "song.ogg",
         "size": 4016537
       },
@@ -855,7 +964,8 @@ window.CHARTS_DATA = [
         "size": 367899
       }
     ],
-    "totalBytes": 4429851,
+    "totalBytes": 4433750,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -886,6 +996,10 @@ window.CHARTS_DATA = [
         "size": 71604
       },
       {
+        "name": "lyrics.json",
+        "size": 6091
+      },
+      {
         "name": "song.ogg",
         "size": 5832783
       },
@@ -894,7 +1008,8 @@ window.CHARTS_DATA = [
         "size": 164802
       }
     ],
-    "totalBytes": 6069453,
+    "totalBytes": 6075544,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -925,6 +1040,10 @@ window.CHARTS_DATA = [
         "size": 34324
       },
       {
+        "name": "lyrics.json",
+        "size": 2826
+      },
+      {
         "name": "song.ogg",
         "size": 3715022
       },
@@ -933,7 +1052,8 @@ window.CHARTS_DATA = [
         "size": 84520
       }
     ],
-    "totalBytes": 3834055,
+    "totalBytes": 3836881,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -964,6 +1084,10 @@ window.CHARTS_DATA = [
         "size": 59504
       },
       {
+        "name": "lyrics.json",
+        "size": 2300
+      },
+      {
         "name": "song.ogg",
         "size": 5448993
       },
@@ -972,7 +1096,8 @@ window.CHARTS_DATA = [
         "size": 37575
       }
     ],
-    "totalBytes": 5546373,
+    "totalBytes": 5548673,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1003,6 +1128,10 @@ window.CHARTS_DATA = [
         "size": 49574
       },
       {
+        "name": "lyrics.json",
+        "size": 3004
+      },
+      {
         "name": "song.ogg",
         "size": 4932730
       },
@@ -1011,7 +1140,8 @@ window.CHARTS_DATA = [
         "size": 164802
       }
     ],
-    "totalBytes": 5147363,
+    "totalBytes": 5150367,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1042,6 +1172,10 @@ window.CHARTS_DATA = [
         "size": 66728
       },
       {
+        "name": "lyrics.json",
+        "size": 3631
+      },
+      {
         "name": "song.ogg",
         "size": 5736118
       },
@@ -1050,7 +1184,8 @@ window.CHARTS_DATA = [
         "size": 157285
       }
     ],
-    "totalBytes": 5960379,
+    "totalBytes": 5964010,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1081,6 +1216,10 @@ window.CHARTS_DATA = [
         "size": 55734
       },
       {
+        "name": "lyrics.json",
+        "size": 3435
+      },
+      {
         "name": "song.ogg",
         "size": 5100882
       },
@@ -1089,7 +1228,8 @@ window.CHARTS_DATA = [
         "size": 185479
       }
     ],
-    "totalBytes": 5342356,
+    "totalBytes": 5345791,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1120,6 +1260,10 @@ window.CHARTS_DATA = [
         "size": 65106
       },
       {
+        "name": "lyrics.json",
+        "size": 2295
+      },
+      {
         "name": "song.ogg",
         "size": 5323981
       },
@@ -1128,7 +1272,8 @@ window.CHARTS_DATA = [
         "size": 75607
       }
     ],
-    "totalBytes": 5464894,
+    "totalBytes": 5467189,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1159,6 +1304,10 @@ window.CHARTS_DATA = [
         "size": 55293
       },
       {
+        "name": "lyrics.json",
+        "size": 2119
+      },
+      {
         "name": "song.ogg",
         "size": 5489085
       },
@@ -1167,7 +1316,8 @@ window.CHARTS_DATA = [
         "size": 75607
       }
     ],
-    "totalBytes": 5620192,
+    "totalBytes": 5622311,
+    "hasLyrics": true,
     "featured_order": 4
   },
   {
@@ -1198,6 +1348,10 @@ window.CHARTS_DATA = [
         "size": 58347
       },
       {
+        "name": "lyrics.json",
+        "size": 3469
+      },
+      {
         "name": "song.ogg",
         "size": 5154071
       },
@@ -1206,7 +1360,8 @@ window.CHARTS_DATA = [
         "size": 201568
       }
     ],
-    "totalBytes": 5414263,
+    "totalBytes": 5417732,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1237,6 +1392,10 @@ window.CHARTS_DATA = [
         "size": 63003
       },
       {
+        "name": "lyrics.json",
+        "size": 2063
+      },
+      {
         "name": "song.ogg",
         "size": 4676922
       },
@@ -1245,7 +1404,8 @@ window.CHARTS_DATA = [
         "size": 244215
       }
     ],
-    "totalBytes": 4984392,
+    "totalBytes": 4986455,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1276,6 +1436,10 @@ window.CHARTS_DATA = [
         "size": 94620
       },
       {
+        "name": "lyrics.json",
+        "size": 3454
+      },
+      {
         "name": "song.ogg",
         "size": 4401285
       },
@@ -1284,7 +1448,8 @@ window.CHARTS_DATA = [
         "size": 237513
       }
     ],
-    "totalBytes": 4733739,
+    "totalBytes": 4737193,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1315,6 +1480,10 @@ window.CHARTS_DATA = [
         "size": 64818
       },
       {
+        "name": "lyrics.json",
+        "size": 3486
+      },
+      {
         "name": "song.ogg",
         "size": 5751840
       },
@@ -1323,7 +1492,8 @@ window.CHARTS_DATA = [
         "size": 90307
       }
     ],
-    "totalBytes": 5907164,
+    "totalBytes": 5910650,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1354,6 +1524,10 @@ window.CHARTS_DATA = [
         "size": 44340
       },
       {
+        "name": "lyrics.json",
+        "size": 3687
+      },
+      {
         "name": "song.ogg",
         "size": 5278697
       },
@@ -1362,7 +1536,8 @@ window.CHARTS_DATA = [
         "size": 194979
       }
     ],
-    "totalBytes": 5518246,
+    "totalBytes": 5521933,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1393,6 +1568,10 @@ window.CHARTS_DATA = [
         "size": 61144
       },
       {
+        "name": "lyrics.json",
+        "size": 3803
+      },
+      {
         "name": "song.ogg",
         "size": 4660271
       },
@@ -1401,7 +1580,8 @@ window.CHARTS_DATA = [
         "size": 193398
       }
     ],
-    "totalBytes": 4915050,
+    "totalBytes": 4918853,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1432,6 +1612,10 @@ window.CHARTS_DATA = [
         "size": 67419
       },
       {
+        "name": "lyrics.json",
+        "size": 2963
+      },
+      {
         "name": "song.ogg",
         "size": 5395192
       },
@@ -1440,7 +1624,8 @@ window.CHARTS_DATA = [
         "size": 163448
       }
     ],
-    "totalBytes": 5626296,
+    "totalBytes": 5629259,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1471,6 +1656,10 @@ window.CHARTS_DATA = [
         "size": 87536
       },
       {
+        "name": "lyrics.json",
+        "size": 3396
+      },
+      {
         "name": "song.ogg",
         "size": 5010813
       },
@@ -1479,7 +1668,8 @@ window.CHARTS_DATA = [
         "size": 164974
       }
     ],
-    "totalBytes": 5263600,
+    "totalBytes": 5266996,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1510,6 +1700,10 @@ window.CHARTS_DATA = [
         "size": 153898
       },
       {
+        "name": "lyrics.json",
+        "size": 3602
+      },
+      {
         "name": "song.ogg",
         "size": 4871274
       },
@@ -1518,7 +1712,8 @@ window.CHARTS_DATA = [
         "size": 139778
       }
     ],
-    "totalBytes": 5165226,
+    "totalBytes": 5168828,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1549,6 +1744,10 @@ window.CHARTS_DATA = [
         "size": 61298
       },
       {
+        "name": "lyrics.json",
+        "size": 3555
+      },
+      {
         "name": "song.ogg",
         "size": 5579533
       },
@@ -1557,7 +1756,8 @@ window.CHARTS_DATA = [
         "size": 115953
       }
     ],
-    "totalBytes": 5757022,
+    "totalBytes": 5760577,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1597,6 +1797,7 @@ window.CHARTS_DATA = [
       }
     ],
     "totalBytes": 4629360,
+    "hasLyrics": false,
     "featured_order": null
   },
   {
@@ -1627,6 +1828,10 @@ window.CHARTS_DATA = [
         "size": 62410
       },
       {
+        "name": "lyrics.json",
+        "size": 3396
+      },
+      {
         "name": "song.ogg",
         "size": 4812314
       },
@@ -1635,7 +1840,8 @@ window.CHARTS_DATA = [
         "size": 164802
       }
     ],
-    "totalBytes": 5039770,
+    "totalBytes": 5043166,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1666,6 +1872,10 @@ window.CHARTS_DATA = [
         "size": 58997
       },
       {
+        "name": "lyrics.json",
+        "size": 3693
+      },
+      {
         "name": "song.ogg",
         "size": 5554417
       },
@@ -1674,7 +1884,8 @@ window.CHARTS_DATA = [
         "size": 122734
       }
     ],
-    "totalBytes": 5736413,
+    "totalBytes": 5740106,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1705,6 +1916,10 @@ window.CHARTS_DATA = [
         "size": 93097
       },
       {
+        "name": "lyrics.json",
+        "size": 1464
+      },
+      {
         "name": "song.ogg",
         "size": 5271599
       },
@@ -1713,7 +1928,8 @@ window.CHARTS_DATA = [
         "size": 50629
       }
     ],
-    "totalBytes": 5415617,
+    "totalBytes": 5417081,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1744,6 +1960,10 @@ window.CHARTS_DATA = [
         "size": 104779
       },
       {
+        "name": "lyrics.json",
+        "size": 1514
+      },
+      {
         "name": "song.ogg",
         "size": 4704219
       },
@@ -1752,7 +1972,8 @@ window.CHARTS_DATA = [
         "size": 37477
       }
     ],
-    "totalBytes": 4846718,
+    "totalBytes": 4848232,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1783,6 +2004,10 @@ window.CHARTS_DATA = [
         "size": 131704
       },
       {
+        "name": "lyrics.json",
+        "size": 2150
+      },
+      {
         "name": "song.ogg",
         "size": 4727878
       },
@@ -1791,7 +2016,8 @@ window.CHARTS_DATA = [
         "size": 50629
       }
     ],
-    "totalBytes": 4911134,
+    "totalBytes": 4913284,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1822,6 +2048,10 @@ window.CHARTS_DATA = [
         "size": 128526
       },
       {
+        "name": "lyrics.json",
+        "size": 4344
+      },
+      {
         "name": "song.ogg",
         "size": 6574480
       },
@@ -1830,7 +2060,8 @@ window.CHARTS_DATA = [
         "size": 124876
       }
     ],
-    "totalBytes": 6828178,
+    "totalBytes": 6832522,
+    "hasLyrics": true,
     "featured_order": 1
   },
   {
@@ -1861,6 +2092,10 @@ window.CHARTS_DATA = [
         "size": 59448
       },
       {
+        "name": "lyrics.json",
+        "size": 3900
+      },
+      {
         "name": "song.ogg",
         "size": 5257924
       },
@@ -1869,7 +2104,8 @@ window.CHARTS_DATA = [
         "size": 106596
       }
     ],
-    "totalBytes": 5424196,
+    "totalBytes": 5428096,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1900,6 +2136,10 @@ window.CHARTS_DATA = [
         "size": 55674
       },
       {
+        "name": "lyrics.json",
+        "size": 3884
+      },
+      {
         "name": "song.ogg",
         "size": 5061032
       },
@@ -1908,7 +2148,8 @@ window.CHARTS_DATA = [
         "size": 106596
       }
     ],
-    "totalBytes": 5223536,
+    "totalBytes": 5227420,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1939,6 +2180,10 @@ window.CHARTS_DATA = [
         "size": 31756
       },
       {
+        "name": "lyrics.json",
+        "size": 3003
+      },
+      {
         "name": "song.ogg",
         "size": 4137771
       },
@@ -1947,7 +2192,8 @@ window.CHARTS_DATA = [
         "size": 33672
       }
     ],
-    "totalBytes": 4203445,
+    "totalBytes": 4206448,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -1978,6 +2224,10 @@ window.CHARTS_DATA = [
         "size": 134225
       },
       {
+        "name": "lyrics.json",
+        "size": 3717
+      },
+      {
         "name": "song.ogg",
         "size": 4568386
       },
@@ -1986,7 +2236,8 @@ window.CHARTS_DATA = [
         "size": 59209
       }
     ],
-    "totalBytes": 4762699,
+    "totalBytes": 4766416,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -2017,6 +2268,10 @@ window.CHARTS_DATA = [
         "size": 157462
       },
       {
+        "name": "lyrics.json",
+        "size": 4499
+      },
+      {
         "name": "song.ogg",
         "size": 4728669
       },
@@ -2025,7 +2280,8 @@ window.CHARTS_DATA = [
         "size": 133486
       }
     ],
-    "totalBytes": 5019874,
+    "totalBytes": 5024373,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -2056,6 +2312,10 @@ window.CHARTS_DATA = [
         "size": 63799
       },
       {
+        "name": "lyrics.json",
+        "size": 3941
+      },
+      {
         "name": "song.ogg",
         "size": 5179268
       },
@@ -2064,7 +2324,8 @@ window.CHARTS_DATA = [
         "size": 98815
       }
     ],
-    "totalBytes": 5342119,
+    "totalBytes": 5346060,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -2095,6 +2356,10 @@ window.CHARTS_DATA = [
         "size": 63353
       },
       {
+        "name": "lyrics.json",
+        "size": 4344
+      },
+      {
         "name": "song.ogg",
         "size": 4697602
       },
@@ -2103,7 +2368,8 @@ window.CHARTS_DATA = [
         "size": 81712
       }
     ],
-    "totalBytes": 4842878,
+    "totalBytes": 4847222,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -2134,6 +2400,10 @@ window.CHARTS_DATA = [
         "size": 64682
       },
       {
+        "name": "lyrics.json",
+        "size": 4921
+      },
+      {
         "name": "song.ogg",
         "size": 4710174
       },
@@ -2142,7 +2412,8 @@ window.CHARTS_DATA = [
         "size": 98815
       }
     ],
-    "totalBytes": 4873915,
+    "totalBytes": 4878836,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -2173,6 +2444,10 @@ window.CHARTS_DATA = [
         "size": 75979
       },
       {
+        "name": "lyrics.json",
+        "size": 3529
+      },
+      {
         "name": "song.ogg",
         "size": 6000706
       },
@@ -2181,7 +2456,8 @@ window.CHARTS_DATA = [
         "size": 124034
       }
     ],
-    "totalBytes": 6200954,
+    "totalBytes": 6204483,
+    "hasLyrics": true,
     "featured_order": null
   },
   {
@@ -2212,6 +2488,10 @@ window.CHARTS_DATA = [
         "size": 106988
       },
       {
+        "name": "lyrics.json",
+        "size": 3623
+      },
+      {
         "name": "song.ogg",
         "size": 4865466
       },
@@ -2220,7 +2500,8 @@ window.CHARTS_DATA = [
         "size": 101666
       }
     ],
-    "totalBytes": 5074428,
+    "totalBytes": 5078051,
+    "hasLyrics": true,
     "featured_order": null
   }
 ];

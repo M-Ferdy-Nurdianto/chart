@@ -254,6 +254,12 @@
 
         <div id="chartsGrid" class="charts-grid" aria-live="polite"></div>
 
+        <nav id="gridPager" class="grid-pager hidden" aria-label="Halaman katalog chart">
+          <button id="gridPrevBtn" class="grid-pager-btn" type="button" aria-label="Halaman sebelumnya">‹</button>
+          <span id="gridPageText" class="grid-page-text">1 / 1</span>
+          <button id="gridNextBtn" class="grid-pager-btn" type="button" aria-label="Halaman berikutnya">›</button>
+        </nav>
+
         <div id="emptyState" class="empty-state hidden">
           <p>Tidak ada chart yang cocok dengan filter saat ini.</p>
           <button id="resetFiltersBtn" class="btn-secondary" type="button">Reset Filter</button>
@@ -272,6 +278,21 @@
     </div>
   </div>
 
+  <!-- Panel Lirik Penuh -->
+  <section id="lyricsPanel" class="lyrics-panel hidden" role="dialog" aria-label="Panel lirik lagu">
+    <div class="lyrics-panel-head">
+      <div class="min-w-0">
+        <strong id="lyricsPanelTitle" class="lyrics-panel-title">Lirik</strong>
+        <span id="lyricsPanelArtist" class="lyrics-panel-artist"></span>
+      </div>
+      <button id="lyricsCloseBtn" class="icon-btn lyrics-close-btn" type="button" aria-label="Tutup panel lirik">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div id="lyricsBody" class="lyrics-body"></div>
+    <button id="lyricsSyncBtn" class="lyrics-sync-btn hidden" type="button">Ke baris sekarang</button>
+  </section>
+
   <!-- 5. Preview Audio: Bar Hijau Solid Menempel di Bawah -->
   <div id="audioBar" class="now-playing hidden" role="region" aria-label="Pemutar preview audio">
     <div class="container audio-inner">
@@ -280,15 +301,23 @@
         <div id="audioTitle" class="audio-title"></div>
         <div id="audioArtist" class="audio-artist"></div>
       </div>
-      <button id="audioPlayBtn" class="audio-btn" type="button" aria-label="Putar atau jeda preview">
-        <svg id="audioPlayIcon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
-        <svg id="audioPauseIcon" class="hidden" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
-      </button>
-      <input id="audioSeek" class="audio-seek" type="range" min="0" max="100" value="0" aria-label="Geser posisi audio preview" />
-      <span id="audioTime" class="audio-time">0:00</span>
-      <button id="audioCloseBtn" class="audio-btn" type="button" aria-label="Tutup pemutar preview">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
-      </button>
+      <div class="audio-center">
+        <div id="audioLyricLine" class="audio-lyric-line" aria-live="off">♪</div>
+        <div class="audio-timeline">
+          <button id="audioPlayBtn" class="audio-btn" type="button" aria-label="Putar atau jeda preview">
+            <svg id="audioPlayIcon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            <svg id="audioPauseIcon" class="hidden" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+          </button>
+          <input id="audioSeek" class="audio-seek" type="range" min="0" max="100" value="0" aria-label="Geser posisi audio preview" />
+          <span id="audioTime" class="audio-time">0:00</span>
+        </div>
+      </div>
+      <div class="audio-right">
+        <button id="audioLyricsBtn" class="audio-lyrics-btn hidden" type="button" aria-expanded="false" aria-controls="lyricsPanel">Lirik</button>
+        <button id="audioCloseBtn" class="audio-btn" type="button" aria-label="Tutup pemutar preview">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
     </div>
   </div>
 

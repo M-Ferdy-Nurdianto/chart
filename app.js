@@ -4,6 +4,10 @@
   var charts = Array.isArray(window.CHARTS_DATA) ? window.CHARTS_DATA : [];
 
   var grid = document.getElementById('chartsGrid');
+  var gridPager = document.getElementById('gridPager');
+  var gridPrevBtn = document.getElementById('gridPrevBtn');
+  var gridNextBtn = document.getElementById('gridNextBtn');
+  var gridPageText = document.getElementById('gridPageText');
   var highlightSection = document.getElementById('highlight');
   var featuredGrid = document.getElementById('featuredGrid');
   var emptyState = document.getElementById('emptyState');
@@ -33,12 +37,21 @@
   var audioCover = document.getElementById('audioCover');
   var audioTitle = document.getElementById('audioTitle');
   var audioArtist = document.getElementById('audioArtist');
+  var audioLyricLine = document.getElementById('audioLyricLine');
   var audioPlayBtn = document.getElementById('audioPlayBtn');
   var audioPlayIcon = document.getElementById('audioPlayIcon');
   var audioPauseIcon = document.getElementById('audioPauseIcon');
   var audioSeek = document.getElementById('audioSeek');
   var audioTime = document.getElementById('audioTime');
+  var audioLyricsBtn = document.getElementById('audioLyricsBtn');
   var audioCloseBtn = document.getElementById('audioCloseBtn');
+
+  var lyricsPanel = document.getElementById('lyricsPanel');
+  var lyricsPanelTitle = document.getElementById('lyricsPanelTitle');
+  var lyricsPanelArtist = document.getElementById('lyricsPanelArtist');
+  var lyricsCloseBtn = document.getElementById('lyricsCloseBtn');
+  var lyricsBody = document.getElementById('lyricsBody');
+  var lyricsSyncBtn = document.getElementById('lyricsSyncBtn');
 
   var detailModal = document.getElementById('detailModal');
   var modalCover = document.getElementById('modalCover');
@@ -69,8 +82,18 @@
     viewMode: getSavedView(),
     selectedIds: new Set(),
     playingId: null,
+    lyrics: [],
+    lyricsCache: new Map(),
+    activeLyricIdx: -1,
+    lastLyricText: '',
+    lyricsOpen: false,
+    lyricsAutoScroll: true,
+    isProgrammaticScroll: false,
     modalChart: null,
-    filtered: charts.slice()
+    filtered: charts.slice(),
+    gridPage: 0,
+    mobilePageSize: 9,
+    wasMobileGrid: false
   };
 
   function fileUrl(folder, filename) {
@@ -555,6 +578,97 @@
     grid.classList.toggle('list-view', isList);
   }
 
+  function isMobileGridMode() {
+    return window.innerWidth <= 600 && state.viewMode === 'grid';
+  }
+
+  function computeMobilePageSize() {
+    if (!document.body.classList.contains('has-audio')) return 9;
+    var barH = audioBar ? audioBar.offsetHeight : 140;
+    var availableH = window.innerHeight - barH - 56;
+    // 3 rows of 3-col cards (~630-675px) won't fit alongside open player bar on standard phones; use 3x2 (6)
+    return availableH < 680 ? 6 : 9;
+  }
+
+  function syncGridPager(totalPages) {
+    if (!gridPager) return;
+    if (!isMobileGridMode() || state.filtered.length === 0) {
+      gridPager.classList.add('hidden');
+      return;
+    }
+    gridPager.classList.remove('hidden');
+    var page = Math.max(0, Math.min(state.gridPage, totalPages - 1));
+    state.gridPage = page;
+    gridPageText.textContent = (page + 1) + ' / ' + totalPages;
+    gridPrevBtn.disabled = page <= 0;
+    gridNextBtn.disabled = page >= totalPages - 1;
+  }
+
+  function cardHtml(c, isList) {
+    var selected = state.selectedIds.has(c.id);
+    var playing = state.playingId === c.id && !audioEl.paused;
+    var primaryArtistKey = (extractArtistKeys(c.artist)[0] || '').toLowerCase();
+
+    if (isList) {
+      return (
+        '<article class="card chart-row' + (selected ? ' selected' : '') + '" data-id="' + c.id + '">' +
+          '<input class="card-select row-check" type="checkbox" aria-label="Pilih ' + escapeHtml(c.name) + '"' + (selected ? ' checked' : '') + ' />' +
+          coverImgHtml(c, 'cover-list', false, 64) +
+          '<button class="play-btn' + (playing ? ' playing' : '') + '" type="button" aria-label="Preview audio ' + escapeHtml(c.name) + '" title="Preview audio">' +
+            (playing ? pauseIconSvg() : playIconSvg()) +
+          '</button>' +
+          '<div class="row-main">' +
+            '<h3 class="card-title"><button class="card-title-btn" type="button" title="' + escapeHtml(c.name) + '">' + escapeHtml(c.name) + '</button></h3>' +
+            '<button class="card-artist-btn" type="button" data-artist-key="' + escapeHtml(primaryArtistKey) + '" title="Filter artis ' + escapeHtml(c.artist) + '">' + escapeHtml(c.artist) + '</button>' +
+          '</div>' +
+          '<div class="row-meta">' + escapeHtml(c.genre || '—') + (c.year ? ' · ' + escapeHtml(c.year) : '') + '</div>' +
+          '<div class="row-diffs">' + diffBadgesHtml(c.diffs, true) + '</div>' +
+          '<div class="row-num row-duration">' + formatDuration(c.lengthMs) + '</div>' +
+          '<div class="row-num row-size">' + formatBytes(c.totalBytes) + '</div>' +
+          '<div class="row-actions">' +
+            '<button class="btn-download card-download-btn" type="button" aria-label="Download ' + escapeHtml(c.name) + '">' +
+              '<span class="btn-dl-text">Download</span>' +
+              '<span class="btn-dl-icon">' + downloadIconSvg() + '</span>' +
+            '</button>' +
+            '<button class="btn-secondary card-info-btn" type="button">Files</button>' +
+          '</div>' +
+        '</article>'
+      );
+    }
+
+    return (
+      '<article class="card chart-card' + (selected ? ' selected' : '') + '" data-id="' + c.id + '">' +
+        '<div class="card-top-bar">' +
+          '<label class="card-select-label">' +
+            '<input class="card-select" type="checkbox" aria-label="Pilih ' + escapeHtml(c.name) + '"' + (selected ? ' checked' : '') + ' />' +
+            '<span class="card-select-text">Pilih</span>' +
+          '</label>' +
+          '<span class="card-duration">' + formatDuration(c.lengthMs) + '</span>' +
+        '</div>' +
+        '<div class="card-cover-wrap">' + coverImgHtml(c, '', false, 400) + '</div>' +
+        '<div class="card-body">' +
+          '<div>' +
+            '<h3 class="card-title"><button class="card-title-btn" type="button" title="' + escapeHtml(c.name) + '">' + escapeHtml(c.name) + '</button></h3>' +
+            '<button class="card-artist-btn" type="button" data-artist-key="' + escapeHtml(primaryArtistKey) + '" title="Filter artis ' + escapeHtml(c.artist) + '">' + escapeHtml(c.artist) + '</button>' +
+          '</div>' +
+          '<div class="card-tags">' +
+            (c.genre ? '<span class="tag">' + escapeHtml(c.genre) + '</span>' : '') +
+            (c.year ? '<span class="tag">' + escapeHtml(c.year) + '</span>' : '') +
+            '<span class="tag">' + formatBytes(c.totalBytes) + '</span>' +
+          '</div>' +
+          '<div class="diff-row">' + diffBadgesHtml(c.diffs, false) + '</div>' +
+          '<div class="card-actions">' +
+            '<button class="btn-download card-download-btn" type="button">Download</button>' +
+            '<button class="play-btn' + (playing ? ' playing' : '') + '" type="button" aria-label="Preview audio ' + escapeHtml(c.name) + '" title="Preview audio">' +
+              (playing ? pauseIconSvg() : playIconSvg()) +
+            '</button>' +
+            '<button class="btn-secondary card-info-btn" type="button">Files</button>' +
+          '</div>' +
+        '</div>' +
+      '</article>'
+    );
+  }
+
   function renderGrid() {
     computeFiltered();
     syncViewButtons();
@@ -565,77 +679,43 @@
     if (list.length === 0) {
       grid.innerHTML = '';
       emptyState.classList.remove('hidden');
+      if (gridPager) gridPager.classList.add('hidden');
       return;
     }
 
     emptyState.classList.add('hidden');
     var isList = state.viewMode === 'list';
-    var html = '';
+    var mobileGrid = isMobileGridMode();
+    state.wasMobileGrid = mobileGrid;
 
-    for (var i = 0; i < list.length; i++) {
-      var c = list[i];
-      var selected = state.selectedIds.has(c.id);
-      var playing = state.playingId === c.id && !audioEl.paused;
-      var primaryArtistKey = (extractArtistKeys(c.artist)[0] || '').toLowerCase();
+    if (mobileGrid) {
+      var pageSize = computeMobilePageSize();
+      state.mobilePageSize = pageSize;
+      var totalPages = Math.ceil(list.length / pageSize);
+      if (state.gridPage >= totalPages) state.gridPage = totalPages - 1;
 
-      if (isList) {
-        html +=
-          '<article class="card chart-row' + (selected ? ' selected' : '') + '" data-id="' + c.id + '">' +
-            '<input class="card-select row-check" type="checkbox" aria-label="Pilih ' + escapeHtml(c.name) + '"' + (selected ? ' checked' : '') + ' />' +
-            coverImgHtml(c, 'cover-list', false, 64) +
-            '<button class="play-btn' + (playing ? ' playing' : '') + '" type="button" aria-label="Preview audio ' + escapeHtml(c.name) + '" title="Preview audio">' +
-              (playing ? pauseIconSvg() : playIconSvg()) +
-            '</button>' +
-            '<div class="row-main">' +
-              '<h3 class="card-title"><button class="card-title-btn" type="button" title="' + escapeHtml(c.name) + '">' + escapeHtml(c.name) + '</button></h3>' +
-              '<button class="card-artist-btn" type="button" data-artist-key="' + escapeHtml(primaryArtistKey) + '" title="Filter artis ' + escapeHtml(c.artist) + '">' + escapeHtml(c.artist) + '</button>' +
-            '</div>' +
-            '<div class="row-meta">' + escapeHtml(c.genre || '—') + (c.year ? ' · ' + escapeHtml(c.year) : '') + '</div>' +
-            '<div class="row-diffs">' + diffBadgesHtml(c.diffs, true) + '</div>' +
-            '<div class="row-num row-duration">' + formatDuration(c.lengthMs) + '</div>' +
-            '<div class="row-num row-size">' + formatBytes(c.totalBytes) + '</div>' +
-            '<div class="row-actions">' +
-              '<button class="btn-download card-download-btn" type="button" aria-label="Download ' + escapeHtml(c.name) + '">' +
-                '<span class="btn-dl-text">Download</span>' +
-                '<span class="btn-dl-icon">' + downloadIconSvg() + '</span>' +
-              '</button>' +
-              '<button class="btn-secondary card-info-btn" type="button">Files</button>' +
-            '</div>' +
-          '</article>';
-      } else {
-        html +=
-          '<article class="card chart-card' + (selected ? ' selected' : '') + '" data-id="' + c.id + '">' +
-            '<div class="card-top-bar">' +
-              '<label class="card-select-label">' +
-                '<input class="card-select" type="checkbox" aria-label="Pilih ' + escapeHtml(c.name) + '"' + (selected ? ' checked' : '') + ' />' +
-                '<span class="card-select-text">Pilih</span>' +
-              '</label>' +
-              '<span class="card-duration">' + formatDuration(c.lengthMs) + '</span>' +
-            '</div>' +
-            '<div class="card-cover-wrap">' + coverImgHtml(c, '', false, 400) + '</div>' +
-            '<div class="card-body">' +
-              '<div>' +
-                '<h3 class="card-title"><button class="card-title-btn" type="button" title="' + escapeHtml(c.name) + '">' + escapeHtml(c.name) + '</button></h3>' +
-                '<button class="card-artist-btn" type="button" data-artist-key="' + escapeHtml(primaryArtistKey) + '" title="Filter artis ' + escapeHtml(c.artist) + '">' + escapeHtml(c.artist) + '</button>' +
-              '</div>' +
-              '<div class="card-tags">' +
-                (c.genre ? '<span class="tag">' + escapeHtml(c.genre) + '</span>' : '') +
-                (c.year ? '<span class="tag">' + escapeHtml(c.year) + '</span>' : '') +
-                '<span class="tag">' + formatBytes(c.totalBytes) + '</span>' +
-              '</div>' +
-              '<div class="diff-row">' + diffBadgesHtml(c.diffs, false) + '</div>' +
-              '<div class="card-actions">' +
-                '<button class="btn-download card-download-btn" type="button">Download</button>' +
-                '<button class="play-btn' + (playing ? ' playing' : '') + '" type="button" aria-label="Preview audio ' + escapeHtml(c.name) + '" title="Preview audio">' +
-                  (playing ? pauseIconSvg() : playIconSvg()) +
-                '</button>' +
-                '<button class="btn-secondary card-info-btn" type="button">Files</button>' +
-              '</div>' +
-            '</div>' +
-          '</article>';
+      var pagesHtml = '';
+      for (var p = 0; p < totalPages; p++) {
+        var slice = list.slice(p * pageSize, (p + 1) * pageSize);
+        pagesHtml += '<div class="grid-page" data-page="' + p + '">';
+        for (var j = 0; j < slice.length; j++) {
+          pagesHtml += cardHtml(slice[j], false);
+        }
+        pagesHtml += '</div>';
       }
+      grid.innerHTML = pagesHtml;
+      syncGridPager(totalPages);
+      if (grid.clientWidth > 0) {
+        grid.scrollTo({ left: state.gridPage * grid.clientWidth, behavior: 'auto' });
+      }
+      return;
     }
 
+    if (gridPager) gridPager.classList.add('hidden');
+    var html = '';
+    for (var i = 0; i < list.length; i++) {
+      html += cardHtml(list[i], isList);
+    }
     grid.innerHTML = html;
   }
 
@@ -657,7 +737,175 @@
     clearSelectionBtn.classList.remove('hidden');
   }
 
-  // --- Audio Preview ---
+  // --- Audio Preview & Synchronized Lyrics ---
+  function positionLyricsPanel() {
+    if (!lyricsPanel || lyricsPanel.classList.contains('hidden')) return;
+    var barRect = audioBar.getBoundingClientRect();
+    if (barRect.height > 0) {
+      lyricsPanel.style.bottom = (barRect.height + (window.innerWidth <= 720 ? 0 : 8)) + 'px';
+    }
+  }
+
+  function setLyricLineText(text) {
+    if (!audioLyricLine || text === state.lastLyricText) return;
+    state.lastLyricText = text;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      audioLyricLine.textContent = text;
+      return;
+    }
+    audioLyricLine.classList.add('fading');
+    setTimeout(function () {
+      audioLyricLine.textContent = text;
+      audioLyricLine.classList.remove('fading');
+    }, 120);
+  }
+
+  function scrollToActiveLyric(force) {
+    if (!lyricsBody || state.activeLyricIdx < 0) return;
+    if (!force && !state.lyricsAutoScroll) return;
+    var activeEl = lyricsBody.querySelector('.lyrics-line[data-idx="' + state.activeLyricIdx + '"]');
+    if (!activeEl) return;
+    var targetTop = activeEl.offsetTop - (lyricsBody.clientHeight / 2) + (activeEl.offsetHeight / 2);
+    state.isProgrammaticScroll = true;
+    lyricsBody.scrollTo({
+      top: Math.max(0, targetTop),
+      behavior: force ? 'smooth' : 'auto'
+    });
+    setTimeout(function () {
+      state.isProgrammaticScroll = false;
+    }, 250);
+  }
+
+  function renderLyricsPanelContent() {
+    if (!lyricsBody) return;
+    var lines = state.lyrics;
+    if (!lines || lines.length === 0) {
+      lyricsBody.innerHTML = '';
+      return;
+    }
+
+    // Group into paragraphs whenever gap between lines > 3 seconds
+    var html = '<div class="lyrics-para">';
+    for (var i = 0; i < lines.length; i++) {
+      if (i > 0 && (lines[i].start - lines[i - 1].end) > 3.0) {
+        html += '</div><div class="lyrics-para">';
+      }
+      html += '<button class="lyrics-line" type="button" data-idx="' + i + '">' + escapeHtml(lines[i].text) + '</button>';
+    }
+    html += '</div>';
+    lyricsBody.innerHTML = html;
+  }
+
+  function updateLyricsAtTime(sec) {
+    var lines = state.lyrics;
+    if (!lines || lines.length === 0) return;
+
+    var activeIdx = -1;
+    for (var i = 0; i < lines.length; i++) {
+      if (sec >= lines[i].start && sec <= lines[i].end) {
+        activeIdx = i;
+        break;
+      }
+    }
+
+    // Determine single-line display text ("♪" on long instrumental gaps)
+    var displayText = '♪';
+    if (activeIdx !== -1) {
+      displayText = lines[activeIdx].text;
+    } else if (sec < lines[0].start) {
+      displayText = (lines[0].start - sec) > 2.0 ? '♪' : lines[0].text;
+    } else if (sec > lines[lines.length - 1].end) {
+      displayText = (sec - lines[lines.length - 1].end) > 1.5 ? '♪' : lines[lines.length - 1].text;
+    } else {
+      for (var j = 0; j < lines.length - 1; j++) {
+        if (sec > lines[j].end && sec < lines[j + 1].start) {
+          var gap = lines[j + 1].start - lines[j].end;
+          displayText = gap > 2.5 ? '♪' : lines[j].text;
+          break;
+        }
+      }
+    }
+    setLyricLineText(displayText);
+
+    if (activeIdx !== state.activeLyricIdx) {
+      var prev = lyricsBody.querySelector('.lyrics-line.active');
+      if (prev) prev.classList.remove('active');
+      state.activeLyricIdx = activeIdx;
+      if (activeIdx >= 0) {
+        var next = lyricsBody.querySelector('.lyrics-line[data-idx="' + activeIdx + '"]');
+        if (next) next.classList.add('active');
+        if (state.lyricsOpen) scrollToActiveLyric(false);
+      }
+    }
+  }
+
+  function closeLyricsPanel() {
+    state.lyricsOpen = false;
+    lyricsPanel.classList.add('hidden');
+    audioLyricsBtn.setAttribute('aria-expanded', 'false');
+  }
+
+  function openLyricsPanel() {
+    if (!state.lyrics.length) return;
+    state.lyricsOpen = true;
+    state.lyricsAutoScroll = true;
+    lyricsSyncBtn.classList.add('hidden');
+    lyricsPanel.classList.remove('hidden');
+    audioLyricsBtn.setAttribute('aria-expanded', 'true');
+    positionLyricsPanel();
+    scrollToActiveLyric(true);
+  }
+
+  async function loadChartLyrics(chart) {
+    state.lyrics = [];
+    state.activeLyricIdx = -1;
+    state.lastLyricText = '';
+    state.lyricsAutoScroll = true;
+    lyricsSyncBtn.classList.add('hidden');
+
+    if (!chart.hasLyrics) {
+      audioBar.classList.add('no-lyrics');
+      document.body.classList.add('no-lyrics-active');
+      audioLyricsBtn.classList.add('hidden');
+      closeLyricsPanel();
+      return;
+    }
+
+    audioBar.classList.remove('no-lyrics');
+    document.body.classList.remove('no-lyrics-active');
+    audioLyricsBtn.classList.remove('hidden');
+    audioLyricLine.textContent = '♪';
+
+    var songId = chart.id;
+    var cached = state.lyricsCache.get(chart.folder);
+    var lines = cached;
+    if (!lines) {
+      try {
+        var res = await fetch(fileUrl(chart.folder, 'lyrics.json'));
+        lines = res.ok ? await res.json() : [];
+      } catch (e) {
+        lines = [];
+      }
+      state.lyricsCache.set(chart.folder, lines);
+    }
+
+    if (state.playingId !== songId) return;
+    if (!Array.isArray(lines) || lines.length === 0) {
+      audioBar.classList.add('no-lyrics');
+      document.body.classList.add('no-lyrics-active');
+      audioLyricsBtn.classList.add('hidden');
+      closeLyricsPanel();
+      return;
+    }
+
+    state.lyrics = lines;
+    lyricsPanelTitle.textContent = chart.name;
+    lyricsPanelArtist.textContent = chart.artist;
+    renderLyricsPanelContent();
+    updateLyricsAtTime(audioEl.currentTime || 0);
+    if (state.lyricsOpen) positionLyricsPanel();
+  }
+
   function syncPlayButtons() {
     var isPlaying = !audioEl.paused;
     audioPlayIcon.classList.toggle('hidden', isPlaying);
@@ -692,8 +940,17 @@
     audioTime.textContent = '0:00';
     audioBar.classList.remove('hidden');
     document.body.classList.add('has-audio');
+    loadChartLyrics(chart);
     audioEl.play().catch(function () {});
     syncPlayButtons();
+    if (isMobileGridMode()) {
+      var nextSize = computeMobilePageSize();
+      if (nextSize !== state.mobilePageSize) {
+        var anchorIdx = state.gridPage * state.mobilePageSize;
+        state.gridPage = Math.floor(anchorIdx / nextSize);
+        renderGrid();
+      }
+    }
   }
 
   audioPlayBtn.addEventListener('click', function () {
@@ -704,9 +961,11 @@
   });
 
   audioEl.addEventListener('timeupdate', function () {
-    if (!audioEl.duration) return;
-    audioSeek.value = Math.floor((audioEl.currentTime / audioEl.duration) * 100);
+    if (audioEl.duration) {
+      audioSeek.value = Math.floor((audioEl.currentTime / audioEl.duration) * 100);
+    }
     audioTime.textContent = formatDuration(audioEl.currentTime * 1000);
+    updateLyricsAtTime(audioEl.currentTime);
   });
 
   audioEl.addEventListener('ended', syncPlayButtons);
@@ -716,15 +975,67 @@
   audioSeek.addEventListener('input', function () {
     if (!audioEl.duration) return;
     audioEl.currentTime = (audioSeek.value / 100) * audioEl.duration;
+    updateLyricsAtTime(audioEl.currentTime);
+  });
+
+  audioLyricsBtn.addEventListener('click', function () {
+    if (state.lyricsOpen) closeLyricsPanel();
+    else openLyricsPanel();
+  });
+
+  lyricsCloseBtn.addEventListener('click', closeLyricsPanel);
+
+  lyricsBody.addEventListener('click', function (e) {
+    var lineBtn = e.target.closest('.lyrics-line');
+    if (!lineBtn) return;
+    var idx = Number(lineBtn.dataset.idx);
+    var item = state.lyrics[idx];
+    if (!item) return;
+    audioEl.currentTime = item.start;
+    if (audioEl.paused) audioEl.play().catch(function () {});
+    state.lyricsAutoScroll = true;
+    lyricsSyncBtn.classList.add('hidden');
+    updateLyricsAtTime(item.start);
+  });
+
+  var pauseAutoScrollOnUser = function () {
+    if (!state.isProgrammaticScroll && state.lyricsOpen && state.lyricsAutoScroll) {
+      state.lyricsAutoScroll = false;
+      lyricsSyncBtn.classList.remove('hidden');
+    }
+  };
+  lyricsBody.addEventListener('wheel', pauseAutoScrollOnUser, { passive: true });
+  lyricsBody.addEventListener('touchmove', pauseAutoScrollOnUser, { passive: true });
+  lyricsBody.addEventListener('scroll', function () {
+    if (!state.isProgrammaticScroll && state.lyricsOpen && state.lyricsAutoScroll) {
+      state.lyricsAutoScroll = false;
+      lyricsSyncBtn.classList.remove('hidden');
+    }
+  }, { passive: true });
+
+  lyricsSyncBtn.addEventListener('click', function () {
+    state.lyricsAutoScroll = true;
+    lyricsSyncBtn.classList.add('hidden');
+    scrollToActiveLyric(true);
   });
 
   audioCloseBtn.addEventListener('click', function () {
     audioEl.pause();
     audioEl.removeAttribute('src');
     state.playingId = null;
+    state.lyrics = [];
+    closeLyricsPanel();
     audioBar.classList.add('hidden');
-    document.body.classList.remove('has-audio');
+    document.body.classList.remove('has-audio', 'no-lyrics-active');
     syncPlayButtons();
+    if (isMobileGridMode()) {
+      var nextSize = computeMobilePageSize();
+      if (nextSize !== state.mobilePageSize) {
+        var anchorIdx = state.gridPage * state.mobilePageSize;
+        state.gridPage = Math.floor(anchorIdx / nextSize);
+        renderGrid();
+      }
+    }
   });
 
   // --- Detail Modal ---
@@ -797,6 +1108,7 @@
       if (key) {
         state.artist = key;
         artistFilter.value = key;
+        state.gridPage = 0;
         renderGrid();
         var katalogEl = document.getElementById('katalog');
         if (katalogEl && e.target.closest('#featuredGrid')) {
@@ -856,6 +1168,42 @@
     }
   }
 
+  if (gridPrevBtn && gridNextBtn) {
+    var goToGridPage = function (target) {
+      if (!isMobileGridMode()) return;
+      var totalPages = Math.max(1, Math.ceil(state.filtered.length / state.mobilePageSize));
+      var clamped = Math.max(0, Math.min(target, totalPages - 1));
+      state.gridPage = clamped;
+      grid.scrollTo({ left: clamped * grid.clientWidth, behavior: 'smooth' });
+      syncGridPager(totalPages);
+    };
+    gridPrevBtn.addEventListener('click', function () { goToGridPage(state.gridPage - 1); });
+    gridNextBtn.addEventListener('click', function () { goToGridPage(state.gridPage + 1); });
+
+    var scrollTick = false;
+    grid.addEventListener('scroll', function () {
+      if (!isMobileGridMode() || scrollTick || !grid.clientWidth) return;
+      scrollTick = true;
+      requestAnimationFrame(function () {
+        scrollTick = false;
+        var page = Math.round(grid.scrollLeft / grid.clientWidth);
+        var totalPages = Math.max(1, Math.ceil(state.filtered.length / state.mobilePageSize));
+        if (page !== state.gridPage) {
+          state.gridPage = Math.max(0, Math.min(page, totalPages - 1));
+          syncGridPager(totalPages);
+        }
+      });
+    }, { passive: true });
+  }
+
+  window.addEventListener('resize', function () {
+    positionLyricsPanel();
+    var nowMobile = isMobileGridMode();
+    if (nowMobile !== state.wasMobileGrid || (nowMobile && computeMobilePageSize() !== state.mobilePageSize)) {
+      renderGrid();
+    }
+  });
+
   grid.addEventListener('click', handleCardContainerClick);
   if (featuredGrid) featuredGrid.addEventListener('click', handleCardContainerClick);
 
@@ -874,21 +1222,25 @@
 
   searchInput.addEventListener('input', function () {
     state.query = searchInput.value;
+    state.gridPage = 0;
     renderGrid();
   });
 
   artistFilter.addEventListener('change', function () {
     state.artist = artistFilter.value;
+    state.gridPage = 0;
     renderGrid();
   });
 
   genreFilter.addEventListener('change', function () {
     state.genre = genreFilter.value;
+    state.gridPage = 0;
     renderGrid();
   });
 
   sortSelect.addEventListener('change', function () {
     state.sort = sortSelect.value;
+    state.gridPage = 0;
     renderGrid();
   });
 
@@ -898,6 +1250,7 @@
     document.querySelectorAll('.chip').forEach(function (p) { p.classList.remove('active'); });
     pill.classList.add('active');
     state.instrument = pill.dataset.inst;
+    state.gridPage = 0;
     renderGrid();
   });
 
@@ -954,6 +1307,7 @@
     document.querySelectorAll('.chip').forEach(function (p) {
       p.classList.toggle('active', p.dataset.inst === 'all');
     });
+    state.gridPage = 0;
     renderGrid();
   });
 
