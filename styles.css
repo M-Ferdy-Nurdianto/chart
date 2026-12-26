@@ -45,6 +45,7 @@ html {
 body {
   margin: 0;
   padding: 0;
+  overflow-x: hidden;
   background: var(--bg);
   color: var(--text);
   font-family: "Plus Jakarta Sans", "Noto Sans JP", "Yu Gothic UI", "Segoe UI", system-ui, -apple-system, sans-serif;
@@ -447,8 +448,8 @@ input[type="range"] {
 }
 
 .featured-side {
-  display: grid;
-  grid-template-rows: repeat(3, 1fr);
+  display: flex;
+  flex-direction: column;
   gap: 12px;
 }
 
@@ -1044,15 +1045,19 @@ input[type="range"] {
 /* Floating Batch Bar */
 .batch-bar {
   position: fixed;
-  bottom: 78px;
+  bottom: 16px;
   left: 50%;
   transform: translateX(-50%);
   z-index: 40;
-  width: min(560px, calc(100% - 28px));
+  width: min(560px, calc(100% - 24px));
   background: var(--surface);
   border: 2px solid var(--purple);
   border-radius: var(--radius-lg);
   padding: 10px 14px;
+}
+
+body.has-audio .batch-bar {
+  bottom: 84px;
 }
 
 .batch-inner {
@@ -1335,13 +1340,8 @@ input[type="range"] {
 }
 
 @media (max-width: 720px) {
-  .featured {
-    grid-template-columns: 1fr;
-  }
-  .toolbar {
-    position: sticky;
-    top: 0;
-    padding: 12px;
+  .container {
+    padding: 0 12px;
   }
   .site-header {
     position: relative;
@@ -1349,9 +1349,155 @@ input[type="range"] {
   .theme-label {
     display: none;
   }
+  .hero {
+    padding: 32px 12px;
+    gap: 20px;
+  }
+  .hero h1 {
+    font-size: clamp(1.8rem, 7.5vw, 2.5rem);
+  }
+  .hero-desc {
+    font-size: 0.9rem;
+  }
+  .hero-actions {
+    gap: 8px;
+  }
+  .hero .btn-download,
+  .btn-hero-outline {
+    height: 40px;
+    padding: 0 14px;
+    font-size: 0.84rem;
+  }
+  .hero-stats-line {
+    font-size: 0.86rem;
+    margin-top: 16px;
+  }
+  .flow {
+    --size: clamp(140px, 38vw, 200px);
+    height: calc(var(--size) + 36px);
+  }
+  .section-block {
+    padding: 28px 0;
+  }
+  .catalog-section {
+    padding: 28px 0 112px;
+  }
+  .featured {
+    grid-template-columns: 1fr;
+  }
+  .featured-main {
+    padding: 12px;
+    gap: 14px;
+  }
+  .featured-small {
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 10px;
+    padding: 10px;
+  }
+  .featured-small-actions {
+    flex-wrap: wrap;
+  }
+  .toolbar {
+    position: static;
+    padding: 10px;
+    gap: 8px;
+  }
+  .select-group {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    gap: 6px;
+  }
   .select-group select {
     max-width: none;
-    flex: 1 1 140px;
+    width: 100%;
+    height: 34px;
+    font-size: 0.8rem;
+  }
+  .select-group select:last-child {
+    grid-column: 1 / -1;
+  }
+  .pill-group {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    max-width: 100%;
+    padding-bottom: 2px;
+  }
+  .chip {
+    flex-shrink: 0;
+    height: 30px;
+    padding: 0 10px;
+    font-size: 0.76rem;
+  }
+  .selection-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  /* Mobile Grid: 3 columns on phones, 4 columns on wider phones/phablets */
+  .charts-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .charts-grid .card {
+    border-radius: 8px;
+    contain-intrinsic-size: 110px 230px;
+  }
+  .charts-grid .card:hover {
+    transform: none;
+  }
+  .charts-grid .card .card-top-bar {
+    padding: 4px 6px;
+  }
+  .charts-grid .card .card-select-text {
+    display: none;
+  }
+  .charts-grid .card .card-select {
+    width: 15px;
+    height: 15px;
+  }
+  .charts-grid .card .card-duration {
+    font-size: 0.68rem;
+  }
+  .charts-grid .card .card-body {
+    padding: 6px 7px 8px;
+    gap: 4px;
+  }
+  .charts-grid .card .card-title {
+    font-size: 0.76rem;
+  }
+  .charts-grid .card .card-artist-btn {
+    font-size: 0.68rem;
+  }
+  .charts-grid .card .card-tags {
+    display: none;
+  }
+  .charts-grid .card .diff-row {
+    gap: 3px;
+    padding-top: 0;
+  }
+  .charts-grid .card .diff-badge {
+    font-size: 0.62rem;
+    padding: 1px 4px;
+  }
+  .charts-grid .card .card-actions {
+    gap: 4px;
+    margin-top: 4px;
+  }
+  .charts-grid .card .btn-download {
+    height: 28px;
+    font-size: 0.68rem;
+    padding: 0 4px;
+    border-radius: 6px;
+    min-width: 0;
+  }
+  .charts-grid .card .play-btn {
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+  }
+  .charts-grid .card .card-info-btn {
+    display: none;
   }
 
   /* Compact mobile List view: cover, title, artist, difficulty, icon download */
@@ -1395,11 +1541,62 @@ input[type="range"] {
     height: 40px;
     padding: 0;
   }
+
+  /* Mobile Now Playing Bar (2-row layout for usable seekbar) */
   .now-playing {
-    padding: 10px 14px;
+    padding: 8px 12px;
+  }
+  .audio-inner {
+    display: grid;
+    grid-template-columns: 38px minmax(0, 1fr) 34px 34px;
+    gap: 8px;
+    align-items: center;
+  }
+  .audio-cover {
+    width: 38px;
+    height: 38px;
+    grid-column: 1;
+    grid-row: 1;
   }
   .audio-meta {
-    max-width: 110px;
+    min-width: 0;
+    max-width: none;
+    grid-column: 2;
+    grid-row: 1;
+  }
+  #audioPlayBtn {
+    grid-column: 3;
+    grid-row: 1;
+    width: 34px;
+    height: 34px;
+  }
+  #audioCloseBtn {
+    grid-column: 4;
+    grid-row: 1;
+    width: 34px;
+    height: 34px;
+  }
+  .audio-seek {
+    grid-column: 1 / span 3;
+    grid-row: 2;
+    width: 100%;
+  }
+  .audio-time {
+    grid-column: 4;
+    grid-row: 2;
+    min-width: 0;
+    text-align: right;
+    font-size: 0.74rem;
+  }
+  body.has-audio .batch-bar {
+    bottom: 104px;
+  }
+}
+
+@media (min-width: 540px) and (max-width: 720px) {
+  .charts-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
   }
 }
 

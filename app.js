@@ -608,7 +608,7 @@
             '<div class="card-top-bar">' +
               '<label class="card-select-label">' +
                 '<input class="card-select" type="checkbox" aria-label="Pilih ' + escapeHtml(c.name) + '"' + (selected ? ' checked' : '') + ' />' +
-                '<span>Pilih</span>' +
+                '<span class="card-select-text">Pilih</span>' +
               '</label>' +
               '<span class="card-duration">' + formatDuration(c.lengthMs) + '</span>' +
             '</div>' +
@@ -691,6 +691,7 @@
     audioSeek.value = 0;
     audioTime.textContent = '0:00';
     audioBar.classList.remove('hidden');
+    document.body.classList.add('has-audio');
     audioEl.play().catch(function () {});
     syncPlayButtons();
   }
@@ -722,6 +723,7 @@
     audioEl.removeAttribute('src');
     state.playingId = null;
     audioBar.classList.add('hidden');
+    document.body.classList.remove('has-audio');
     syncPlayButtons();
   });
 
