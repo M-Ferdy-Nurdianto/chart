@@ -2053,3 +2053,37 @@ body.has-audio .batch-bar {
     color: var(--text);
   }
 }
+
+/* Checkbox dan durasi menumpang di atas cover */
+.charts-grid .chart-card { position: relative; }
+.charts-grid .chart-card .card-top-bar {
+  position: absolute; top: 0; left: 0; right: 0; z-index: 1;
+  padding: 8px; border: 0; background: none;
+}
+.chart-card .card-select-text { display: none; }
+.chart-card .card-select-label,
+.chart-card .card-duration {
+  background: var(--surface); color: var(--text);
+  padding: 4px 7px; border-radius: 6px;
+}
+
+/* Info jadi teks polos, ukuran file disembunyikan */
+.charts-grid .card-tags .tag { border: 0; background: none; padding: 0; }
+.charts-grid .card-tags .tag + .tag::before { content: "· "; }
+.charts-grid .card-tags .tag:last-child { display: none; }
+.charts-grid .chart-card .card-info-btn { display: none; }
+
+/* Card yang sedang diputar */
+.card:has(.play-btn.playing) { border-color: var(--green); }
+
+/* Difficulty bentuk titik */
+.meter { display: inline-flex; align-items: center; gap: 3px; margin-right: 8px; }
+.meter b { font-size: .72rem; color: var(--muted); min-width: 12px; }
+.meter i { width: 6px; height: 6px; border-radius: 50%; background: var(--line); }
+.meter i.on { background: var(--green); }
+
+/* Ritme antar section */
+#cara-pakai { background: var(--surface); }
+#cara-pakai .step-card,
+#cara-pakai .tutorial-card { background: var(--bg); }
+.section-title { border-left: 6px solid var(--purple); padding-left: 10px; }

@@ -449,15 +449,17 @@
     }
   })();
 
-  function diffBadgesHtml(diffs, compact) {
+  function diffBadgesHtml(diffs) {
     if (!diffs) return '';
-    var parts = [];
-    if (diffs.guitar >= 0) parts.push('<span class="diff-badge">' + (compact ? 'G ' : 'Guitar ') + diffs.guitar + '</span>');
-    if (diffs.bass >= 0) parts.push('<span class="diff-badge">' + (compact ? 'B ' : 'Bass ') + diffs.bass + '</span>');
-    if (diffs.drums >= 0) parts.push('<span class="diff-badge">' + (compact ? 'D ' : 'Drums ') + diffs.drums + (diffs.proDrums ? '+' : '') + '</span>');
-    if (diffs.vocals >= 0) parts.push('<span class="diff-badge">' + (compact ? 'V ' : 'Vocals ') + diffs.vocals + '</span>');
-    if (diffs.band >= 0 && !compact) parts.push('<span class="diff-badge">Band ' + diffs.band + '</span>');
-    return parts.join('');
+    return [['guitar', 'G', 'Guitar'], ['bass', 'B', 'Bass'], ['drums', 'D', 'Drums'], ['vocals', 'V', 'Vocals']]
+      .filter(function (d) { return diffs[d[0]] >= 0; })
+      .map(function (d) {
+        var value = diffs[d[0]];
+        var label = d[2] + ' ' + value;
+        var dots = '';
+        for (var i = 1; i <= 6; i++) dots += '<i' + (i <= value ? ' class="on"' : '') + '></i>';
+        return '<span class="meter" role="img" aria-label="' + label + '" title="' + label + '"><b>' + d[1] + '</b>' + dots + '</span>';
+      }).join('');
   }
 
   // --- 2. Chart Pilihan (diatur dari admin via featured_order) ---
