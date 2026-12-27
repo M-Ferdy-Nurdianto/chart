@@ -341,7 +341,7 @@
       });
     });
 
-    catalogSummary.textContent = charts.length + ' chart · tanpa video';
+    catalogSummary.textContent = charts.length + ' chart buatan @ikifer';
     statCharts.textContent = String(charts.length);
     statArtists.textContent = String(artistMap.size);
     statSize.textContent = formatBytes(totalBytes);
@@ -1388,7 +1388,7 @@
     try {
       var zipName = selectedCharts.length === 1
         ? selectedCharts[0].folder + '.zip'
-        : 'ChartVault-' + selectedCharts.length + '-Charts.zip';
+        : 'Notero-' + selectedCharts.length + '-Charts.zip';
       await downloadChartsAsZip(selectedCharts, zipName, function (done, total) {
         batchDownloadBtn.textContent = 'Menyiapkan ' + done + '/' + total + '…';
       });

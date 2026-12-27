@@ -1,0 +1,21 @@
+{
+  "name": "Notero",
+  "short_name": "Notero",
+  "description": "Download chart Clone Hero dan YARG gratis buat lagu J-Pop, J-Rock, dan idol. Buatan @ikifer.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#120f1a",
+  "theme_color": "#120f1a",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

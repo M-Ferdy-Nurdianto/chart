@@ -5,11 +5,38 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#120f1a" />
-  <title>ChartVault — Library Chart Clone Hero &amp; YARG</title>
+  <title>Notero - Chart Clone Hero &amp; YARG Lagu J-Pop dan Idol</title>
   <meta name="description"
-    content="Download chart Clone Hero dan YARG siap main tanpa file video. Preview audio, filter artis dan instrumen, serta unduh langsung dalam format ZIP." />
-  <link rel="icon"
-    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%237c3aed'/><circle cx='32' cy='32' r='18' fill='none' stroke='%2322c55e' stroke-width='6'/><circle cx='32' cy='32' r='5' fill='%23ffffff'/></svg>" />
+    content="Download chart Clone Hero dan YARG gratis buat lagu J-Pop, J-Rock, dan idol. Buatan @ikifer." />
+  <meta name="google-site-verification" content="GANTI_KODE_VERIFIKASI" />
+  <link rel="canonical" href="https://notero.ferdy.web.id/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:site_name" content="Notero" />
+  <meta property="og:title" content="Notero - Chart Clone Hero &amp; YARG Lagu J-Pop dan Idol" />
+  <meta property="og:description" content="Download chart Clone Hero dan YARG gratis buat lagu J-Pop, J-Rock, dan idol. Buatan @ikifer." />
+  <meta property="og:url" content="https://notero.ferdy.web.id/" />
+  <meta property="og:image" content="https://notero.ferdy.web.id/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Notero - Chart Clone Hero &amp; YARG Lagu J-Pop dan Idol" />
+  <meta name="twitter:description" content="Download chart Clone Hero dan YARG gratis buat lagu J-Pop, J-Rock, dan idol. Buatan @ikifer." />
+  <meta name="twitter:image" content="https://notero.ferdy.web.id/og-image.png" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Notero",
+      "url": "https://notero.ferdy.web.id/",
+      "description": "Download chart Clone Hero dan YARG gratis buat lagu J-Pop, J-Rock, dan idol. Buatan @ikifer.",
+      "inLanguage": "id"
+    }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -38,14 +65,10 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand">
-        <svg class="brand-mark" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-          <rect x="2" y="2" width="24" height="24" rx="6" fill="var(--purple)" />
-          <circle cx="14" cy="14" r="6" stroke="var(--green)" stroke-width="2.5" />
-          <circle cx="14" cy="14" r="2" fill="#ffffff" />
-        </svg>
+        <img class="brand-mark" src="logo-icon.png" alt="Logo Notero" width="28" height="28" style="border-radius:6px;display:block;object-fit:cover;" />
         <div class="brand-copy">
-          <span class="brand-title" translate="no">ChartVault</span>
-          <span class="brand-sub" id="catalogSummary">Arsip Chart Siap Main</span>
+          <span class="brand-title" translate="no">Notero</span>
+          <span class="brand-sub" id="catalogSummary">chart buatan @ikifer</span>
         </div>
       </a>
 
@@ -92,15 +115,13 @@
               <span>Creator &amp; Charter: <strong>@ikifer</strong></span>
             </a>
           </div>
-          <h1>Chart Siap Main Tanpa <mark>Video</mark> Berat</h1>
+          <h1>Lagu idol favoritmu, sekarang bisa dimainin</h1>
           <p class="hero-desc">
-            Unduh paket chart lengkap berisi audio <code>song.ogg</code>, notasi
-            <code>notes.mid</code>/<code>.chart</code>, metadata <code>song.ini</code>, dan cover asli—siap ekstrak ke
-            folder <code>Songs</code>.
+            J-Pop, J-Rock, dan lainnya. Download, ekstrak ke folder <code>Songs</code>, langsung main.
           </p>
           <div class="hero-actions">
-            <a href="#katalog" class="btn-download hero-cta">Jelajahi Chart</a>
-            <a href="#cara-pakai" class="btn-hero-outline">Cara Pakai</a>
+            <a href="#katalog" class="btn-download hero-cta">Cari Lagu</a>
+            <a href="#cara-pakai" class="btn-hero-outline">Cara Pasang</a>
             <a href="https://clonehero.net" target="_blank" rel="noopener noreferrer" class="btn-hero-outline">Download
               Clone Hero</a>
           </div>
@@ -121,7 +142,7 @@
         <div class="section-head">
           <div>
             <h2 class="section-title">Chart Pilihan</h2>
-            <p class="section-sub">Rilisan terbaru dan chart multi-instrumen unggulan.</p>
+            <p class="section-sub">Yang baru rilis dan yang instrumennya lebih lengkap.</p>
           </div>
         </div>
         <div id="featuredGrid" class="featured"></div>
@@ -134,29 +155,25 @@
         <div class="section-head">
           <div>
             <h2 class="section-title">Cara Pakai</h2>
-            <p class="section-sub">Tiga langkah singkat dari unduh sampai main di Clone Hero atau YARG.</p>
+            <p class="section-sub">Belum pernah pasang chart? Cuma tiga langkah.</p>
           </div>
         </div>
 
         <ol class="steps-grid">
           <li class="step-card">
             <span class="step-num">01</span>
-            <h3 class="step-title">Pilih Lagu</h3>
-            <p class="step-desc">Cari judul atau filter berdasarkan artis, genre, dan instrumen. Dengarkan preview audio
-              langsung di halaman.</p>
+            <h3 class="step-title">Pilih lagu</h3>
+            <p class="step-desc">Cari judul atau artisnya, bisa didengerin dulu.</p>
           </li>
           <li class="step-card">
             <span class="step-num">02</span>
-            <h3 class="step-title">Download ZIP</h3>
-            <p class="step-desc">Klik tombol Download pada lagu pilihan, atau centang beberapa lagu untuk mengunduh satu
-              arsip ZIP gabungan.</p>
+            <h3 class="step-title">Download</h3>
+            <p class="step-desc">Ambil satu lagu, atau centang beberapa biar jadi satu ZIP.</p>
           </li>
           <li class="step-card">
             <span class="step-num">03</span>
-            <h3 class="step-title">Ekstrak ke Songs</h3>
-            <p class="step-desc">Belum punya gamenya? Unduh di <a href="https://clonehero.net" target="_blank"
-                rel="noopener noreferrer" class="inline-link">clonehero.net</a>. Ekstrak folder lagu ke direktori
-              <code>Songs/</code>, lalu jalankan <em>Scan Songs</em>.</p>
+            <h3 class="step-title">Ekstrak</h3>
+            <p class="step-desc">Taruh di folder <code>Songs</code>, buka gimnya, lalu pilih <em>Scan Songs</em>.</p>
           </li>
         </ol>
 
@@ -178,7 +195,7 @@
             <div class="tutorial-body">
               <span class="tutorial-badge">Versi PC · Windows</span>
               <h3 class="tutorial-title">Tutorial Download &amp; Instal Clone Hero</h3>
-              <p class="tutorial-desc">Panduan lengkap pasang Clone Hero di PC sampai siap scan lagu dari ChartVault.
+              <p class="tutorial-desc">Panduan lengkap pasang Clone Hero di PC sampai siap scan lagu dari Notero.
               </p>
               <div class="tutorial-actions">
                 <button class="btn-download tutorial-watch-btn" type="button">Putar Video</button>
@@ -223,7 +240,7 @@
         <div class="section-head">
           <div>
             <h2 class="section-title">Katalog Chart</h2>
-            <p class="section-sub">Klik nama artis pada lagu untuk menyaring seluruh lagu dari artis tersebut.</p>
+            <p class="section-sub">Klik nama artis buat lihat semua lagunya.</p>
           </div>
           <a href="https://instagram.com/ikifer" target="_blank" rel="noopener noreferrer" class="catalog-creator-badge">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
@@ -325,19 +342,18 @@
       </div>
     </section>
 
-    <!-- 5. Dukung ChartVault + Request via DM IG -->
+    <!-- 5. Dukung Notero + Request via DM IG -->
     <section id="dukung" class="section-block">
       <div class="container dukung">
         <div class="dukung-copy">
-          <h2 class="section-title">Dukung ChartVault</h2>
-          <p class="section-sub">Semua chart tetap gratis. Kalau mau bantu web ini tetap hidup dan update, boleh donasi seikhlasnya tanpa keuntungan atau akses khusus.</p>
-          <p class="section-sub">Mau request lagu? DM aja di Instagram.</p>
+          <h2 class="section-title">Dukung Notero</h2>
+          <p class="section-sub">Semua chart gratis. Kalau mau bantu biaya web dan update, bisa donasi seikhlasnya lewat QRIS. Mau request lagu? DM aja.</p>
           <a class="btn-download dukung-btn" href="https://ig.me/m/ikifer" target="_blank" rel="noopener noreferrer">Request via IG @ikifer</a>
-          <p class="dukung-notice">Semua audio dan cover adalah hak cipta artis atau label masing-masing. Pemilik hak karya dapat meminta penghapusan lagu kapan saja lewat DM Instagram.</p>
+          <p class="dukung-notice">Hak cipta audio dan cover ada di artis dan label masing-masing. Kalau kamu pemiliknya dan mau lagunya diturunkan, DM @ikifer.</p>
         </div>
         <div class="qris-card">
-          <img src="qris.png" alt="QRIS donasi ChartVault" width="900" height="1267" loading="lazy" decoding="async" />
-          <a class="btn-download dukung-btn" href="qris.png" download="qris-chartvault.png">Simpan QRIS</a>
+          <img src="qris.png" alt="QRIS donasi Notero" width="900" height="1267" loading="lazy" decoding="async" />
+          <a class="btn-download dukung-btn" href="qris.png" download="qris-notero.png">Simpan QRIS</a>
         </div>
       </div>
     </section>
@@ -435,7 +451,7 @@
       <div id="modalDiffs" class="modal-diffs"></div>
 
       <div class="modal-files-section">
-        <h3 class="modal-section-title">Daftar File Chart (Tanpa Video)</h3>
+        <h3 class="modal-section-title">Daftar File Chart</h3>
         <ul id="modalFilesList" class="modal-files-list"></ul>
       </div>
 
@@ -448,10 +464,10 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-note">
-        <strong>ChartVault</strong> • Ekstrak file ZIP ke folder <code>Songs</code> di <a href="https://clonehero.net"
-          target="_blank" rel="noopener noreferrer" class="inline-link">Clone Hero</a> atau YARG untuk langsung
-        bermain.
+      <div class="footer-note" style="display:flex;align-items:center;gap:10px;">
+        <img src="logo-icon.png" alt="Logo Notero" width="24" height="24" style="border-radius:5px;flex-shrink:0;object-fit:cover;" />
+        <span><strong>Notero</strong> · Chart buatan @ikifer buat <a href="https://clonehero.net"
+          target="_blank" rel="noopener noreferrer" class="inline-link">Clone Hero</a> dan YARG</span>
       </div>
       <a href="https://instagram.com/ikifer" target="_blank" rel="noopener noreferrer" class="footer-credit-card">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"

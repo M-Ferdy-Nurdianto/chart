@@ -1,6 +1,6 @@
-# ChartVault — Clone Hero / YARG Chart Archive
+# Notero — Clone Hero / YARG Chart Archive
 
-Website statis ringan tanpa database untuk browsing, preview audio, dan download chart pack [Clone Hero](https://clonehero.net) / YARG siap main (tanpa file video).
+Website statis ringan tanpa database untuk browsing, preview audio, dan download chart pack [Clone Hero](https://clonehero.net) / YARG siap main.
 
 ## Fitur Utama
 - **Hero Coverflow & Statistik:** Preview sampul album interaktif (klik, geser/swipe, atau panah keyboard) beserta statistik jumlah chart, artis unik, dan ukuran bersih.
