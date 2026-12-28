@@ -966,6 +966,50 @@ window.CHARTS_DATA = [
   },
   {
     "id": 23,
+    "folder": "Crayon Case - Gravits",
+    "name": "Gravits",
+    "artist": "Crayon Case",
+    "album": "Gravits",
+    "year": "2023",
+    "genre": "Idol Rock",
+    "charter": "@ikifer",
+    "lengthMs": 279986,
+    "diffs": {
+      "guitar": 3,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 253
+      },
+      {
+        "name": "notes.mid",
+        "size": 60066
+      },
+      {
+        "name": "lyrics.json",
+        "size": 2250
+      },
+      {
+        "name": "song.ogg",
+        "size": 4400908
+      },
+      {
+        "name": "album.jpg",
+        "size": 266087
+      }
+    ],
+    "totalBytes": 4729564,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 24,
     "folder": "Crayon Case - Gravits (Alternate Version)",
     "name": "Gravits (Alternate Version)",
     "artist": "Crayon Case",
@@ -1005,7 +1049,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 24,
+    "id": 25,
     "folder": "Crayon Case - Surabaya",
     "name": "Surabaya",
     "artist": "Crayon Case",
@@ -1049,7 +1093,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 25,
+    "id": 26,
     "folder": "Crescendo - Gassin! (Sama Kamu)",
     "name": "Gassin! (Sama Kamu)",
     "artist": "Crescendo",
@@ -1093,7 +1137,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 26,
+    "id": 27,
     "folder": "Daichi Miura - EXCITE",
     "name": "EXCITE",
     "artist": "Daichi Miura",
@@ -1137,7 +1181,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 27,
+    "id": 28,
     "folder": "Dempagumi.Inc - Denden Passion",
     "name": "Denden Passion",
     "artist": "Dempagumi.Inc",
@@ -1181,7 +1225,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 28,
+    "id": 29,
     "folder": "DJ DARUMA_GS - VOICE OF RED",
     "name": "VOICE OF RED",
     "artist": "DJ DARUMA/GS",
@@ -1225,7 +1269,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 29,
+    "id": 30,
     "folder": "DOBERMAN INFINITY - Do or Die",
     "name": "Do or Die",
     "artist": "DOBERMAN INFINITY",
@@ -1269,7 +1313,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 30,
+    "id": 31,
     "folder": "DOBERMAN INFINITY - JUMP AROUND ∞",
     "name": "JUMP AROUND ∞",
     "artist": "DOBERMAN INFINITY",
@@ -1313,7 +1357,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 31,
+    "id": 32,
     "folder": "Eastern Gangster_Kohi Sekai - Cermin",
     "name": "Cermin",
     "artist": "Eastern Gangster/Kohi Sekai",
@@ -1357,7 +1401,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 32,
+    "id": 33,
     "folder": "EXILE TRIBE_Dimitri Vegas & Like Mike - HIGHER GROUND",
     "name": "HIGHER GROUND",
     "artist": "EXILE TRIBE/Dimitri Vegas & Like Mike",
@@ -1401,7 +1445,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 33,
+    "id": 34,
     "folder": "Fayyy - Yasudah",
     "name": "Yasudah",
     "artist": "Fayyy",
@@ -1445,7 +1489,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 34,
+    "id": 35,
     "folder": "FES☆TIVE - Kung-Fu Miracle ~Ai~",
     "name": "Kung-Fu Miracle ~Ai~",
     "artist": "FES☆TIVE",
@@ -1489,7 +1533,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 35,
+    "id": 36,
     "folder": "Fruity - Love Song for You",
     "name": "Love song for you",
     "artist": "Fruity",
@@ -1533,7 +1577,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 36,
+    "id": 37,
     "folder": "GENERATIONS from EXILE TRIBE - RUN THIS TOWN",
     "name": "RUN THIS TOWN",
     "artist": "GENERATIONS from EXILE TRIBE",
@@ -1577,7 +1621,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 37,
+    "id": 38,
     "folder": "Gochikara - Melodi Patah Hati",
     "name": "Melodi Patah Hati",
     "artist": "Gochikara",
@@ -1621,7 +1665,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 38,
+    "id": 39,
     "folder": "Gochikara - Rasa di Hati",
     "name": "Rasa di Hati",
     "artist": "Gochikara",
@@ -1665,7 +1709,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 39,
+    "id": 40,
     "folder": "Gochikara - Tokoh Utama",
     "name": "Tokoh Utama",
     "artist": "Gochikara",
@@ -1709,7 +1753,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 40,
+    "id": 41,
     "folder": "Hinatazaka46 - Sonna Koto Naiyo",
     "name": "Sonna Koto Naiyo",
     "artist": "Hinatazaka46",
@@ -1753,7 +1797,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 41,
+    "id": 42,
     "folder": "Hinatazaka46 - Suki to Iu Koto wa",
     "name": "Suki to Iu Koto wa...",
     "artist": "Hinatazaka46",
@@ -1797,7 +1841,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 42,
+    "id": 43,
     "folder": "Idolize - Gachikoi Festival",
     "name": "Gachikoi Festival",
     "artist": "Idolize",
@@ -1841,7 +1885,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 43,
+    "id": 44,
     "folder": "Idolize - START!",
     "name": "START!",
     "artist": "Idolize",
@@ -1885,7 +1929,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 44,
+    "id": 45,
     "folder": "Jewel Kiss - Koisuru Sniper",
     "name": "Koisuru Sniper",
     "artist": "Jewel Kiss",
@@ -1929,7 +1973,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 45,
+    "id": 46,
     "folder": "Jewel Kiss - Renka -Lovers Flower-",
     "name": "Renka -Lovers Flower-",
     "artist": "Jewel Kiss",
@@ -1973,7 +2017,7 @@ window.CHARTS_DATA = [
     "featured_order": 4
   },
   {
-    "id": 46,
+    "id": 47,
     "folder": "joanelune & shamey - 08brp_",
     "name": "08brp?",
     "artist": "joanelune & shamey",
@@ -2017,7 +2061,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 47,
+    "id": 48,
     "folder": "joanelune - Excited Sendirian",
     "name": "Excited Sendirian",
     "artist": "joanelune",
@@ -2061,7 +2105,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 48,
+    "id": 49,
     "folder": "joanelune - Mending Aku",
     "name": "Mending Aku",
     "artist": "joanelune",
@@ -2105,7 +2149,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 49,
+    "id": 50,
     "folder": "Kohi Sekai - Future",
     "name": "Future",
     "artist": "Kohi Sekai",
@@ -2149,7 +2193,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 50,
+    "id": 51,
     "folder": "Kohi Sekai - Zenryoku",
     "name": "Zenryoku",
     "artist": "Kohi Sekai",
@@ -2193,7 +2237,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 51,
+    "id": 52,
     "folder": "Kohi Sekai_Crossxover - Moving On",
     "name": "Moving On",
     "artist": "Kohi Sekai/Crossxover",
@@ -2237,7 +2281,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 52,
+    "id": 53,
     "folder": "MAN WITH A MISSION_milet - 絆ノ奇跡",
     "name": "Kizuna no Kiseki",
     "artist": "MAN WITH A MISSION/milet",
@@ -2281,7 +2325,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 53,
+    "id": 54,
     "folder": "Mary Angel - Like an Angel",
     "name": "Like an Angel",
     "artist": "Mary Angel",
@@ -2325,7 +2369,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 54,
+    "id": 55,
     "folder": "MUSES - Rasa Terpendam",
     "name": "Rasa Terpendam",
     "artist": "MUSES",
@@ -2369,7 +2413,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 55,
+    "id": 56,
     "folder": "NEO JAPONISM - Fight For The Right",
     "name": "Fight For The Right",
     "artist": "NEO JAPONISM",
@@ -2413,7 +2457,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 56,
+    "id": 57,
     "folder": "NEO JAPONISM - IMPACT",
     "name": "IMPACT",
     "artist": "NEO JAPONISM",
@@ -2457,7 +2501,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 57,
+    "id": 58,
     "folder": "NEO JAPONISM - Spica",
     "name": "Spica",
     "artist": "NEO JAPONISM",
@@ -2501,7 +2545,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 58,
+    "id": 59,
     "folder": "nextanative - Enigma",
     "name": "Enigma",
     "artist": "nextanative",
@@ -2545,7 +2589,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 59,
+    "id": 60,
     "folder": "nextanative - Jangan Pergi",
     "name": "Jangan Pergi",
     "artist": "nextanative",
@@ -2585,7 +2629,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 60,
+    "id": 61,
     "folder": "Nextanative - Langit dan Bumi",
     "name": "Langit dan Bumi",
     "artist": "nextanative",
@@ -2629,7 +2673,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 61,
+    "id": 62,
     "folder": "nextanative - Takkan Pernah",
     "name": "Takkan Pernah",
     "artist": "nextanative",
@@ -2673,7 +2717,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 62,
+    "id": 63,
     "folder": "Nextanative_Rina-Hime - Untuk Kita",
     "name": "Untuk Kita",
     "artist": "nextanative/Rina-Hime",
@@ -2717,7 +2761,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 63,
+    "id": 64,
     "folder": "Noize - Avaritia",
     "name": "Avaritia",
     "artist": "Noize",
@@ -2761,7 +2805,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 64,
+    "id": 65,
     "folder": "Noize - Forbidden Fruit",
     "name": "Forbidden Fruit",
     "artist": "Noize",
@@ -2805,7 +2849,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 65,
+    "id": 66,
     "folder": "Noize - Sanctuary",
     "name": "Sanctuary",
     "artist": "Noize",
@@ -2849,7 +2893,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 66,
+    "id": 67,
     "folder": "PANDORA_Beverly - Be The One",
     "name": "Be The One",
     "artist": "PANDORA/Beverly",
@@ -2889,7 +2933,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 67,
+    "id": 68,
     "folder": "PKCZ(R)_EXILE SHOKICHI - WHITEOUT",
     "name": "WHITEOUT",
     "artist": "PKCZ(R)/EXILE SHOKICHI",
@@ -2933,7 +2977,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 68,
+    "id": 69,
     "folder": "Pure White Canvas - White Festival",
     "name": "white festival",
     "artist": "pure white canvas",
@@ -2977,7 +3021,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 69,
+    "id": 70,
     "folder": "RAY - Butterfly Effect",
     "name": "Butterfly Effect",
     "artist": "RAY",
@@ -3021,7 +3065,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 70,
+    "id": 71,
     "folder": "RAY - Otogi",
     "name": "otogi",
     "artist": "RAY",
@@ -3065,7 +3109,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 71,
+    "id": 72,
     "folder": "RAY - The End of The World with You",
     "name": "The End of The World with You",
     "artist": "RAY",
@@ -3109,7 +3153,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 72,
+    "id": 73,
     "folder": "Refresh Breeze - Gypsophila",
     "name": "Gypsophila",
     "artist": "Refresh Breeze",
@@ -3153,7 +3197,7 @@ window.CHARTS_DATA = [
     "featured_order": 1
   },
   {
-    "id": 73,
+    "id": 74,
     "folder": "Rina-Hime & Ashes - Fantasi Depresi",
     "name": "Fantasi Depresi",
     "artist": "Rina-Hime & Ashes",
@@ -3197,7 +3241,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 74,
+    "id": 75,
     "folder": "STELLARIA - Bertemu",
     "name": "Bertemu",
     "artist": "STELLARIA",
@@ -3241,7 +3285,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 75,
+    "id": 76,
     "folder": "Task have Fun - Harukaze",
     "name": "Harukaze",
     "artist": "Task have Fun",
@@ -3285,7 +3329,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 76,
+    "id": 77,
     "folder": "Task have Fun - Kimi Nandakara",
     "name": "Kimi Nandakara",
     "artist": "Task have Fun",
@@ -3329,7 +3373,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 77,
+    "id": 78,
     "folder": "Tebasaki Sensation - Restart Over",
     "name": "Restart Over",
     "artist": "Tebasaki Sensation",
@@ -3373,7 +3417,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 78,
+    "id": 79,
     "folder": "Tomoshibi - Chase Your Dream",
     "name": "Chase Your Dream",
     "artist": "Tomoshibi",
@@ -3417,7 +3461,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 79,
+    "id": 80,
     "folder": "Valentine, Rui, AFROJACK - Break into the Dark",
     "name": "Break into the Dark",
     "artist": "Valentine, Rui, AFROJACK",
@@ -3461,7 +3505,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 80,
+    "id": 81,
     "folder": "VIEOS - Memoire",
     "name": "Memoire",
     "artist": "VIEOS",
@@ -3505,7 +3549,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 81,
+    "id": 82,
     "folder": "Yoko Ishida - Soar",
     "name": "soar",
     "artist": "Yoko Ishida",
@@ -3549,7 +3593,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 82,
+    "id": 83,
     "folder": "Yosugala - Aspiration",
     "name": "aspiration",
     "artist": "yosugala",
@@ -3593,7 +3637,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 83,
+    "id": 84,
     "folder": "yosugala - Asterism",
     "name": "Asterism",
     "artist": "yosugala",
@@ -3637,7 +3681,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 84,
+    "id": 85,
     "folder": "yosugala - indigo",
     "name": "indigo",
     "artist": "yosugala",
@@ -3681,7 +3725,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 85,
+    "id": 86,
     "folder": "yosugala - prologue - 2025",
     "name": "prologue - 2025",
     "artist": "yosugala",
@@ -3725,7 +3769,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 86,
+    "id": 87,
     "folder": "Yume Miru Adolescence - MELON SODA",
     "name": "MELON SODA",
     "artist": "Yume Miru Adolescence",
@@ -3769,7 +3813,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 87,
+    "id": 88,
     "folder": "≠ME - Mahoroba Asutarisuku",
     "name": "Mahoroba Asutarisuku",
     "artist": "≠ME",
