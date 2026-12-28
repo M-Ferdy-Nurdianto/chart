@@ -145,7 +145,7 @@
   }
 
   function coverImgHtml(chart, extraClass, eager, sizePx) {
-    var src = fileUrl(chart.folder, 'album.jpg');
+    var src = fileUrl(chart.folder, 'album.jpg') + '?v=2';
     var dim = sizePx || 400;
     return '<img class="cover' + (extraClass ? ' ' + extraClass : '') + '" src="' + src + '" alt="Cover ' + escapeHtml(chart.name) + ' - ' + escapeHtml(chart.artist) + '" width="' + dim + '" height="' + dim + '" ' + (eager ? 'fetchpriority="high" ' : 'loading="lazy" ') + 'decoding="async" />';
   }
@@ -397,7 +397,7 @@
             var el = nodes.get(idx);
             if (!el) {
               el = new Image();
-              el.src = fileUrl(list[idx].folder, 'album.jpg');
+              el.src = fileUrl(list[idx].folder, 'album.jpg') + '?v=2';
               el.alt = list[idx].name;
               el.style.opacity = '0';
               el.style.transform = 'translateX(' + (-50 + s * 140) + '%) scale(.6)';
@@ -988,7 +988,7 @@
     state.playingId = chart.id;
     state.pendingSeekSec = null;
     audioEl.src = fileUrl(chart.folder, 'song.ogg');
-    audioCover.src = fileUrl(chart.folder, 'album.jpg');
+    audioCover.src = fileUrl(chart.folder, 'album.jpg') + '?v=2';
     audioCover.alt = 'Cover ' + chart.name;
     audioTitle.textContent = chart.name;
     audioArtist.textContent = chart.artist;
@@ -1104,7 +1104,7 @@
   // --- Detail Modal ---
   function openModal(chart) {
     state.modalChart = chart;
-    modalCover.src = fileUrl(chart.folder, 'album.jpg');
+    modalCover.src = fileUrl(chart.folder, 'album.jpg') + '?v=2';
     modalCover.alt = 'Cover ' + chart.name;
     modalTitle.textContent = chart.name;
     modalArtist.textContent = chart.artist;
