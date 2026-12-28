@@ -311,8 +311,8 @@ window.CHARTS_DATA = [
   {
     "id": 8,
     "folder": "APPARE!HARAJYUKU - KimidakenoWonderland",
-    "name": "Kimi Dake no Wonderland",
-    "artist": "Appare! Harajuku",
+    "name": "KimidakenoWonderland",
+    "artist": "APPARE!HARAJYUKU",
     "album": "APPARE! WORLD",
     "year": "2016",
     "genre": "J-Pop",
@@ -1183,8 +1183,8 @@ window.CHARTS_DATA = [
   {
     "id": 28,
     "folder": "Dempagumi.Inc - Denden Passion",
-    "name": "Den Den Passion",
-    "artist": "Dempagumi.inc",
+    "name": "Denden Passion",
+    "artist": "Dempagumi.Inc",
     "album": "WORLD WIDE DEMPA",
     "year": "2013",
     "genre": "Denpa",
@@ -2608,10 +2608,6 @@ window.CHARTS_DATA = [
     },
     "files": [
       {
-        "name": "album.jpg",
-        "size": 466316
-      },
-      {
         "name": "song.ini",
         "size": 259
       },
@@ -2628,7 +2624,7 @@ window.CHARTS_DATA = [
         "size": 4002316
       }
     ],
-    "totalBytes": 4525972,
+    "totalBytes": 4059656,
     "hasLyrics": true,
     "featured_order": null
   },
@@ -2940,7 +2936,7 @@ window.CHARTS_DATA = [
     "id": 68,
     "folder": "PKCZ(R)_EXILE SHOKICHI - WHITEOUT",
     "name": "WHITEOUT",
-    "artist": "PKCZ®/EXILE SHOKICHI",
+    "artist": "PKCZ(R)/EXILE SHOKICHI",
     "album": "HiGH & LOW ORIGINAL BEST ALBUM",
     "year": "2016",
     "genre": "EDM",
@@ -2984,7 +2980,7 @@ window.CHARTS_DATA = [
     "id": 69,
     "folder": "Pure White Canvas - White Festival",
     "name": "white festival",
-    "artist": "Pure White Canvas",
+    "artist": "pure white canvas",
     "album": "pure white atelier",
     "year": "2018",
     "genre": "J-Pop / Rock",
@@ -3246,6 +3242,50 @@ window.CHARTS_DATA = [
   },
   {
     "id": 75,
+    "folder": "shamey, joanelune & GunZ - BAPER",
+    "name": "BAPER",
+    "artist": "shamey, joanelune & GunZ",
+    "album": "BAPER",
+    "year": "2026",
+    "genre": "Electronic / Hyperpop",
+    "charter": "@ikifer",
+    "lengthMs": 138600,
+    "diffs": {
+      "guitar": 2,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 274
+      },
+      {
+        "name": "notes.mid",
+        "size": 26533
+      },
+      {
+        "name": "lyrics.json",
+        "size": 3598
+      },
+      {
+        "name": "song.ogg",
+        "size": 2750176
+      },
+      {
+        "name": "album.jpg",
+        "size": 125052
+      }
+    ],
+    "totalBytes": 2905633,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 76,
     "folder": "STELLARIA - Bertemu",
     "name": "Bertemu",
     "artist": "STELLARIA",
@@ -3289,7 +3329,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 76,
+    "id": 77,
     "folder": "Task have Fun - Harukaze",
     "name": "Harukaze",
     "artist": "Task have Fun",
@@ -3333,7 +3373,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 77,
+    "id": 78,
     "folder": "Task have Fun - Kimi Nandakara",
     "name": "Kimi Nandakara",
     "artist": "Task have Fun",
@@ -3377,7 +3417,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 78,
+    "id": 79,
     "folder": "Tebasaki Sensation - Restart Over",
     "name": "Restart Over",
     "artist": "Tebasaki Sensation",
@@ -3421,7 +3461,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 79,
+    "id": 80,
     "folder": "Tomoshibi - Chase Your Dream",
     "name": "Chase Your Dream",
     "artist": "Tomoshibi",
@@ -3465,7 +3505,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 80,
+    "id": 81,
     "folder": "Valentine, Rui, AFROJACK - Break into the Dark",
     "name": "Break into the Dark",
     "artist": "Valentine, Rui, AFROJACK",
@@ -3509,7 +3549,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 81,
+    "id": 82,
     "folder": "VIEOS - Memoire",
     "name": "Memoire",
     "artist": "VIEOS",
@@ -3553,7 +3593,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 82,
+    "id": 83,
     "folder": "Yoko Ishida - Soar",
     "name": "soar",
     "artist": "Yoko Ishida",
@@ -3597,7 +3637,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 83,
+    "id": 84,
     "folder": "Yosugala - Aspiration",
     "name": "aspiration",
     "artist": "yosugala",
@@ -3641,7 +3681,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 84,
+    "id": 85,
     "folder": "yosugala - Asterism",
     "name": "Asterism",
     "artist": "yosugala",
@@ -3685,7 +3725,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 85,
+    "id": 86,
     "folder": "yosugala - indigo",
     "name": "indigo",
     "artist": "yosugala",
@@ -3729,7 +3769,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 86,
+    "id": 87,
     "folder": "yosugala - prologue - 2025",
     "name": "prologue - 2025",
     "artist": "yosugala",
@@ -3773,7 +3813,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 87,
+    "id": 88,
     "folder": "Yume Miru Adolescence - MELON SODA",
     "name": "MELON SODA",
     "artist": "Yume Miru Adolescence",
@@ -3817,7 +3857,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 88,
+    "id": 89,
     "folder": "≠ME - Mahoroba Asutarisuku",
     "name": "Mahoroba Asutarisuku",
     "artist": "≠ME",
