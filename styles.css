@@ -2852,3 +2852,17 @@ body {
     margin: 0 auto;
   }
 }
+
+/* Progressive blur-up cover loading */
+img.cover {
+  filter: blur(12px);
+  transform: scale(1.04);
+  opacity: 0.82;
+  transition: filter 0.35s ease, transform 0.35s ease, opacity 0.35s ease;
+}
+
+img.cover.is-loaded {
+  filter: blur(0);
+  transform: none;
+  opacity: 1;
+}

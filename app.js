@@ -1488,3 +1488,21 @@
     }
   }
 })();
+
+// Progressive blur-up image loader
+(function () {
+  function markLoaded(img) {
+    if (img && img.tagName === 'IMG' && img.classList.contains('cover')) {
+      img.classList.add('is-loaded');
+    }
+  }
+  document.querySelectorAll('img.cover').forEach(function (img) {
+    if (img.complete && img.naturalWidth > 0) markLoaded(img);
+  });
+  document.addEventListener('load', function (e) {
+    markLoaded(e.target);
+  }, true);
+  document.addEventListener('error', function (e) {
+    markLoaded(e.target);
+  }, true);
+})();

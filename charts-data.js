@@ -2608,6 +2608,10 @@ window.CHARTS_DATA = [
     },
     "files": [
       {
+        "name": "album.jpg",
+        "size": 466316
+      },
+      {
         "name": "song.ini",
         "size": 259
       },
@@ -2624,7 +2628,7 @@ window.CHARTS_DATA = [
         "size": 4002316
       }
     ],
-    "totalBytes": 4059656,
+    "totalBytes": 4525972,
     "hasLyrics": true,
     "featured_order": null
   },
