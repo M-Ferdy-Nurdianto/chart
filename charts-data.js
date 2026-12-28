@@ -46,6 +46,138 @@ window.CHARTS_DATA = [
   },
   {
     "id": 2,
+    "folder": "aisagasu eye shadow - BA.KE.MO.NO",
+    "name": "BA.KE.MO.NO",
+    "artist": "aisagasu eye shadow",
+    "album": "Air Minor",
+    "year": "2025",
+    "genre": "Idol Rock",
+    "charter": "@ikifer",
+    "lengthMs": 194932,
+    "diffs": {
+      "guitar": 3,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 267
+      },
+      {
+        "name": "notes.mid",
+        "size": 34697
+      },
+      {
+        "name": "lyrics.json",
+        "size": 3850
+      },
+      {
+        "name": "song.ogg",
+        "size": 3727473
+      },
+      {
+        "name": "album.jpg",
+        "size": 58861
+      }
+    ],
+    "totalBytes": 3825148,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 3,
+    "folder": "aisagasu eye shadow - Bodhi",
+    "name": "Bodhi",
+    "artist": "aisagasu eye shadow",
+    "album": "Air Minor",
+    "year": "2025",
+    "genre": "Idol Rock",
+    "charter": "@ikifer",
+    "lengthMs": 125388,
+    "diffs": {
+      "guitar": 3,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 261
+      },
+      {
+        "name": "notes.mid",
+        "size": 25717
+      },
+      {
+        "name": "lyrics.json",
+        "size": 2882
+      },
+      {
+        "name": "song.ogg",
+        "size": 2378737
+      },
+      {
+        "name": "album.jpg",
+        "size": 58861
+      }
+    ],
+    "totalBytes": 2466458,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 4,
+    "folder": "aisagasu eye shadow - ex;curse velvet (2026 Ver.)",
+    "name": "ex;curse velvet (2026 Ver.)",
+    "artist": "aisagasu eye shadow",
+    "album": "Aches",
+    "year": "2026",
+    "genre": "Idol Rock",
+    "charter": "@ikifer",
+    "lengthMs": 237958,
+    "diffs": {
+      "guitar": 4,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 279
+      },
+      {
+        "name": "notes.mid",
+        "size": 60862
+      },
+      {
+        "name": "lyrics.json",
+        "size": 5305
+      },
+      {
+        "name": "song.ogg",
+        "size": 4503840
+      },
+      {
+        "name": "album.jpg",
+        "size": 163539
+      }
+    ],
+    "totalBytes": 4733825,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 5,
     "folder": "Akishibu Project - Akishibu Way",
     "name": "Akishibu Way",
     "artist": "Akishibu Project",
@@ -89,7 +221,7 @@ window.CHARTS_DATA = [
     "featured_order": 2
   },
   {
-    "id": 3,
+    "id": 6,
     "folder": "AliA - Hide-and-Seek",
     "name": "hide-and-seek",
     "artist": "AliA",
@@ -133,7 +265,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 4,
+    "id": 7,
     "folder": "AOAO - Endless Blue",
     "name": "Endless Blue",
     "artist": "AOAO",
@@ -177,7 +309,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 5,
+    "id": 8,
     "folder": "APPARE!HARAJYUKU - KimidakenoWonderland",
     "name": "KimidakenoWonderland",
     "artist": "APPARE!HARAJYUKU",
@@ -221,7 +353,51 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 6,
+    "id": 9,
+    "folder": "Aurora Dream - Mirae",
+    "name": "Mirae",
+    "artist": "Aurora Dream",
+    "album": "Mirae",
+    "year": "2023",
+    "genre": "Idol Pop",
+    "charter": "@ikifer",
+    "lengthMs": 310381,
+    "diffs": {
+      "guitar": 3,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 249
+      },
+      {
+        "name": "notes.mid",
+        "size": 77864
+      },
+      {
+        "name": "lyrics.json",
+        "size": 3704
+      },
+      {
+        "name": "song.ogg",
+        "size": 6242022
+      },
+      {
+        "name": "album.jpg",
+        "size": 111494
+      }
+    ],
+    "totalBytes": 6435333,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 10,
     "folder": "BiSH - Hoshi ga matataku yoru ni",
     "name": "Hoshi ga matataku yoru ni",
     "artist": "BiSH",
@@ -265,7 +441,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 7,
+    "id": 11,
     "folder": "BiSH - MONSTERS",
     "name": "MONSTERS",
     "artist": "BiSH",
@@ -309,7 +485,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 8,
+    "id": 12,
     "folder": "BiSH - Orchestra",
     "name": "Orchestra",
     "artist": "BiSH",
@@ -353,7 +529,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 9,
+    "id": 13,
     "folder": "BiSH - Promise the Star",
     "name": "Promise the Star",
     "artist": "BiSH",
@@ -397,7 +573,47 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 10,
+    "id": 14,
+    "folder": "Cherry Wish - Kapan Ya_",
+    "name": "Kapan Ya?",
+    "artist": "Cherry Wish",
+    "album": "L.O.V.E",
+    "year": "2024",
+    "genre": "Idol Pop",
+    "charter": "@ikifer",
+    "lengthMs": 302533,
+    "diffs": {
+      "guitar": 2,
+      "bass": -1,
+      "drums": -1,
+      "vocals": -1,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 226
+      },
+      {
+        "name": "notes.chart",
+        "size": 93694
+      },
+      {
+        "name": "song.ogg",
+        "size": 6164365
+      },
+      {
+        "name": "album.jpg",
+        "size": 149478
+      }
+    ],
+    "totalBytes": 6407763,
+    "hasLyrics": false,
+    "featured_order": null
+  },
+  {
+    "id": 15,
     "folder": "Counter Attack ID - Artificial Memories",
     "name": "Artificial Memories",
     "artist": "Counter Attack ID",
@@ -441,7 +657,7 @@ window.CHARTS_DATA = [
     "featured_order": 3
   },
   {
-    "id": 11,
+    "id": 16,
     "folder": "Counter Attack ID - Coconut Shoot!",
     "name": "Coconut Shoot!",
     "artist": "Counter Attack ID",
@@ -485,7 +701,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 12,
+    "id": 17,
     "folder": "Counter Attack ID - Definitely",
     "name": "Definitely",
     "artist": "Counter Attack ID",
@@ -529,7 +745,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 13,
+    "id": 18,
     "folder": "Counter Attack ID - Last au revoir",
     "name": "Last au revoir",
     "artist": "Counter Attack ID",
@@ -573,7 +789,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 14,
+    "id": 19,
     "folder": "Counter Attack ID - Misanthrope",
     "name": "Misanthrope",
     "artist": "Counter Attack ID",
@@ -617,7 +833,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 15,
+    "id": 20,
     "folder": "Counter Attack ID - Novelette",
     "name": "Novelette",
     "artist": "Counter Attack ID",
@@ -661,7 +877,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 16,
+    "id": 21,
     "folder": "Counter Attack ID_Lil Salmonela - Miscount",
     "name": "Miscount",
     "artist": "Counter Attack ID/Lil Salmonela",
@@ -705,7 +921,179 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 17,
+    "id": 22,
+    "folder": "Crayon Case - because,",
+    "name": "because,",
+    "artist": "Crayon Case",
+    "album": "because,",
+    "year": "2024",
+    "genre": "Idol Pop",
+    "charter": "@ikifer",
+    "lengthMs": 232525,
+    "diffs": {
+      "guitar": 2,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 254
+      },
+      {
+        "name": "notes.mid",
+        "size": 45798
+      },
+      {
+        "name": "lyrics.json",
+        "size": 2505
+      },
+      {
+        "name": "song.ogg",
+        "size": 4017961
+      },
+      {
+        "name": "album.jpg",
+        "size": 119425
+      }
+    ],
+    "totalBytes": 4185943,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 23,
+    "folder": "Crayon Case - Gravits (Alternate Version)",
+    "name": "Gravits (Alternate Version)",
+    "artist": "Crayon Case",
+    "album": "Gravits",
+    "year": "2023",
+    "genre": "Idol Rock",
+    "charter": "@ikifer",
+    "lengthMs": 276852,
+    "diffs": {
+      "guitar": 3,
+      "bass": -1,
+      "drums": -1,
+      "vocals": -1,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 245
+      },
+      {
+        "name": "notes.chart",
+        "size": 100325
+      },
+      {
+        "name": "song.ogg",
+        "size": 4692052
+      },
+      {
+        "name": "album.jpg",
+        "size": 266087
+      }
+    ],
+    "totalBytes": 5058709,
+    "hasLyrics": false,
+    "featured_order": null
+  },
+  {
+    "id": 24,
+    "folder": "Crayon Case - Surabaya",
+    "name": "Surabaya",
+    "artist": "Crayon Case",
+    "album": "Surabaya",
+    "year": "2025",
+    "genre": "Idol Pop",
+    "charter": "@ikifer",
+    "lengthMs": 238608,
+    "diffs": {
+      "guitar": 2,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 254
+      },
+      {
+        "name": "notes.mid",
+        "size": 42518
+      },
+      {
+        "name": "lyrics.json",
+        "size": 2154
+      },
+      {
+        "name": "song.ogg",
+        "size": 3465787
+      },
+      {
+        "name": "album.jpg",
+        "size": 109226
+      }
+    ],
+    "totalBytes": 3619939,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 25,
+    "folder": "Crescendo - Gassin! (Sama Kamu)",
+    "name": "Gassin! (Sama Kamu)",
+    "artist": "Crescendo",
+    "album": "Gassin! (Sama Kamu)",
+    "year": "2025",
+    "genre": "Idol Pop",
+    "charter": "@ikifer",
+    "lengthMs": 224955,
+    "diffs": {
+      "guitar": 2,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 274
+      },
+      {
+        "name": "notes.mid",
+        "size": 38700
+      },
+      {
+        "name": "lyrics.json",
+        "size": 5101
+      },
+      {
+        "name": "song.ogg",
+        "size": 4475187
+      },
+      {
+        "name": "album.jpg",
+        "size": 127897
+      }
+    ],
+    "totalBytes": 4647159,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 26,
     "folder": "Daichi Miura - EXCITE",
     "name": "EXCITE",
     "artist": "Daichi Miura",
@@ -749,7 +1137,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 18,
+    "id": 27,
     "folder": "Dempagumi.Inc - Denden Passion",
     "name": "Denden Passion",
     "artist": "Dempagumi.Inc",
@@ -793,7 +1181,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 19,
+    "id": 28,
     "folder": "DJ DARUMA_GS - VOICE OF RED",
     "name": "VOICE OF RED",
     "artist": "DJ DARUMA/GS",
@@ -837,7 +1225,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 20,
+    "id": 29,
     "folder": "DOBERMAN INFINITY - Do or Die",
     "name": "Do or Die",
     "artist": "DOBERMAN INFINITY",
@@ -881,7 +1269,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 21,
+    "id": 30,
     "folder": "DOBERMAN INFINITY - JUMP AROUND ∞",
     "name": "JUMP AROUND ∞",
     "artist": "DOBERMAN INFINITY",
@@ -925,7 +1313,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 22,
+    "id": 31,
     "folder": "Eastern Gangster_Kohi Sekai - Cermin",
     "name": "Cermin",
     "artist": "Eastern Gangster/Kohi Sekai",
@@ -969,7 +1357,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 23,
+    "id": 32,
     "folder": "EXILE TRIBE_Dimitri Vegas & Like Mike - HIGHER GROUND",
     "name": "HIGHER GROUND",
     "artist": "EXILE TRIBE/Dimitri Vegas & Like Mike",
@@ -1013,7 +1401,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 24,
+    "id": 33,
     "folder": "Fayyy - Yasudah",
     "name": "Yasudah",
     "artist": "Fayyy",
@@ -1057,7 +1445,51 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 25,
+    "id": 34,
+    "folder": "FES☆TIVE - Kung-Fu Miracle ~Ai~",
+    "name": "Kung-Fu Miracle ~Ai~",
+    "artist": "FES☆TIVE",
+    "album": "Shin Kiteretsu Monogatari -Special Edition-",
+    "year": "2021",
+    "genre": "J-Pop / Idol",
+    "charter": "@ikifer",
+    "lengthMs": 247873,
+    "diffs": {
+      "guitar": 4,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 3,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 304
+      },
+      {
+        "name": "notes.mid",
+        "size": 68678
+      },
+      {
+        "name": "lyrics.json",
+        "size": 4908
+      },
+      {
+        "name": "song.ogg",
+        "size": 4987725
+      },
+      {
+        "name": "album.jpg",
+        "size": 332140
+      }
+    ],
+    "totalBytes": 5393755,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 35,
     "folder": "Fruity - Love Song for You",
     "name": "Love song for you",
     "artist": "Fruity",
@@ -1101,7 +1533,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 26,
+    "id": 36,
     "folder": "GENERATIONS from EXILE TRIBE - RUN THIS TOWN",
     "name": "RUN THIS TOWN",
     "artist": "GENERATIONS from EXILE TRIBE",
@@ -1145,7 +1577,139 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 27,
+    "id": 37,
+    "folder": "Gochikara - Melodi Patah Hati",
+    "name": "Melodi Patah Hati",
+    "artist": "Gochikara",
+    "album": "Melodi Patah Hati",
+    "year": "2025",
+    "genre": "Idol Rock",
+    "charter": "@ikifer",
+    "lengthMs": 290319,
+    "diffs": {
+      "guitar": 3,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 271
+      },
+      {
+        "name": "notes.mid",
+        "size": 67580
+      },
+      {
+        "name": "lyrics.json",
+        "size": 4069
+      },
+      {
+        "name": "song.ogg",
+        "size": 5776387
+      },
+      {
+        "name": "album.jpg",
+        "size": 94595
+      }
+    ],
+    "totalBytes": 5942902,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 38,
+    "folder": "Gochikara - Rasa di Hati",
+    "name": "Rasa di Hati",
+    "artist": "Gochikara",
+    "album": "Rasa di Hati",
+    "year": "2023",
+    "genre": "Idol Pop",
+    "charter": "@ikifer",
+    "lengthMs": 305993,
+    "diffs": {
+      "guitar": 3,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 260
+      },
+      {
+        "name": "notes.mid",
+        "size": 56730
+      },
+      {
+        "name": "lyrics.json",
+        "size": 3470
+      },
+      {
+        "name": "song.ogg",
+        "size": 6072109
+      },
+      {
+        "name": "album.jpg",
+        "size": 378622
+      }
+    ],
+    "totalBytes": 6511191,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 39,
+    "folder": "Gochikara - Tokoh Utama",
+    "name": "Tokoh Utama",
+    "artist": "Gochikara",
+    "album": "Tokoh Utama",
+    "year": "2022",
+    "genre": "Idol Pop",
+    "charter": "@ikifer",
+    "lengthMs": 251983,
+    "diffs": {
+      "guitar": 3,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 258
+      },
+      {
+        "name": "notes.mid",
+        "size": 56527
+      },
+      {
+        "name": "lyrics.json",
+        "size": 2846
+      },
+      {
+        "name": "song.ogg",
+        "size": 4955100
+      },
+      {
+        "name": "album.jpg",
+        "size": 148607
+      }
+    ],
+    "totalBytes": 5163338,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 40,
     "folder": "Hinatazaka46 - Sonna Koto Naiyo",
     "name": "Sonna Koto Naiyo",
     "artist": "Hinatazaka46",
@@ -1189,7 +1753,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 28,
+    "id": 41,
     "folder": "Hinatazaka46 - Suki to Iu Koto wa",
     "name": "Suki to Iu Koto wa...",
     "artist": "Hinatazaka46",
@@ -1233,7 +1797,95 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 29,
+    "id": 42,
+    "folder": "Idolize - Gachikoi Festival",
+    "name": "Gachikoi Festival",
+    "artist": "Idolize",
+    "album": "Gachikoi Festival",
+    "year": "2025",
+    "genre": "Idol Rock",
+    "charter": "@ikifer",
+    "lengthMs": 330861,
+    "diffs": {
+      "guitar": 4,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 3,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 269
+      },
+      {
+        "name": "notes.mid",
+        "size": 92395
+      },
+      {
+        "name": "lyrics.json",
+        "size": 3340
+      },
+      {
+        "name": "song.ogg",
+        "size": 6438860
+      },
+      {
+        "name": "album.jpg",
+        "size": 153048
+      }
+    ],
+    "totalBytes": 6687912,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 43,
+    "folder": "Idolize - START!",
+    "name": "START!",
+    "artist": "Idolize",
+    "album": "START!",
+    "year": "2023",
+    "genre": "Idol Pop",
+    "charter": "@ikifer",
+    "lengthMs": 259831,
+    "diffs": {
+      "guitar": 2,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 246
+      },
+      {
+        "name": "notes.mid",
+        "size": 43907
+      },
+      {
+        "name": "lyrics.json",
+        "size": 3181
+      },
+      {
+        "name": "song.ogg",
+        "size": 5128880
+      },
+      {
+        "name": "album.jpg",
+        "size": 84314
+      }
+    ],
+    "totalBytes": 5260528,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 44,
     "folder": "Jewel Kiss - Koisuru Sniper",
     "name": "Koisuru Sniper",
     "artist": "Jewel Kiss",
@@ -1277,7 +1929,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 30,
+    "id": 45,
     "folder": "Jewel Kiss - Renka -Lovers Flower-",
     "name": "Renka -Lovers Flower-",
     "artist": "Jewel Kiss",
@@ -1321,7 +1973,139 @@ window.CHARTS_DATA = [
     "featured_order": 4
   },
   {
-    "id": 31,
+    "id": 46,
+    "folder": "joanelune & shamey - 08brp_",
+    "name": "08brp?",
+    "artist": "joanelune & shamey",
+    "album": "NUJERSi",
+    "year": "2026",
+    "genre": "Electronic / Hyperpop",
+    "charter": "@ikifer",
+    "lengthMs": 146146,
+    "diffs": {
+      "guitar": 2,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 271
+      },
+      {
+        "name": "notes.mid",
+        "size": 25093
+      },
+      {
+        "name": "lyrics.json",
+        "size": 3707
+      },
+      {
+        "name": "song.ogg",
+        "size": 2692797
+      },
+      {
+        "name": "album.jpg",
+        "size": 156980
+      }
+    ],
+    "totalBytes": 2878848,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 47,
+    "folder": "joanelune - Excited Sendirian",
+    "name": "Excited Sendirian",
+    "artist": "joanelune",
+    "album": "NUJERSi",
+    "year": "2026",
+    "genre": "Electronic / Hyperpop",
+    "charter": "@ikifer",
+    "lengthMs": 144057,
+    "diffs": {
+      "guitar": 2,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 273
+      },
+      {
+        "name": "notes.mid",
+        "size": 26743
+      },
+      {
+        "name": "lyrics.json",
+        "size": 2877
+      },
+      {
+        "name": "song.ogg",
+        "size": 2819518
+      },
+      {
+        "name": "album.jpg",
+        "size": 156980
+      }
+    ],
+    "totalBytes": 3006391,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 48,
+    "folder": "joanelune - Mending Aku",
+    "name": "Mending Aku",
+    "artist": "joanelune",
+    "album": "NUJERSi",
+    "year": "2026",
+    "genre": "Electronic / Hyperpop",
+    "charter": "@ikifer",
+    "lengthMs": 142269,
+    "diffs": {
+      "guitar": 3,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 267
+      },
+      {
+        "name": "notes.mid",
+        "size": 31135
+      },
+      {
+        "name": "lyrics.json",
+        "size": 3296
+      },
+      {
+        "name": "song.ogg",
+        "size": 2577029
+      },
+      {
+        "name": "album.jpg",
+        "size": 156980
+      }
+    ],
+    "totalBytes": 2768707,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 49,
     "folder": "Kohi Sekai - Future",
     "name": "Future",
     "artist": "Kohi Sekai",
@@ -1365,7 +2149,51 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 32,
+    "id": 50,
+    "folder": "Kohi Sekai - Zenryoku",
+    "name": "Zenryoku",
+    "artist": "Kohi Sekai",
+    "album": "Zenryoku",
+    "year": "2022",
+    "genre": "Idol Rock",
+    "charter": "@ikifer",
+    "lengthMs": 258136,
+    "diffs": {
+      "guitar": 3,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 254
+      },
+      {
+        "name": "notes.mid",
+        "size": 57586
+      },
+      {
+        "name": "lyrics.json",
+        "size": 2832
+      },
+      {
+        "name": "song.ogg",
+        "size": 5040670
+      },
+      {
+        "name": "album.jpg",
+        "size": 147422
+      }
+    ],
+    "totalBytes": 5248764,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 51,
     "folder": "Kohi Sekai_Crossxover - Moving On",
     "name": "Moving On",
     "artist": "Kohi Sekai/Crossxover",
@@ -1409,7 +2237,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 33,
+    "id": 52,
     "folder": "MAN WITH A MISSION_milet - 絆ノ奇跡",
     "name": "Kizuna no Kiseki",
     "artist": "MAN WITH A MISSION/milet",
@@ -1453,7 +2281,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 34,
+    "id": 53,
     "folder": "Mary Angel - Like an Angel",
     "name": "Like an Angel",
     "artist": "Mary Angel",
@@ -1497,7 +2325,51 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 35,
+    "id": 54,
+    "folder": "MUSES - Rasa Terpendam",
+    "name": "Rasa Terpendam",
+    "artist": "MUSES",
+    "album": "Rasa Terpendam",
+    "year": "2026",
+    "genre": "Idol Pop",
+    "charter": "@ikifer",
+    "lengthMs": 259241,
+    "diffs": {
+      "guitar": 3,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 260
+      },
+      {
+        "name": "notes.mid",
+        "size": 60666
+      },
+      {
+        "name": "lyrics.json",
+        "size": 2656
+      },
+      {
+        "name": "song.ogg",
+        "size": 5429154
+      },
+      {
+        "name": "album.jpg",
+        "size": 243084
+      }
+    ],
+    "totalBytes": 5735820,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 55,
     "folder": "NEO JAPONISM - Fight For The Right",
     "name": "Fight For The Right",
     "artist": "NEO JAPONISM",
@@ -1541,7 +2413,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 36,
+    "id": 56,
     "folder": "NEO JAPONISM - IMPACT",
     "name": "IMPACT",
     "artist": "NEO JAPONISM",
@@ -1585,7 +2457,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 37,
+    "id": 57,
     "folder": "NEO JAPONISM - Spica",
     "name": "Spica",
     "artist": "NEO JAPONISM",
@@ -1629,7 +2501,91 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 38,
+    "id": 58,
+    "folder": "nextanative - Enigma",
+    "name": "Enigma",
+    "artist": "nextanative",
+    "album": "Prologue: Burn It Down",
+    "year": "2023",
+    "genre": "Idol Rock",
+    "charter": "@ikifer",
+    "lengthMs": 235822,
+    "diffs": {
+      "guitar": 3,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 267
+      },
+      {
+        "name": "notes.mid",
+        "size": 60378
+      },
+      {
+        "name": "lyrics.json",
+        "size": 3366
+      },
+      {
+        "name": "song.ogg",
+        "size": 4716052
+      },
+      {
+        "name": "album.jpg",
+        "size": 174201
+      }
+    ],
+    "totalBytes": 4954264,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 59,
+    "folder": "nextanative - Jangan Pergi",
+    "name": "Jangan Pergi",
+    "artist": "nextanative",
+    "album": "Jangan Pergi",
+    "year": "",
+    "genre": "Idol Rock",
+    "charter": "@ikifer",
+    "lengthMs": 211200,
+    "diffs": {
+      "guitar": 3,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 259
+      },
+      {
+        "name": "notes.mid",
+        "size": 53986
+      },
+      {
+        "name": "lyrics.json",
+        "size": 3095
+      },
+      {
+        "name": "song.ogg",
+        "size": 4002316
+      }
+    ],
+    "totalBytes": 4059656,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 60,
     "folder": "Nextanative - Langit dan Bumi",
     "name": "Langit dan Bumi",
     "artist": "nextanative",
@@ -1673,7 +2629,51 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 39,
+    "id": 61,
+    "folder": "nextanative - Takkan Pernah",
+    "name": "Takkan Pernah",
+    "artist": "nextanative",
+    "album": "Takkan Pernah",
+    "year": "2022",
+    "genre": "Idol Rock",
+    "charter": "@ikifer",
+    "lengthMs": 240048,
+    "diffs": {
+      "guitar": 3,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 265
+      },
+      {
+        "name": "notes.mid",
+        "size": 58537
+      },
+      {
+        "name": "lyrics.json",
+        "size": 4887
+      },
+      {
+        "name": "song.ogg",
+        "size": 4731452
+      },
+      {
+        "name": "album.jpg",
+        "size": 113566
+      }
+    ],
+    "totalBytes": 4908707,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 62,
     "folder": "Nextanative_Rina-Hime - Untuk Kita",
     "name": "Untuk Kita",
     "artist": "nextanative/Rina-Hime",
@@ -1717,7 +2717,95 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 40,
+    "id": 63,
+    "folder": "Noize - Avaritia",
+    "name": "Avaritia",
+    "artist": "Noize",
+    "album": "Avaritia",
+    "year": "2023",
+    "genre": "Idol Rock / Metal",
+    "charter": "@ikifer",
+    "lengthMs": 287022,
+    "diffs": {
+      "guitar": 4,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 3,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 257
+      },
+      {
+        "name": "notes.mid",
+        "size": 82989
+      },
+      {
+        "name": "lyrics.json",
+        "size": 3492
+      },
+      {
+        "name": "song.ogg",
+        "size": 5757375
+      },
+      {
+        "name": "album.jpg",
+        "size": 116148
+      }
+    ],
+    "totalBytes": 5960261,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 64,
+    "folder": "Noize - Forbidden Fruit",
+    "name": "Forbidden Fruit",
+    "artist": "Noize",
+    "album": "Forbidden Fruit",
+    "year": "2025",
+    "genre": "Idol Rock",
+    "charter": "@ikifer",
+    "lengthMs": 266449,
+    "diffs": {
+      "guitar": 3,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 263
+      },
+      {
+        "name": "notes.mid",
+        "size": 54631
+      },
+      {
+        "name": "lyrics.json",
+        "size": 3388
+      },
+      {
+        "name": "song.ogg",
+        "size": 5391605
+      },
+      {
+        "name": "album.jpg",
+        "size": 96687
+      }
+    ],
+    "totalBytes": 5546574,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 65,
     "folder": "Noize - Sanctuary",
     "name": "Sanctuary",
     "artist": "Noize",
@@ -1761,7 +2849,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 41,
+    "id": 66,
     "folder": "PANDORA_Beverly - Be The One",
     "name": "Be The One",
     "artist": "PANDORA/Beverly",
@@ -1801,7 +2889,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 42,
+    "id": 67,
     "folder": "PKCZ(R)_EXILE SHOKICHI - WHITEOUT",
     "name": "WHITEOUT",
     "artist": "PKCZ(R)/EXILE SHOKICHI",
@@ -1845,7 +2933,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 43,
+    "id": 68,
     "folder": "Pure White Canvas - White Festival",
     "name": "white festival",
     "artist": "pure white canvas",
@@ -1889,7 +2977,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 44,
+    "id": 69,
     "folder": "RAY - Butterfly Effect",
     "name": "Butterfly Effect",
     "artist": "RAY",
@@ -1933,7 +3021,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 45,
+    "id": 70,
     "folder": "RAY - Otogi",
     "name": "otogi",
     "artist": "RAY",
@@ -1977,7 +3065,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 46,
+    "id": 71,
     "folder": "RAY - The End of The World with You",
     "name": "The End of The World with You",
     "artist": "RAY",
@@ -2021,7 +3109,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 47,
+    "id": 72,
     "folder": "Refresh Breeze - Gypsophila",
     "name": "Gypsophila",
     "artist": "Refresh Breeze",
@@ -2065,7 +3153,95 @@ window.CHARTS_DATA = [
     "featured_order": 1
   },
   {
-    "id": 48,
+    "id": 73,
+    "folder": "Rina-Hime & Ashes - Fantasi Depresi",
+    "name": "Fantasi Depresi",
+    "artist": "Rina-Hime & Ashes",
+    "album": "Fantasi Depresi",
+    "year": "2024",
+    "genre": "Idol Rock",
+    "charter": "@ikifer",
+    "lengthMs": 254467,
+    "diffs": {
+      "guitar": 3,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 275
+      },
+      {
+        "name": "notes.mid",
+        "size": 57536
+      },
+      {
+        "name": "lyrics.json",
+        "size": 3493
+      },
+      {
+        "name": "song.ogg",
+        "size": 4993470
+      },
+      {
+        "name": "album.jpg",
+        "size": 130312
+      }
+    ],
+    "totalBytes": 5185086,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 74,
+    "folder": "STELLARIA - Bertemu",
+    "name": "Bertemu",
+    "artist": "STELLARIA",
+    "album": "Bertemu",
+    "year": "2024",
+    "genre": "Idol Pop",
+    "charter": "@ikifer",
+    "lengthMs": 202894,
+    "diffs": {
+      "guitar": 3,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 250
+      },
+      {
+        "name": "notes.mid",
+        "size": 42312
+      },
+      {
+        "name": "lyrics.json",
+        "size": 3387
+      },
+      {
+        "name": "song.ogg",
+        "size": 4059142
+      },
+      {
+        "name": "album.jpg",
+        "size": 128396
+      }
+    ],
+    "totalBytes": 4233487,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 75,
     "folder": "Task have Fun - Harukaze",
     "name": "Harukaze",
     "artist": "Task have Fun",
@@ -2109,7 +3285,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 49,
+    "id": 76,
     "folder": "Task have Fun - Kimi Nandakara",
     "name": "Kimi Nandakara",
     "artist": "Task have Fun",
@@ -2153,7 +3329,95 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 50,
+    "id": 77,
+    "folder": "Tebasaki Sensation - Restart Over",
+    "name": "Restart Over",
+    "artist": "Tebasaki Sensation",
+    "album": "Restart Over",
+    "year": "2024",
+    "genre": "J-Pop / Idol",
+    "charter": "@ikifer",
+    "lengthMs": 256372,
+    "diffs": {
+      "guitar": 4,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 3,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 273
+      },
+      {
+        "name": "notes.mid",
+        "size": 79997
+      },
+      {
+        "name": "lyrics.json",
+        "size": 3285
+      },
+      {
+        "name": "song.ogg",
+        "size": 5052033
+      },
+      {
+        "name": "album.jpg",
+        "size": 125021
+      }
+    ],
+    "totalBytes": 5260609,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 78,
+    "folder": "Tomoshibi - Chase Your Dream",
+    "name": "Chase Your Dream",
+    "artist": "Tomoshibi",
+    "album": "Chase Your Dream",
+    "year": "2025",
+    "genre": "Idol Rock",
+    "charter": "@ikifer",
+    "lengthMs": 289437,
+    "diffs": {
+      "guitar": 3,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 269
+      },
+      {
+        "name": "notes.mid",
+        "size": 66656
+      },
+      {
+        "name": "lyrics.json",
+        "size": 3980
+      },
+      {
+        "name": "song.ogg",
+        "size": 5672250
+      },
+      {
+        "name": "album.jpg",
+        "size": 139826
+      }
+    ],
+    "totalBytes": 5882981,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 79,
     "folder": "Valentine, Rui, AFROJACK - Break into the Dark",
     "name": "Break into the Dark",
     "artist": "Valentine, Rui, AFROJACK",
@@ -2197,7 +3461,51 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 51,
+    "id": 80,
+    "folder": "VIEOS - Memoire",
+    "name": "Memoire",
+    "artist": "VIEOS",
+    "album": "Memoire",
+    "year": "2026",
+    "genre": "Idol Rock",
+    "charter": "@ikifer",
+    "lengthMs": 251867,
+    "diffs": {
+      "guitar": 3,
+      "bass": -1,
+      "drums": -1,
+      "vocals": 2,
+      "band": -1,
+      "proDrums": false
+    },
+    "files": [
+      {
+        "name": "song.ini",
+        "size": 247
+      },
+      {
+        "name": "notes.mid",
+        "size": 70293
+      },
+      {
+        "name": "lyrics.json",
+        "size": 3398
+      },
+      {
+        "name": "song.ogg",
+        "size": 5189457
+      },
+      {
+        "name": "album.jpg",
+        "size": 232848
+      }
+    ],
+    "totalBytes": 5496243,
+    "hasLyrics": true,
+    "featured_order": null
+  },
+  {
+    "id": 81,
     "folder": "Yoko Ishida - Soar",
     "name": "soar",
     "artist": "Yoko Ishida",
@@ -2241,7 +3549,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 52,
+    "id": 82,
     "folder": "Yosugala - Aspiration",
     "name": "aspiration",
     "artist": "yosugala",
@@ -2285,7 +3593,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 53,
+    "id": 83,
     "folder": "yosugala - Asterism",
     "name": "Asterism",
     "artist": "yosugala",
@@ -2329,7 +3637,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 54,
+    "id": 84,
     "folder": "yosugala - indigo",
     "name": "indigo",
     "artist": "yosugala",
@@ -2373,7 +3681,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 55,
+    "id": 85,
     "folder": "yosugala - prologue - 2025",
     "name": "prologue - 2025",
     "artist": "yosugala",
@@ -2417,7 +3725,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 56,
+    "id": 86,
     "folder": "Yume Miru Adolescence - MELON SODA",
     "name": "MELON SODA",
     "artist": "Yume Miru Adolescence",
@@ -2461,7 +3769,7 @@ window.CHARTS_DATA = [
     "featured_order": null
   },
   {
-    "id": 57,
+    "id": 87,
     "folder": "≠ME - Mahoroba Asutarisuku",
     "name": "Mahoroba Asutarisuku",
     "artist": "≠ME",

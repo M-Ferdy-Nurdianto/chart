@@ -2766,26 +2766,37 @@ body {
 }
 
 @media (pointer: fine) {
-  .charts-grid.paged { cursor: grab; }
-  .charts-grid.paged.dragging { cursor: grabbing; scroll-snap-type: none; user-select: none; }
+  .charts-grid.paged {
+    cursor: grab;
+  }
+
+  .charts-grid.paged.dragging {
+    cursor: grabbing;
+    scroll-snap-type: none;
+    user-select: none;
+  }
 }
 
 /* === DUKUNG & QRIS SECTION === */
 #dukung {
   background: var(--surface);
 }
+
 .dukung {
   display: grid;
   grid-template-columns: 1fr 312px;
   gap: 32px;
   align-items: center;
 }
+
 .dukung-copy .section-title {
   margin-bottom: 10px;
 }
-.dukung-copy .section-sub + .section-sub {
+
+.dukung-copy .section-sub+.section-sub {
   margin-top: 8px;
 }
+
 .qris-card {
   background: #ffffff;
   padding: 16px;
@@ -2794,6 +2805,7 @@ body {
   box-shadow: 6px 6px 0 var(--green);
   text-align: center;
 }
+
 .qris-card img {
   display: block;
   width: 100%;
@@ -2801,6 +2813,7 @@ body {
   margin-bottom: 12px;
   border-radius: 6px;
 }
+
 .dukung-btn {
   display: inline-flex;
   align-items: center;
@@ -2810,10 +2823,12 @@ body {
   margin-top: 14px;
   padding: 0 18px;
 }
+
 .qris-card .dukung-btn {
   width: 100%;
   margin-top: 0;
 }
+
 .dukung-notice {
   margin: 16px 0 0;
   padding: 10px 12px;
@@ -2824,11 +2839,13 @@ body {
   line-height: 1.45;
   border-radius: 0 6px 6px 0;
 }
+
 @media (max-width: 720px) {
   .dukung {
     grid-template-columns: 1fr;
     gap: 24px;
   }
+
   .qris-card {
     width: 100%;
     max-width: 312px;
